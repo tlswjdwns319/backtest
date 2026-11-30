@@ -1,0 +1,15 @@
+{
+  "market": "KR",
+  "run_utc": "2026-11-30T16:38:44.401086+00:00",
+  "status": "failed",
+  "shortlist": [],
+  "verified_buy_candidates": [],
+  "limitations": [
+    "Current constituents only",
+    "Snapshot financials, not historical filings",
+    "No DCF or historical score",
+    "Financial sector excluded",
+    "Research only"
+  ],
+  "error": "410 Client Error: 410 for url: https://finance.naver.com/sise/entryJongmok.naver?type=KPI200&page=1"
+}

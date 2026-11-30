@@ -48,9 +48,17 @@ def main():
     p=Path("results/index_mix/monthly_inputs.csv")
     inputs={str(p):snapshot(p)} if p.exists() else {}
     source=Path("results/backtest_signals_forward.csv")
-    outcomes=analyze()
     key=hashlib.sha256((sha(source)+sha(Path(__file__))).encode()).hexdigest()
-    write(ROOT/"outcomes"/(key+".json"),outcomes)
+    target=ROOT/"outcomes"/(key+".json")
+    if target.exists():
+        outcomes=json.loads(target.read_text())
+        print("Reusing identical historical outcome analysis")
+    else:
+        outcomes=analyze()
+        write(target,outcomes)
+    for name in ("backtest_signals_forward.csv","current_valuation.csv","run_meta.json","backtest_summary.csv"):
+        f=Path("results")/name
+        if f.exists(): inputs[str(f)]=snapshot(f)
     records=[]
     for p in sorted(ROOT.glob("*/*.json")):
         if p.parent.name not in ("valuation","index_mix"): continue

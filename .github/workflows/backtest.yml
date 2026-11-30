@@ -383,6 +383,8 @@ jobs:
         run: python -m pytest -q tests
 
       - name: 데이터 수집 + 계산 (AI API 호출 없음)
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python -m src.run_all
 
       - name: 결과 자동 검산 + STATUS.md 생성

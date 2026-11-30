@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-UA = os.environ.get("SEC_USER_AGENT", "Backtest Research tlswjdwns319@users.noreply.github.com")
+UA = os.environ.get("SEC_USER_AGENT") or "Backtest Research tlswjdwns319@users.noreply.github.com"
 
 # SEC 티커 파일이 막혀도 동작하도록 고정 CIK(공개 식별자) 폴백
 CIK_FALLBACK = {"AAPL": 320193, "AMZN": 1018724, "MSFT": 789019, "GOOGL": 1652044, "WMT": 104169, "KO": 21344,

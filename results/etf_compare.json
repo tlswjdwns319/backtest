@@ -1,57 +1,57 @@
 [
  {
   "ticker":"VOO",
-  "price":672.6149902344,
+  "price":672.700012207,
   "price_date":"2026-11-30",
   "inception_in_data":"2010-09-09",
-  "div_yield_ttm":0.0110434648,
-  "tr_ann_1y":0.0879898126,
-  "tr_ann_3y":0.1854104039,
-  "tr_ann_5y":0.1148023166,
-  "tr_ann_since_inception":0.1437320351
+  "div_yield_ttm":0.0110420691,
+  "tr_ann_1y":0.0881279201,
+  "tr_ann_3y":0.1854603676,
+  "tr_ann_5y":0.1148305197,
+  "tr_ann_since_inception":0.1437409524
  },
  {
   "ticker":"QQQM",
-  "price":270.5564880371,
+  "price":270.6600036621,
   "price_date":"2026-11-30",
   "inception_in_data":"2020-10-13",
-  "div_yield_ttm":0.0048640489,
-  "tr_ann_1y":0.0700651756,
-  "tr_ann_3y":0.1985936554,
-  "tr_ann_5y":0.1152100822,
-  "tr_ann_since_inception":0.14706173
+  "div_yield_ttm":0.0048621887,
+  "tr_ann_1y":0.0704760564,
+  "tr_ann_3y":0.1987464239,
+  "tr_ann_5y":0.115295439,
+  "tr_ann_since_inception":0.1471333361
  },
  {
   "ticker":"SCHD",
-  "price":35.4799003601,
+  "price":35.4799995422,
   "price_date":"2026-11-30",
   "inception_in_data":"2011-10-20",
-  "div_yield_ttm":0.0297351455,
-  "tr_ann_1y":0.3352997222,
-  "tr_ann_3y":0.1795613721,
-  "tr_ann_5y":0.1088056194,
-  "tr_ann_since_inception":0.1357906242
+  "div_yield_ttm":0.0297350624,
+  "tr_ann_1y":0.3353033717,
+  "tr_ann_3y":0.179562471,
+  "tr_ann_5y":0.1088061994,
+  "tr_ann_since_inception":0.1357908342
  },
  {
   "ticker":"JEPQ",
-  "price":54.4449996948,
+  "price":54.4697990417,
   "price_date":"2026-11-30",
   "inception_in_data":"2022-05-04",
-  "div_yield_ttm":0.1276517594,
-  "tr_ann_1y":0.0434924791,
-  "tr_ann_3y":0.1526333724,
+  "div_yield_ttm":0.1275936413,
+  "tr_ann_1y":0.0439694158,
+  "tr_ann_3y":0.1528084765,
   "tr_ann_5y":null,
-  "tr_ann_since_inception":0.1322447499
+  "tr_ann_since_inception":0.1323573366
  },
  {
   "ticker":"SPY",
-  "price":731.7600097656,
+  "price":731.8599853516,
   "price_date":"2026-11-30",
   "inception_in_data":"1993-01-29",
-  "div_yield_ttm":0.0103626871,
-  "tr_ann_1y":0.0876083172,
-  "tr_ann_3y":0.1845994714,
-  "tr_ann_5y":0.1142448575,
-  "tr_ann_since_inception":0.1062079862
+  "div_yield_ttm":0.0103612715,
+  "tr_ann_1y":0.0877574203,
+  "tr_ann_3y":0.1846534047,
+  "tr_ann_5y":0.1142753223,
+  "tr_ann_since_inception":0.1062124709
  }
 ]

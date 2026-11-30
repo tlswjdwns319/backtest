@@ -4,9 +4,13 @@
   "prices": "Yahoo Finance via yfinance (수정주가=배당·분할 반영)",
   "forward": "Yahoo Finance info (애널리스트 컨센서스, 감사 안 된 보조 지표)"
  },
- "run_utc": "2026-11-30T15:53:14+00:00",
+ "run_utc": "2026-11-30T15:58:25+00:00",
  "price_date": "2026-11-30",
- "errors": {},
+ "errors": {
+  "BRK-B_진단": "유효 모델 0/3, 최근 연간 행 결측 컬럼: eps_ps, bv_ps, fcf_ps, eps3, fcf3, eps_cagr5, sh_adj, shares, eps",
+  "CI_진단": "유효 모델 2/3, 최근 연간 행 결측 컬럼: fcf_ps, fcf3",
+  "ABNB_진단": "유효 모델 2/3, 최근 연간 행 결측 컬럼: fcf_ps, fcf3, eps_cagr5, eps"
+ },
  "signal_range": [
   "2009-10-30",
   "2026-11-30"

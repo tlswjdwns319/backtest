@@ -89,8 +89,7 @@ def metrics_row(t, cur, ann, p, info):
 def band_stats(t, ann, p):
     """현재 시점 과거 5년/10년 PER(금융은 PBR) 밴드 최소/분위/중앙/최대."""
     dates = V.month_ends(p.index)
-    right = ann.reset_index(names="end").sort_values(["filed", "end"])
-    m = pd.merge_asof(pd.DataFrame({"date": dates}), right, left_on="date", right_on="filed").set_index("date")
+    m = V.pit_panel(ann, dates)
     base = m["bv_ps"] if t in C.FINANCIALS else m["eps_ps"]
     mult = (p["Close"].reindex(dates) / base.where(base > 0)).dropna()
     rows = []

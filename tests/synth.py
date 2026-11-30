@@ -16,7 +16,9 @@ def make(seed=0, years=16):
         ends = pd.date_range("2008-12-31", periods=int(years), freq="YE")
         eps = 2*np.exp(np.cumsum(rng.normal(0.06, 0.1, len(ends))))
         sh = 1e9*np.ones(len(ends))
-        def ser(v): return pd.DataFrame({"val": v, "filed": ends + pd.Timedelta(days=55)}, index=ends)
+        def ser(v):
+            e = pd.DatetimeIndex(ends).astype("datetime64[s]")
+            return pd.DataFrame({"val": v, "filed": pd.DatetimeIndex(ends + pd.Timedelta(days=55)).astype("datetime64[us]")}, index=e)
         raw[t] = {"eps": ser(eps), "shares": ser(sh), "ni": ser(eps*sh), "rev": ser(eps*sh*6),
                   "ocf": ser(eps*sh*1.3), "capex": ser(eps*sh*0.3), "equity": ser(eps*sh*8),
                   "opinc": ser(eps*sh*1.4), "debt": ser(eps*sh*2), "cash": ser(eps*sh*1),

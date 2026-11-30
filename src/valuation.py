@@ -90,14 +90,22 @@ def justified_pb(roe, r):
     return (roe - C.FIN_G) / (r - C.FIN_G)
 
 
+def pit_panel(ann, dates):
+    """각 date 시점에서 공시일<=date 인 최신 연간 행을 붙인다(dtype 단위 통일)."""
+    right = ann.reset_index(names="end")
+    right["filed"] = pd.to_datetime(right["filed"]).astype("datetime64[ns]")
+    right["end"] = pd.to_datetime(right["end"]).astype("datetime64[ns]")
+    right = right.sort_values(["filed", "end"])
+    left = pd.DataFrame({"date": pd.DatetimeIndex(dates).astype("datetime64[ns]")})
+    return pd.merge_asof(left, right, left_on="date", right_on="filed").set_index("date")
+
+
 def monthly_valuation(ann, close, dates, fin):
     """각 날짜(d)에서 '공시일<=d'인 최신 연간값만으로 적정주가(보수/기준/낙관) 계산.
     close: 분할조정 종가(현재 기준 주당) Series. 반환: DataFrame(index=dates)."""
     dates = pd.DatetimeIndex(dates)
-    right = ann.reset_index(names="end").sort_values(["filed", "end"])
-    left = pd.DataFrame({"date": dates})
-    m = pd.merge_asof(left, right, left_on="date", right_on="filed").set_index("date")
-    m["close"] = close.reindex(dates).values
+    m = pit_panel(ann, dates)
+    m["close"] = close.reindex(pd.DatetimeIndex(dates)).values
     base = m["bv_ps"] if fin else m["eps_ps"]
     mult = m["close"] / base.where(base > 0)
     band = {}

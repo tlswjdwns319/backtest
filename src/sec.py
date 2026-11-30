@@ -7,7 +7,12 @@ import numpy as np
 import pandas as pd
 import requests
 
-UA = os.environ.get("SEC_USER_AGENT", "backtest-research wjdwnsl319@users.noreply.github.com")
+UA = os.environ.get("SEC_USER_AGENT", "Backtest Research tlswjdwns319@users.noreply.github.com")
+
+# SEC 티커 파일이 막혀도 동작하도록 고정 CIK(공개 식별자) 폴백
+CIK_FALLBACK = {"AAPL": 320193, "AMZN": 1018724, "MSFT": 789019, "GOOGL": 1652044, "WMT": 104169, "KO": 21344,
+                "CB": 896159, "BAC": 70858, "CVX": 93410, "AXP": 4962, "PGR": 80661, "CI": 1739940, "NVDA": 1045810,
+                "PEP": 77476, "T": 732717, "ABNB": 1559720, "BRK-B": 1067983, "NKE": 320187}
 HDR = {"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}
 
 TAGS = {
@@ -47,7 +52,7 @@ def _get(url, tries=5):
             r = requests.get(url, headers=HDR, timeout=60)
             if r.status_code == 200:
                 return r
-            last = f"HTTP {r.status_code}"
+            last = f"HTTP {r.status_code} {r.text[:120]!r}"
         except Exception as e:  # noqa: BLE001
             last = repr(e)
         time.sleep(1.5 * (i + 1))
@@ -55,8 +60,14 @@ def _get(url, tries=5):
 
 
 def cik_map():
-    data = _get("https://www.sec.gov/files/company_tickers.json").json()
-    return {v["ticker"].upper(): int(v["cik_str"]) for v in data.values()}
+    try:
+        data = _get("https://www.sec.gov/files/company_tickers.json", tries=2).json()
+        m = {v["ticker"].upper(): int(v["cik_str"]) for v in data.values()}
+        m.update({k: v for k, v in CIK_FALLBACK.items() if k not in m})
+        return m
+    except Exception as e:  # noqa: BLE001
+        print("티커 파일 실패, 고정 CIK 사용:", e)
+        return dict(CIK_FALLBACK)
 
 
 def fetch_facts(cik, cache_dir):

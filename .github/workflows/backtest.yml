@@ -385,6 +385,9 @@ jobs:
       - name: 데이터 수집 + 계산 (AI API 호출 없음)
         run: python -m src.run_all
 
+      - name: 결과 자동 검산 + STATUS.md 생성
+        run: python -m src.check
+
       - name: 결과 보관
         uses: actions/upload-artifact@v4
         with:

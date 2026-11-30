@@ -1,0 +1,34 @@
+name: value-scout
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/value_scout.py', '.github/workflows/value-scout.yml']
+  schedule:
+    - cron: '30 23 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: value-scout
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy yfinance pykrx lxml requests
+      - run: python -m src.value_scout
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scout-results
+          path: results/value_scout/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/value_scout/
+          git diff --cached --quiet || (git commit -m "research: value scout results" && git pull --rebase && git push)

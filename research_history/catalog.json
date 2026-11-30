@@ -1,6 +1,10 @@
 {
   "inputs": {
-    "results/index_mix/monthly_inputs.csv": "research_history/inputs/ab0e601494350550f2467dbf9990716712379ad43c20e91689d227ae56a4deb1/monthly_inputs.csv"
+    "results/backtest_signals_forward.csv": "research_history/inputs/5311685af8e5ceaa2f9d7fd86c0c0dd886dd7a201838c25bdaadfb366a96a522/backtest_signals_forward.csv",
+    "results/backtest_summary.csv": "research_history/inputs/bd573e140769802dbfc60a7932f3e68d9dfdee46f37febd86c6a5e6cfba5e2d5/backtest_summary.csv",
+    "results/current_valuation.csv": "research_history/inputs/eb9ddabb49d2a6234f4e561eb6d5ca6e2abaf6a2be0ecb3a7cfca7a8e271a11f/current_valuation.csv",
+    "results/index_mix/monthly_inputs.csv": "research_history/inputs/ab0e601494350550f2467dbf9990716712379ad43c20e91689d227ae56a4deb1/monthly_inputs.csv",
+    "results/run_meta.json": "research_history/inputs/85e3b8c70db43c10ec1ea33db1770589e4b29647cf580cf6a0e9d9c091874e5d/run_meta.json"
   },
   "limitations": [
     "Historical signal outcomes, not live recommendation audit",
@@ -8,7 +12,7 @@
     "No automatic strategy optimization",
     "Raw vendor data not permanently archived"
   ],
-  "outcomes": "research_history/outcomes/3d2152081e15ea2c59c2ccf1b06b3afaa25bda3924c070238cb487c8baeb0f2e.json",
+  "outcomes": "research_history/outcomes/b9bf8785e8267c8d2ac4b0cc0b461331e35609e196742fe4801b0ce5b66045c0.json",
   "runs": [
     {
       "outputs": {

@@ -10,36 +10,51 @@ import yfinance as yf
 import requests
 
 OUT=Path("results/value_scout")
-def universe():
-    # Current constituents only; never label this a historical universe.
-    from io import StringIO
-    try:
-        response=requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",headers={"User-Agent":"ValueScoutResearch/1.0 (public index research)"},timeout=30)
-        response.raise_for_status()
-        us=pd.read_html(StringIO(response.text))[0]
-        source="Wikipedia S&P500 list"
-    except Exception:
-        response=requests.get("https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",timeout=30)
-        response.raise_for_status()
-        us=pd.read_csv(StringIO(response.text))
-        source="datasets/s-and-p-500-companies (secondary current constituents)"
-    print("US universe source:",source,flush=True)
-    tickers=[(str(r.Symbol).replace(".","-"),str(r.Security),"US") for r in us.itertuples()]
+def universe(market):
+    if market == "US":
+        from io import StringIO
+        try:
+            response=requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",headers={"User-Agent":"ValueScoutResearch/1.0 (public index research)"},timeout=30)
+            response.raise_for_status()
+            us=pd.read_html(StringIO(response.text))[0]
+            source="Wikipedia S&P500 list"
+        except Exception:
+            response=requests.get("https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",timeout=30)
+            response.raise_for_status()
+            us=pd.read_csv(StringIO(response.text))
+            source="datasets/s-and-p-500-companies (secondary current constituents)"
+        print("US universe source:",source,flush=True)
+        tickers=[(str(r.Symbol).replace(".","-"),str(r.Security),"US") for r in us.itertuples()]
+        if not 490<=len(tickers)<=510:
+            raise RuntimeError(f"Invalid US universe: {len(tickers)}")
+        return tickers,source
     from pykrx import stock
     day=dt.date.today()
-    kr=[]
     for offset in range(10):
         date=(day-dt.timedelta(days=offset)).strftime("%Y%m%d")
         try:
             codes=stock.get_index_portfolio_deposit_file("1028",date)
-            if len(codes)>=190:
-                kr=[(str(c)+".KS",str(c),"KR") for c in codes]
-                break
-        except Exception:
-            pass
-    if not 490<=len(tickers)<=510 or not 190<=len(kr)<=210:
-        raise RuntimeError(f"Universe coverage invalid: US={len(tickers)}, KR={len(kr)}")
-    return tickers+kr
+            if 190<=len(set(codes))<=210:
+                return [(str(c)+".KS",str(c),"KR") for c in sorted(set(codes))], "KRX index 1028 "+date
+        except Exception as e:
+            print("KRX attempt:",date,str(e)[:120],flush=True)
+    # ETF holdings are a proxy, not certified index membership. Fail closed if incomplete.
+    from io import StringIO
+    url="https://finance.naver.com/sise/entryJongmok.naver"
+    codes={}
+    for page in range(1,26):
+        response=requests.get(url,params={"type":"KPI200","page":page},headers={"User-Agent":"Mozilla/5.0"},timeout=20)
+        response.raise_for_status()
+        from bs4 import BeautifulSoup
+        soup=BeautifulSoup(response.content,"html.parser")
+        for link in soup.select('table.type_1 a[href*="code="]'):
+            import re
+            match=re.search(r"code=(\d{6})(?:&|$)",link.get("href",""))
+            if match: codes[match.group(1)]=link.get_text(strip=True)
+        if len(codes)>=200: break
+    if not 190<=len(codes)<=210:
+        raise RuntimeError(f"Invalid KR fallback coverage: {len(codes)}")
+    return [(c+".KS",n,"KR") for c,n in sorted(codes.items())],"Naver KOSPI200 secondary list"
 
 def number(v):
     try:
@@ -84,24 +99,33 @@ def inspect(item):
         return dict(ticker=symbol,name=name,market=market,status="data_error",error=str(e)[:300])
 
 def main():
-    OUT.mkdir(parents=True,exist_ok=True)
-    items=universe()
-    with cf.ThreadPoolExecutor(max_workers=4) as ex:
-        rows=list(ex.map(inspect,items))
-    results={}
-    for market in ("US","KR"):
-        subset=[r for r in rows if r["market"]==market]
-        eligible=sorted([r for r in subset if r.get("score80") is not None],key=lambda r:r["score80"],reverse=True)
-        results[market]={"universe":len(subset),"priced":sum(bool(r.get("price")) for r in subset),
-            "eligible":len(eligible),"shortlist":eligible[:10],
-            "verified_buy_candidates":[]}
-    meta={"run_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"markets":results,
-          "limitations":["Current constituents only","Snapshot financials are not point-in-time historical data",
-           "No DCF or 20-point backtest score yet","Financials and real estate require sector models",
-           "Shortlist is research only, not a buy signal"]}
-    (OUT/"screen.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2,allow_nan=False))
-    pd.DataFrame(rows).to_csv(OUT/"universe.csv",index=False)
-    print(json.dumps(meta,ensure_ascii=False,indent=2))
-    if any(m["priced"]<.8*m["universe"] for m in results.values()):
-        raise RuntimeError("Insufficient market coverage; do not use shortlist")
+    import argparse
+    p=argparse.ArgumentParser()
+    p.add_argument("--market",required=True,choices=["US","KR"])
+    market=p.parse_args().market
+    out=OUT/market
+    out.mkdir(parents=True,exist_ok=True)
+    meta={"market":market,"run_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
+          "status":"failed","shortlist":[],"verified_buy_candidates":[],
+          "limitations":["Current constituents only","Snapshot financials, not historical filings",
+                         "No DCF or historical score","Financial sector excluded","Research only"]}
+    try:
+        items,source=universe(market)
+        meta.update(universe=len(items),universe_source=source)
+        with cf.ThreadPoolExecutor(max_workers=4) as ex:
+            rows=list(ex.map(inspect,items))
+        eligible=sorted([r for r in rows if r.get("score80") is not None],
+                        key=lambda r:(-r["score80"],r["ticker"]))
+        priced=sum(bool(r.get("price")) for r in rows)
+        meta.update(priced=priced,eligible=len(eligible))
+        pd.DataFrame(rows).to_csv(out/"universe.csv",index=False)
+        if priced<.8*len(items):
+            raise RuntimeError("Insufficient quote coverage")
+        meta.update(status="screen_only",shortlist=eligible[:10])
+    except Exception as e:
+        meta["error"]=str(e)[:500]
+        raise
+    finally:
+        (out/"screen.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2,allow_nan=False))
+        print(json.dumps(meta,ensure_ascii=False,indent=2),flush=True)
 if __name__=="__main__": main()

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['src/index_mix_dca.py', '.github/workflows/index-mix-dca.yml']
+    paths: ['src/index_mix_dca.py', 'src/research_archive.py', '.github/workflows/index-mix-dca.yml']
 permissions:
   contents: write
 concurrency:
@@ -20,6 +20,7 @@ jobs:
           python-version: '3.12'
       - run: pip install pandas numpy scipy yfinance
       - run: python -m src.index_mix_dca
+      - run: python -m src.research_archive index_mix results/index_mix
       - uses: actions/upload-artifact@v4
         with:
           name: index-mix-results
@@ -27,5 +28,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/index_mix/
+          git add results/index_mix/ research_history/index_mix/
           git diff --cached --quiet || (git commit -m "research: index mix results" && git pull --rebase && git push)

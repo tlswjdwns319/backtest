@@ -382,6 +382,14 @@ jobs:
       - name: 단위 테스트
         run: python -m pytest -q tests
 
+      - name: Restore public market-data cache
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: research-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            research-raw-v1-
+
       - name: 데이터 수집 + 계산 (AI API 호출 없음)
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
@@ -390,11 +398,16 @@ jobs:
       - name: 결과 자동 검산 + STATUS.md 생성
         run: python -m src.check
 
+      - name: Record research provenance
+        run: python -m src.research_archive valuation results --cache data/raw
+
       - name: 결과 보관
         uses: actions/upload-artifact@v4
         with:
           name: results
-          path: results/
+          path: |
+            results/
+            research_history/valuation/
 
       - name: 결과/코드 커밋
         run: |

@@ -1,0 +1,47 @@
+[
+ {
+  "strategy":"S&P500 무조건 적립",
+  "contributed":287100.0,
+  "final_value":1007538.3421525005,
+  "irr":0.1403373501,
+  "tickers":18,
+  "final_vs_spy_dca":0.0,
+  "irr_minus_spy":0.0
+ },
+ {
+  "strategy":"개별주 무조건 적립",
+  "contributed":287100.0,
+  "final_value":3888839.956687096,
+  "irr":0.2765996574,
+  "tickers":18,
+  "final_vs_spy_dca":2.8597438866,
+  "irr_minus_spy":0.1362623073
+ },
+ {
+  "strategy":"안전마진 10% 이상 매수",
+  "contributed":287100.0,
+  "final_value":2753049.93436806,
+  "irr":0.2421495919,
+  "tickers":18,
+  "final_vs_spy_dca":1.732451778,
+  "irr_minus_spy":0.1018122419
+ },
+ {
+  "strategy":"안전마진 20% 이상 매수",
+  "contributed":287100.0,
+  "final_value":2576366.1054293988,
+  "irr":0.2355233301,
+  "tickers":18,
+  "final_vs_spy_dca":1.5570898869,
+  "irr_minus_spy":0.0951859801
+ },
+ {
+  "strategy":"안전마진 30% 이상 매수",
+  "contributed":287100.0,
+  "final_value":2485684.7444888335,
+  "irr":0.2319412391,
+  "tickers":18,
+  "final_vs_spy_dca":1.4670869986,
+  "irr_minus_spy":0.091603889
+ }
+]

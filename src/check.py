@@ -44,7 +44,8 @@ def main(res=os.path.join(ROOT, "results")):
                  f"안전마진 {r['mos']:.1f}% | {r['verdict']}")
     L.append("\n## 풀링 백테스트 3년 보유(구간별 신호수 / 초과확률 / 초과수익중앙)")
     for _, r in pool.iterrows():
-        L.append(f"MOS>={int(r['mos_thr'])}%: n={int(r['n_signals'])} 초과확률="
+        lab = "전체(필터없음)" if int(r["mos_thr"]) == -999 else f"MOS>={int(r['mos_thr'])}%"
+        L.append(f"{lab}: n={int(r['n_signals'])} 초과확률="
                  f"{r.get('excess_prob', np.nan):.0%} 초과중앙={r.get('median_excess', np.nan):.1%}")
     open(os.path.join(res, "STATUS.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L[:4]))

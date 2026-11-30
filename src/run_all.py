@@ -82,6 +82,10 @@ def run(data, outdir):
                 strat_all.append(sdf)
                 flows_all[t] = flows
             cur = val.iloc[-1]
+            if cur["n_models"] < 3:
+                last = ann.iloc[-1]
+                errors[t + "_진단"] = f"유효 모델 {int(cur['n_models'])}/3, 최근 연간 행 결측 컬럼: " + ", ".join(
+                    [c for c in ["eps_ps", "bv_ps", "fcf_ps", "eps3", "fcf3", "roe", "roe_q50", "eps_cagr5", "sh_adj", "shares", "equity", "ni", "eps"] if c in ann and not np.isfinite(last[c])])
             cur_rows.append(R.current_row(t, cur, ann, p, info.get(t, {})))
             metrics_rows.append(R.metrics_row(t, cur, ann, p, info.get(t, {})))
             band_rows.extend(R.band_stats(t, ann, p))

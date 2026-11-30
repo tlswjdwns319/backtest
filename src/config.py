@@ -44,3 +44,7 @@ DCA_THRESHOLDS = [10, 20, 30]
 
 # 매수 추천 게이트: 풀링 백테스트가 지지할 때만 매수 후보로 표시
 GATE = dict(horizon=3, min_n=30, min_excess_prob=0.55, min_median_excess=0.0)
+
+# 매수 후보 표기 최소 안전마진(%). 백테스트 게이트 통과 + 이 값 이상일 때만 "매수 후보".
+MIN_DISCOUNT_FOR_BUY = 10
+BASELINE_THR = -999   # 요약표에서 "신호 필터 없이 전부 매수" 기준선

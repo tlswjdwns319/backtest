@@ -59,7 +59,7 @@ def summarize(fw, last_date):
     for scope, g in scopes:
         for wname, wy in C.WINDOWS.items():
             gw = g if wy is None else g[g["date"] >= last_date - pd.DateOffset(years=wy)]
-            for thr in C.THRESHOLDS:
+            for thr in [C.BASELINE_THR] + C.THRESHOLDS:
                 for h in C.HORIZONS:
                     s = gw[(gw["mos"] >= thr) & (gw["h"] == h)]
                     n = len(s)

@@ -135,10 +135,15 @@ def gate_pass(summ):
     if summ.empty:
         return {}
     s = summ[(summ.scope == "POOL") & (summ.window == "max") & (summ.horizon == g["horizon"])]
+    base = s[s["mos_thr"] == C.BASELINE_THR]
+    b_ep = base["excess_prob"].iloc[0] if len(base) else 0.0
+    b_med = base["median_excess"].iloc[0] if len(base) else 0.0
     out = {}
-    for _, r in s.iterrows():
+    for _, r in s[s["mos_thr"] != C.BASELINE_THR].iterrows():
+        # 신호 필터 없는 전체 매수(기준선)보다 나아야 "할인 신호가 도움이 됐다"고 인정
         ok = (r["n_signals"] >= g["min_n"] and r.get("excess_prob", 0) >= g["min_excess_prob"]
-              and r.get("median_excess", -1) > g["min_median_excess"])
+              and r.get("median_excess", -1) > g["min_median_excess"]
+              and r.get("excess_prob", 0) > b_ep and r.get("median_excess", -1) > b_med)
         out[int(r["mos_thr"])] = bool(ok)
     return out
 
@@ -159,7 +164,7 @@ def make_ranking(cur, summ):
     def verdict(r):
         if not np.isfinite(r["mos"]):
             return "판정불가(데이터 부족)"
-        if gate_thr is not None and r["mos"] >= gate_thr:
+        if gate_thr is not None and r["mos"] >= max(gate_thr, C.MIN_DISCOUNT_FOR_BUY):
             return "매수 후보(백테스트 지지 구간)"
         if r["mos"] >= 10:
             return "할인 신호 있으나 백테스트 미지지 → 추천 보류"
@@ -225,8 +230,8 @@ def build_report(rank, cur, summ, strat, agg, etf, meta):
     if len(summ):
         s = summ[(summ.window == "max") & (summ.scope == "POOL")]
         rows = []
-        for thr in C.THRESHOLDS:
-            r = {"mos": thr}
+        for thr in [C.BASELINE_THR] + C.THRESHOLDS:
+            r = {"mos": "전체(필터없음)" if thr == C.BASELINE_THR else thr}
             for h in (1, 3, 5, 10):
                 x = s[(s.mos_thr == thr) & (s.horizon == h)]
                 x = x.iloc[0] if len(x) else None
@@ -237,7 +242,7 @@ def build_report(rank, cur, summ, strat, agg, etf, meta):
             rows.append(r)
         t = pd.DataFrame(rows)
         L.append(md_table(t, ["mos", "n1", "m1", "m3", "m5", "m10", "x1", "x3", "x5", "d3"],
-                          ["int", "int", "pct", "pct", "pct", "pct", "pct", "pct", "pct", "pct"],
+                          ["s", "int", "pct", "pct", "pct", "pct", "pct", "pct", "pct", "pct"],
                           ["매수 안전마진(이상)", "신호 횟수(1년)", "1년 중앙수익", "3년", "5년", "10년",
                            "S&P 초과확률 1년", "3년", "5년", "MDD 중앙(3년)"]))
         L.append("\n종목별/기간별 전체 통계(평균, 연환산, 수익확률, 초과수익률, MDD, 회복기간, 최악·최고 사례)는 `results/backtest_summary.csv`.\n")
@@ -261,6 +266,8 @@ def build_report(rank, cur, summ, strat, agg, etf, meta):
 - 가정은 사전 고정: 할인율 10/9/8%, 영구성장 2.5%, 성장 클립 0~10%(고정). 백테스트 결과를 보고 조정하지 않았다.
 - 금융/보험/버크셔: FCF 모델 제외, 이익·장부가치 기반 근사. 합산비율, 보험영업이익, 버크셔 SOTP는 자동 수집 불가로 미반영.
 - Forward PER, PEG는 Yahoo 컨센서스 값(감사되지 않음), 가용할 때만 표시.
+- 생존편향이 결정적: 분석 대상은 지금 시점의 승자(애플, 엔비디아, 아마존 등)가 다수라 "개별주 무조건 적립"조차 S&P500을 크게 이겼다. 이 초과수익은 전략의 실력이 아니라 종목 선정 방식의 결과일 수 있다.
+- 안전마진 필터의 가치는 "필터 없는 전체 매수(기준선)"와 비교해서만 판단한다(백테스트 표 첫 행). 절대 수익률로 판단하지 않는다.
 - 수익률은 수정주가(배당 재투자, 분할 반영). S&P500 대용은 SPY 총수익률.
 """)
     return "\n".join(L)

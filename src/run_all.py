@@ -142,7 +142,36 @@ def main():
     ap.add_argument("--cache", default=os.path.join(ROOT, "data", "raw"))
     a = ap.parse_args()
     data = load_live(a.cache)
-    meta = run(data, a.out)
+    # Fingerprint actual loaded inputs, code, and numerical dependencies.
+    import hashlib
+    from pathlib import Path
+    h = hashlib.sha256()
+    for path in sorted(Path(__file__).parent.glob("*.py")):
+        h.update(path.name.encode()); h.update(path.read_bytes())
+    h.update((pd.__version__ + np.__version__).encode())
+    for key in ("px", "raw"):
+        for ticker, obj in sorted(data[key].items()):
+            h.update((key+ticker).encode())
+            for name, frame in sorted(obj.items()) if isinstance(obj, dict) else [("frame", obj)]:
+                h.update(name.encode()); h.update(frame.to_csv().encode())
+    h.update(json.dumps(data.get("info", {}), sort_keys=True, default=str).encode())
+    h.update(json.dumps(data.get("errors", {}), sort_keys=True, default=str).encode())
+    fingerprint = h.hexdigest()
+    manifest = Path(a.out) / "calculation_cache.json"
+    outputs = ["current_valuation.csv", "current_metrics.csv", "backtest_summary.csv", "backtest_signals_forward.csv", "monthly_fair_value.csv", "strategy_compare.csv", "ranking.csv", "REPORT.md", "run_meta.json"]
+    def filehash(name):
+        return hashlib.sha256((Path(a.out)/name).read_bytes()).hexdigest()
+    reuse = False
+    if manifest.exists() and os.getenv("FORCE_RECALC") != "1":
+        m = json.loads(manifest.read_text())
+        reuse = m.get("key")==fingerprint and set(m.get("outputs",{}))==set(outputs) and all((Path(a.out)/n).exists() and filehash(n)==m["outputs"][n] for n in outputs)
+    if reuse:
+        meta = json.loads((Path(a.out)/"run_meta.json").read_text())
+        print("Identical inputs: reusing verified calculation")
+    else:
+        meta = run(data, a.out)
+        if meta["n_tickers_ok"] >= 10 and all((Path(a.out)/n).exists() for n in outputs):
+            manifest.write_text(json.dumps({"key":fingerprint,"outputs":{n:filehash(n) for n in outputs}},indent=2))
     print(json.dumps({k: meta[k] for k in ["price_date", "n_tickers_ok", "signal_range", "errors"]},
                      ensure_ascii=False, indent=1, default=str))
     if meta["n_tickers_ok"] < 10:

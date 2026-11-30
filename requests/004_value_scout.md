@@ -1,0 +1,3 @@
+# 개맛도리 엔진 (value scout)
+Current S&P500 and KOSPI200 constituent screening, separate from Sonar. No trades.
+Preliminary nonfinancial score out of 80: valuation 30 (trailing PE; positive FCF required), ROE 20, revenue growth 15, debt/equity 15. Missing/negative inputs fail gate. Financial/real estate sector-specific valuation pending. No historical 20 points until point-in-time filings and proper benchmark verified. US SEC and Korea DART full validation are future stages. Price/currency and universe coverage checked; stale/missing timestamps need verification before use. Results are research candidates only. No personal data or keys committed. Current constituent bias prevents claims of historical market-wide performance.

@@ -49,3 +49,22 @@ def test_pipeline(tmp_path):
     s = pd.read_csv(tmp_path / "backtest_summary.csv")
     assert (s[s.scope == "POOL"].n_signals >= 0).all()
     assert not meta["errors"], meta["errors"]
+
+
+def test_live_audit_consolidate(tmp_path):
+    import json
+    from src import live_audit as L
+    d = tmp_path / "signals"; d.mkdir()
+    for t in ("AAPL", "KO"):
+        (d / f"2026-11-30_{t}.json").write_text(json.dumps({"ticker": t, "mos": 1.0, "observed_utc": "2026-11-30T16:00:00+00:00"}))
+    before = L.load_signals(tmp_path)
+    L.consolidate(tmp_path); L.consolidate(tmp_path)  # 반복 실행 안전
+    after = L.load_signals(tmp_path)
+    assert sorted(r["ticker"] for r in before) == sorted(r["ticker"] for r in after) == ["AAPL", "KO"]
+    assert [p.name for p in d.glob("*.json")] == ["2026-11-30.json"]
+    now = pd.Timestamp("2026-12-01T10:00:00", tz="UTC")
+    rows = [{"ticker": "AAPL", "price_date": "2026-12-01", "price": 1.0, "fair_base": 2.0, "mos": 50.0},
+            {"ticker": "KO", "price_date": "2026-12-01", "price": 1.0, "fair_base": 1.0, "mos": float("nan")}]
+    L.record(rows, now, tmp_path); L.record(rows, now, tmp_path)  # 중복 기록 방지
+    got = [r for r in L.load_signals(tmp_path) if r["observed_utc"].startswith("2026-12-01")]
+    assert len(got) == 1 and got[0]["hypothesis"] == "discount_ge_20"

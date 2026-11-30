@@ -1,0 +1,34 @@
+name: live-audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/live_audit.py', '.github/workflows/live-audit.yml']
+  schedule:
+    - cron: '30 23 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: live-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: research-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            research-raw-v1-
+      - run: python -m src.live_audit
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research_history/live/
+          git diff --cached --quiet || (git commit -m "research: update prospective signal audit" && git pull --rebase && git push)

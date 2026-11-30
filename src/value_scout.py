@@ -12,7 +12,18 @@ import requests
 OUT=Path("results/value_scout")
 def universe():
     # Current constituents only; never label this a historical universe.
-    us=pd.read_html("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies")[0]
+    from io import StringIO
+    try:
+        response=requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",headers={"User-Agent":"ValueScoutResearch/1.0 (public index research)"},timeout=30)
+        response.raise_for_status()
+        us=pd.read_html(StringIO(response.text))[0]
+        source="Wikipedia S&P500 list"
+    except Exception:
+        response=requests.get("https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",timeout=30)
+        response.raise_for_status()
+        us=pd.read_csv(StringIO(response.text))
+        source="datasets/s-and-p-500-companies (secondary current constituents)"
+    print("US universe source:",source,flush=True)
     tickers=[(str(r.Symbol).replace(".","-"),str(r.Security),"US") for r in us.itertuples()]
     from pykrx import stock
     day=dt.date.today()

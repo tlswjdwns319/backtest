@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "results/index_mix/monthly_inputs.csv": "research_history/inputs/ab0e601494350550f2467dbf9990716712379ad43c20e91689d227ae56a4deb1/monthly_inputs.csv"
+  },
+  "limitations": [
+    "Historical signal outcomes, not live recommendation audit",
+    "Overlapping windows and survivorship bias",
+    "No automatic strategy optimization",
+    "Raw vendor data not permanently archived"
+  ],
+  "outcomes": "research_history/outcomes/3d2152081e15ea2c59c2ccf1b06b3afaa25bda3924c070238cb487c8baeb0f2e.json",
+  "runs": [
+    {
+      "outputs": {
+        "annual.csv": "3ad05e5ef447b73f23a3d4cd39c4ce9456b4b129121c55f6824e3a77c3cc3c31",
+        "annual.json": "4ffc02712f19a7db986454f343e66789261afe6e6a4f091be64f54717ccc8050",
+        "monthly_inputs.csv": "ab0e601494350550f2467dbf9990716712379ad43c20e91689d227ae56a4deb1"
+      },
+      "record": "research_history/index_mix/3751d284eaedd0e93c9ead4ab4a244587305800175ed210231514bde1d343c1d.json",
+      "recorded_utc": "2026-11-30T16:17:50.241085+00:00",
+      "run_id": "46460132826",
+      "source_commit": "2adbeb2c268eb28510583187c8a5d61388ed6f7c",
+      "study": "index_mix"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 """Monthly end-close DCA, historical proxies disclosed. No personal amounts."""
-import io, zipfile, urllib.request, json
+import io, zipfile, urllib.request, json, hashlib, os, sys
 from pathlib import Path
 import pandas as pd
 import numpy as np
@@ -42,6 +42,14 @@ r=pd.DataFrame({"sp":sp,"nd":ndtr.combine_first(ndp),"div":schd.combine_first(dp
 assert len(r)==360 and not r.isna().any().any(), r.isna().sum()
 out=Path("results/index_mix");out.mkdir(parents=True,exist_ok=True)
 r.assign(nasdaq_proxy=ndtr.reindex(idx).isna(),div_proxy=schd.reindex(idx).isna()).to_csv(out/"monthly_inputs.csv")
+# Cache identity includes full input, calculation code and numerical-library versions.
+key=hashlib.sha256((hashlib.sha256((out/"monthly_inputs.csv").read_bytes()).hexdigest()+hashlib.sha256(Path(__file__).read_bytes()).hexdigest()+pd.__version__+np.__version__+__import__("scipy").__version__).encode()).hexdigest()
+manifest=out/"calculation_cache.json"
+if manifest.exists() and os.getenv("FORCE_RECALC")!="1":
+    m=json.loads(manifest.read_text())
+    if m.get("key")==key and all((out/n).exists() and hashlib.sha256((out/n).read_bytes()).hexdigest()==h for n,h in m.get("outputs",{}).items()) and set(m.get("outputs",{}))=={"annual.csv","annual.json"}:
+        print("Identical input and code: reusing verified output")
+        sys.exit(0)
 rows=[]
 for name,w in {"active":[.4,.4,.2],"existing":[.6067,.2145,.1788],"sp500":[1,0,0]}.items():
     for currency in ("KRW","USD"):
@@ -69,3 +77,5 @@ for name,w in {"active":[.4,.4,.2],"existing":[.6067,.2145,.1788],"sp500":[1,0,0
 pd.DataFrame(rows).to_csv(out/"annual.csv",index=False)
 pd.DataFrame(rows).to_json(out/"annual.json",orient="records")
 print(pd.DataFrame(rows).query("year==2025 and rebalance==True").to_string(index=False))
+
+manifest.write_text(json.dumps({"key":key,"outputs":{n:hashlib.sha256((out/n).read_bytes()).hexdigest() for n in ("annual.csv","annual.json")}},indent=2)+"\n")

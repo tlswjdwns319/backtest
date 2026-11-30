@@ -1,0 +1,10 @@
+{
+  "fair_base": 303.2049010862,
+  "hypothesis": "control",
+  "mos": 5.8326603591,
+  "observed_price": 285.5199890137,
+  "observed_utc": "2026-11-30T16:26:36.475374+00:00",
+  "price_date": "2026-11-30",
+  "source_commit": "85f69cc4d659bb3de6bc0a5cf66f80634f685618",
+  "ticker": "GOOG"
+}

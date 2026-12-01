@@ -31,6 +31,12 @@ def run(prices,start,end):
             # Late-month weekends: next trading session, except common terminal liquidation.
             buys.append(dates[i])
         schedules[day]=pd.Series(buys).value_counts().to_dict()
+    daily={}
+    for m in months:
+        sessions=dates[dates.to_period("M")==m]
+        if not len(sessions): raise RuntimeError("No sessions in "+str(m))
+        for d in sessions: daily[d]=1/len(sessions)
+    schedules["daily"]=daily
     results=[]
     for day,buys in schedules.items():
         h=np.zeros(3); prev=None
@@ -45,7 +51,7 @@ def run(prices,start,end):
             prev=p
         principal=len(months)*100
         results.append(dict(day=day,months=len(months),principal=principal,final=float(h.sum()),return_pct=float((h.sum()/principal-1)*100)))
-    return sorted(results,key=lambda a:(-a["final"],a["day"]))
+    return sorted(results,key=lambda a:(-a["final"],str(a["day"])))
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
     start="2011-12-01"; end="2026-01-01"

@@ -1,32 +1,32 @@
 {
   "360750": {
-    "start": 24345.0,
+    "start": 28300.0,
     "end": 24185.0,
-    "total_return": 0.0005906875004544343,
-    "distributions": 188.0
+    "total_return": -0.14127672977913397,
+    "distributions": 126.0
   },
   "379810": {
-    "start": 23515.0,
+    "start": 30250.0,
     "end": 23725.0,
-    "total_return": 0.01741989845232772,
-    "distributions": 222.0
+    "total_return": -0.21112053005696896,
+    "distributions": 154.0
   },
   "458730": {
-    "start": 14910.0,
+    "start": 15540.0,
     "end": 14945.0,
-    "total_return": 0.0214095359223776,
-    "distributions": 285.0
+    "total_return": -0.02446437486645392,
+    "distributions": 216.0
   },
   "482730": {
-    "start": 11365.0,
+    "start": 12980.0,
     "end": 10540.0,
-    "total_return": -0.0032814353760952653,
-    "distributions": 858.0
+    "total_return": -0.14170950977936292,
+    "distributions": 649.0
   },
   "0008S0": {
-    "start": 10370.0,
+    "start": 10580.0,
     "end": 9700.0,
-    "total_return": 0.013304105081333173,
-    "distributions": 803.0
+    "total_return": -0.026516659856817726,
+    "distributions": 600.0
   }
 }

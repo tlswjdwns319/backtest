@@ -1,0 +1,222 @@
+{
+  "rules": {
+    "mos_ge_20": {
+      "status": "descriptive",
+      "coverage": 236,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 22,
+            "tickers": 7,
+            "median_excess": 0.0935519,
+            "win_rate": 0.7272727272727273
+          },
+          "control": {
+            "n": 102,
+            "tickers": 15,
+            "median_excess": 0.024337249999999998,
+            "win_rate": 0.5686274509803921
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 13,
+            "tickers": 6,
+            "median_excess": 0.051493,
+            "win_rate": 0.5384615384615384
+          },
+          "control": {
+            "n": 99,
+            "tickers": 17,
+            "median_excess": -0.0167893,
+            "win_rate": 0.48484848484848486
+          }
+        }
+      }
+    },
+    "per_le_15": {
+      "status": "descriptive",
+      "coverage": 207,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 37,
+            "tickers": 10,
+            "median_excess": 0.0309814,
+            "win_rate": 0.6486486486486487
+          },
+          "control": {
+            "n": 64,
+            "tickers": 14,
+            "median_excess": 0.0392238,
+            "win_rate": 0.546875
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 23,
+            "tickers": 8,
+            "median_excess": 0.0249009,
+            "win_rate": 0.5217391304347826
+          },
+          "control": {
+            "n": 83,
+            "tickers": 16,
+            "median_excess": -0.0259039,
+            "win_rate": 0.4819277108433735
+          }
+        }
+      }
+    },
+    "roic_ge_15pct": {
+      "status": "descriptive",
+      "coverage": 83,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 30,
+            "tickers": 7,
+            "median_excess": 0.027175449999999997,
+            "win_rate": 0.5333333333333333
+          },
+          "control": {
+            "n": 9,
+            "tickers": 5,
+            "median_excess": 0.0705994,
+            "win_rate": 0.6666666666666666
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 34,
+            "tickers": 8,
+            "median_excess": -0.0016541999999999998,
+            "win_rate": 0.5
+          },
+          "control": {
+            "n": 10,
+            "tickers": 5,
+            "median_excess": 0.10005610000000001,
+            "win_rate": 0.8
+          }
+        }
+      }
+    },
+    "buyback_yield_ge_2pct": {
+      "status": "descriptive",
+      "coverage": 178,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 49,
+            "tickers": 12,
+            "median_excess": 0.0332851,
+            "win_rate": 0.5714285714285714
+          },
+          "control": {
+            "n": 39,
+            "tickers": 12,
+            "median_excess": 0.034675,
+            "win_rate": 0.6153846153846154
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 33,
+            "tickers": 9,
+            "median_excess": -0.0167893,
+            "win_rate": 0.48484848484848486
+          },
+          "control": {
+            "n": 57,
+            "tickers": 14,
+            "median_excess": -0.0489567,
+            "win_rate": 0.45614035087719296
+          }
+        }
+      }
+    },
+    "div_growth_ge_5pct": {
+      "status": "descriptive",
+      "coverage": 154,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 57,
+            "tickers": 10,
+            "median_excess": 0.0388359,
+            "win_rate": 0.5789473684210527
+          },
+          "control": {
+            "n": 16,
+            "tickers": 6,
+            "median_excess": 0.042976249999999994,
+            "win_rate": 0.625
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 48,
+            "tickers": 10,
+            "median_excess": -0.03585345,
+            "win_rate": 0.4791666666666667
+          },
+          "control": {
+            "n": 33,
+            "tickers": 9,
+            "median_excess": 0.0526027,
+            "win_rate": 0.6060606060606061
+          }
+        }
+      }
+    },
+    "debt_reduction": {
+      "status": "descriptive",
+      "coverage": 174,
+      "groups": {
+        "through_2018": {
+          "signal": {
+            "n": 26,
+            "tickers": 10,
+            "median_excess": 0.0613673,
+            "win_rate": 0.6538461538461539
+          },
+          "control": {
+            "n": 60,
+            "tickers": 13,
+            "median_excess": 0.0194228,
+            "win_rate": 0.55
+          }
+        },
+        "2019_onward": {
+          "signal": {
+            "n": 43,
+            "tickers": 13,
+            "median_excess": -0.0398849,
+            "win_rate": 0.4186046511627907
+          },
+          "control": {
+            "n": 45,
+            "tickers": 12,
+            "median_excess": 0.0455097,
+            "win_rate": 0.5555555555555556
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Selected surviving companies, not historical universe",
+    "One observation per ticker/calendar year; adjacent years can still overlap",
+    "No sector adjustment, causal inference or significance claim",
+    "Existing forward return convention inherited; not a live executable signal"
+  ],
+  "coverage": {
+    "rows": 2549,
+    "errors": {
+      "BRK-B": "multi-class capitalization excluded",
+      "GOOG": "multi-class capitalization excluded"
+    },
+    "method": "SEC first annual filings, each field filed strictly before signal, gross repurchases not net issuance, approximate ROIC excluding financials, long-term debt only"
+  }
+}

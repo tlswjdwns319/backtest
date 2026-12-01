@@ -1,0 +1,8 @@
+{
+  "rows": 2549,
+  "errors": {
+    "BRK-B": "multi-class capitalization excluded",
+    "GOOG": "multi-class capitalization excluded"
+  },
+  "method": "SEC first annual filings, each field filed strictly before signal, gross repurchases not net issuance, approximate ROIC excluding financials, long-term debt only"
+}

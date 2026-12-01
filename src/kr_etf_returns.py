@@ -6,9 +6,9 @@ out={}
 for code in ["360750","379810","458730","482730","0008S0"]:
     t=yf.Ticker(code+".KS")
     try:
-        h=t.history(start="2026-05-29",end="2026-12-01",auto_adjust=False,actions=True)
+        h=t.history(start="2026-04-30",end="2026-12-01",auto_adjust=False,actions=True)
         h.index=h.index.tz_localize(None)
-        a=h.loc["2026-05-29"]; b=h.loc["2026-11-30"]
+        a=h.loc["2026-04-30"]; b=h.loc["2026-11-30"]
         out[code]={"start":float(a["Close"]),"end":float(b["Close"]),"total_return":float(b["Adj Close"]/a["Adj Close"]-1),"distributions":float(h.iloc[1:]["Dividends"].sum())}
     except Exception as e: out[code]={"error":str(e)}
 p=Path("results/kr_etf_returns.json")

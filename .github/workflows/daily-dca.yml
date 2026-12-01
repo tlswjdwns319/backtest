@@ -81,10 +81,11 @@ jobs:
           w=np.array([.4,.4,.2])
           budget=1_500_000
           months=pd.Series(dates,index=dates).groupby(dates.to_period("M"))
-          flows={name:pd.Series(0.,index=dates) for name in ["monthly18","daily"]}
+          flows={name:pd.Series(0.,index=dates) for name in ["monthly1","monthly18","daily"]}
           for _,group in months:
               ds=group.index
               day=ds[ds.day>=18][0]
+              flows["monthly1"].loc[ds[0]]=budget
               flows["monthly18"].loc[day]=budget
               flows["daily"].loc[ds]=budget/len(ds)
           years=pd.Series(dates,index=dates).groupby(dates.year).last()
@@ -114,8 +115,8 @@ jobs:
                   prior_value=value
               return {"principal":round(invested),"final":round(value),"gain_pct":100*(value/invested-1),"flow_adjusted_mdd_pct":100*mdd,"annual":annual}
           result={k:sim(v) for k,v in flows.items()}
-          assert result["daily"]["principal"]==result["monthly18"]["principal"]==budget*len(months)
-          report={"period":[str(dates[0].date()),str(dates[-1].date())],"trading_days":len(dates),"months":len(months),"weights":w.tolist(),"monthly_budget_krw":budget,"fx":"FRED DEXKOUS same-date or last available","dividend_proxy":"IWD (value, not dividend index), then DVY, then SCHD; not identical to prior monthly proxy","switches":switches,"assumptions":"Adjusted ETF close; annual year-end rebalance; contributions available beginning of month; monthly purchase first session on or after 18th; no taxes, transaction costs or idle-cash interest; fractional shares; ETF expenses embedded","results":result,"daily_minus_monthly_krw":result["daily"]["final"]-result["monthly18"]["final"]}
+          assert result["daily"]["principal"]==result["monthly18"]["principal"]==result["monthly1"]["principal"]==budget*len(months)
+          report={"period":[str(dates[0].date()),str(dates[-1].date())],"trading_days":len(dates),"months":len(months),"weights":w.tolist(),"monthly_budget_krw":budget,"fx":"FRED DEXKOUS same-date or last available","dividend_proxy":"IWD (value, not dividend index), then DVY, then SCHD; not identical to prior monthly proxy","switches":switches,"assumptions":"Adjusted ETF close; annual year-end rebalance; contributions available beginning of month; monthly purchase first session of month or first session on or after 18th; no taxes, transaction costs or idle-cash interest; fractional shares; ETF expenses embedded","results":result,"daily_minus_monthly_krw":result["daily"]["final"]-result["monthly18"]["final"],"daily_minus_monthly1_krw":result["daily"]["final"]-result["monthly1"]["final"]}
           out=Path("/tmp/daily-dca")
           out.mkdir(exist_ok=True)
           payload=json.dumps(report,indent=2,allow_nan=False)

@@ -19,7 +19,7 @@ def test_mc_zero_and_determinism():
     r=np.zeros((36,3))
     a=simulate(r,**kw)
     assert a==simulate(r,**kw)
-    assert a["ending_real_assets"]["50"]==124
+    assert np.isclose(a["ending_real_assets"]["50"],124,rtol=0,atol=1e-10)
     assert a["milestones"]["200"]["probability"]==0
 
 def test_retirement_failure():

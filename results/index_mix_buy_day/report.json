@@ -1,0 +1,872 @@
+{
+  "sources": [
+    "Yahoo adjusted SPY",
+    "Yahoo adjusted QQQ",
+    "Yahoo adjusted SCHD",
+    "Yahoo USDKRW"
+  ],
+  "weights": [
+    0.4,
+    0.4,
+    0.2
+  ],
+  "purchase": "US close, next US trading day; nonexistent calendar dates clipped to month end; terminal orders clipped to last trading session",
+  "annual_rebalance": true,
+  "limitations": [
+    "Proxy portfolio, not live Korean ETF",
+    "No tax or additional Korean ETF fees",
+    "FX close may not coincide with US equity close",
+    "No 30-year SCHD history; no invented daily proxies",
+    "Contribution dates differ; cash interest excluded"
+  ],
+  "windows": {
+    "2012-01-01/2025-12-31": [
+      {
+        "day": 1,
+        "months": 168,
+        "principal": 16800,
+        "final": 72294.30663657951,
+        "return_pct": 330.32325378916374
+      },
+      {
+        "day": 2,
+        "months": 168,
+        "principal": 16800,
+        "final": 72292.69919125497,
+        "return_pct": 330.313685662232
+      },
+      {
+        "day": 3,
+        "months": 168,
+        "principal": 16800,
+        "final": 72274.6482857583,
+        "return_pct": 330.20623979618034
+      },
+      {
+        "day": 4,
+        "months": 168,
+        "principal": 16800,
+        "final": 72245.07260459405,
+        "return_pct": 330.03019407496464
+      },
+      {
+        "day": 5,
+        "months": 168,
+        "principal": 16800,
+        "final": 72163.72322276825,
+        "return_pct": 329.5459715640968
+      },
+      {
+        "day": 6,
+        "months": 168,
+        "principal": 16800,
+        "final": 72142.97866477502,
+        "return_pct": 329.4224920522322
+      },
+      {
+        "day": 7,
+        "months": 168,
+        "principal": 16800,
+        "final": 72076.86716070739,
+        "return_pct": 329.0289711946868
+      },
+      {
+        "day": 11,
+        "months": 168,
+        "principal": 16800,
+        "final": 72061.68252620171,
+        "return_pct": 328.93858646548637
+      },
+      {
+        "day": 9,
+        "months": 168,
+        "principal": 16800,
+        "final": 72030.26422386568,
+        "return_pct": 328.75157276110525
+      },
+      {
+        "day": 12,
+        "months": 168,
+        "principal": 16800,
+        "final": 71991.09377734258,
+        "return_pct": 328.51841534132495
+      },
+      {
+        "day": 8,
+        "months": 168,
+        "principal": 16800,
+        "final": 71988.7280376379,
+        "return_pct": 328.5043335573685
+      },
+      {
+        "day": 10,
+        "months": 168,
+        "principal": 16800,
+        "final": 71987.31127074969,
+        "return_pct": 328.49590042112914
+      },
+      {
+        "day": 13,
+        "months": 168,
+        "principal": 16800,
+        "final": 71927.85885304329,
+        "return_pct": 328.14201698240055
+      },
+      {
+        "day": 14,
+        "months": 168,
+        "principal": 16800,
+        "final": 71832.70207456624,
+        "return_pct": 327.5756075867038
+      },
+      {
+        "day": 15,
+        "months": 168,
+        "principal": 16800,
+        "final": 71757.48598638605,
+        "return_pct": 327.1278927761074
+      },
+      {
+        "day": 16,
+        "months": 168,
+        "principal": 16800,
+        "final": 71643.45738733935,
+        "return_pct": 326.4491511151152
+      },
+      {
+        "day": 17,
+        "months": 168,
+        "principal": 16800,
+        "final": 71593.29171818163,
+        "return_pct": 326.15054594155725
+      },
+      {
+        "day": 21,
+        "months": 168,
+        "principal": 16800,
+        "final": 71533.87478374816,
+        "return_pct": 325.7968737127867
+      },
+      {
+        "day": 20,
+        "months": 168,
+        "principal": 16800,
+        "final": 71524.99055009193,
+        "return_pct": 325.7439913695948
+      },
+      {
+        "day": 18,
+        "months": 168,
+        "principal": 16800,
+        "final": 71512.46857566634,
+        "return_pct": 325.66945580753776
+      },
+      {
+        "day": 23,
+        "months": 168,
+        "principal": 16800,
+        "final": 71507.30798427208,
+        "return_pct": 325.63873800161946
+      },
+      {
+        "day": 24,
+        "months": 168,
+        "principal": 16800,
+        "final": 71484.67800210125,
+        "return_pct": 325.5040357267932
+      },
+      {
+        "day": 19,
+        "months": 168,
+        "principal": 16800,
+        "final": 71478.06710348891,
+        "return_pct": 325.46468513981495
+      },
+      {
+        "day": 25,
+        "months": 168,
+        "principal": 16800,
+        "final": 71472.23763250085,
+        "return_pct": 325.4299859077432
+      },
+      {
+        "day": 22,
+        "months": 168,
+        "principal": 16800,
+        "final": 71448.39745481839,
+        "return_pct": 325.2880800882047
+      },
+      {
+        "day": 26,
+        "months": 168,
+        "principal": 16800,
+        "final": 71380.67111949192,
+        "return_pct": 324.88494713983283
+      },
+      {
+        "day": 27,
+        "months": 168,
+        "principal": 16800,
+        "final": 71379.81982470042,
+        "return_pct": 324.8798799089311
+      },
+      {
+        "day": 30,
+        "months": 168,
+        "principal": 16800,
+        "final": 71345.66397572937,
+        "return_pct": 324.67657128410343
+      },
+      {
+        "day": 28,
+        "months": 168,
+        "principal": 16800,
+        "final": 71343.50542714866,
+        "return_pct": 324.66372278064676
+      },
+      {
+        "day": 29,
+        "months": 168,
+        "principal": 16800,
+        "final": 71334.91263084713,
+        "return_pct": 324.61257518361384
+      }
+    ],
+    "2012-01-01/2018-12-31": [
+      {
+        "day": 2,
+        "months": 84,
+        "principal": 8400,
+        "final": 12655.280657833435,
+        "return_pct": 50.658103069445644
+      },
+      {
+        "day": 4,
+        "months": 84,
+        "principal": 8400,
+        "final": 12653.672413462866,
+        "return_pct": 50.63895730312935
+      },
+      {
+        "day": 1,
+        "months": 84,
+        "principal": 8400,
+        "final": 12645.503762808847,
+        "return_pct": 50.54171146201008
+      },
+      {
+        "day": 3,
+        "months": 84,
+        "principal": 8400,
+        "final": 12640.956829493969,
+        "return_pct": 50.48758130349964
+      },
+      {
+        "day": 5,
+        "months": 84,
+        "principal": 8400,
+        "final": 12632.651567792183,
+        "return_pct": 50.388709140383135
+      },
+      {
+        "day": 6,
+        "months": 84,
+        "principal": 8400,
+        "final": 12628.07938709042,
+        "return_pct": 50.33427841774309
+      },
+      {
+        "day": 11,
+        "months": 84,
+        "principal": 8400,
+        "final": 12622.445399904802,
+        "return_pct": 50.26720714172384
+      },
+      {
+        "day": 9,
+        "months": 84,
+        "principal": 8400,
+        "final": 12617.548075432058,
+        "return_pct": 50.208905659905454
+      },
+      {
+        "day": 10,
+        "months": 84,
+        "principal": 8400,
+        "final": 12614.779968967356,
+        "return_pct": 50.175952011516145
+      },
+      {
+        "day": 7,
+        "months": 84,
+        "principal": 8400,
+        "final": 12610.0997144147,
+        "return_pct": 50.12023469541309
+      },
+      {
+        "day": 12,
+        "months": 84,
+        "principal": 8400,
+        "final": 12601.663746194545,
+        "return_pct": 50.01980650231601
+      },
+      {
+        "day": 13,
+        "months": 84,
+        "principal": 8400,
+        "final": 12601.061409234033,
+        "return_pct": 50.01263582421467
+      },
+      {
+        "day": 8,
+        "months": 84,
+        "principal": 8400,
+        "final": 12600.16667203377,
+        "return_pct": 50.001984190878225
+      },
+      {
+        "day": 14,
+        "months": 84,
+        "principal": 8400,
+        "final": 12572.651796678674,
+        "return_pct": 49.674426150936604
+      },
+      {
+        "day": 15,
+        "months": 84,
+        "principal": 8400,
+        "final": 12568.207706867215,
+        "return_pct": 49.62152031984779
+      },
+      {
+        "day": 16,
+        "months": 84,
+        "principal": 8400,
+        "final": 12545.129327856033,
+        "return_pct": 49.346777712571836
+      },
+      {
+        "day": 17,
+        "months": 84,
+        "principal": 8400,
+        "final": 12540.500113324395,
+        "return_pct": 49.29166801576661
+      },
+      {
+        "day": 24,
+        "months": 84,
+        "principal": 8400,
+        "final": 12521.85815976993,
+        "return_pct": 49.069739997261074
+      },
+      {
+        "day": 23,
+        "months": 84,
+        "principal": 8400,
+        "final": 12519.446284610078,
+        "return_pct": 49.04102719773902
+      },
+      {
+        "day": 25,
+        "months": 84,
+        "principal": 8400,
+        "final": 12518.280000582254,
+        "return_pct": 49.027142864074456
+      },
+      {
+        "day": 21,
+        "months": 84,
+        "principal": 8400,
+        "final": 12516.81991637336,
+        "return_pct": 49.009760909206676
+      },
+      {
+        "day": 20,
+        "months": 84,
+        "principal": 8400,
+        "final": 12514.151341790339,
+        "return_pct": 48.97799216417069
+      },
+      {
+        "day": 18,
+        "months": 84,
+        "principal": 8400,
+        "final": 12512.058806720943,
+        "return_pct": 48.95308103239218
+      },
+      {
+        "day": 19,
+        "months": 84,
+        "principal": 8400,
+        "final": 12506.915162231195,
+        "return_pct": 48.89184716941899
+      },
+      {
+        "day": 30,
+        "months": 84,
+        "principal": 8400,
+        "final": 12503.642419864707,
+        "return_pct": 48.85288595077033
+      },
+      {
+        "day": 22,
+        "months": 84,
+        "principal": 8400,
+        "final": 12502.663796175715,
+        "return_pct": 48.84123566875851
+      },
+      {
+        "day": 26,
+        "months": 84,
+        "principal": 8400,
+        "final": 12502.603130209027,
+        "return_pct": 48.840513454869374
+      },
+      {
+        "day": 29,
+        "months": 84,
+        "principal": 8400,
+        "final": 12500.860984101655,
+        "return_pct": 48.8197736202578
+      },
+      {
+        "day": 27,
+        "months": 84,
+        "principal": 8400,
+        "final": 12498.860226680956,
+        "return_pct": 48.79595507953518
+      },
+      {
+        "day": 28,
+        "months": 84,
+        "principal": 8400,
+        "final": 12495.884391095433,
+        "return_pct": 48.76052846542183
+      }
+    ],
+    "2019-01-01/2025-12-31": [
+      {
+        "day": 1,
+        "months": 84,
+        "principal": 8400,
+        "final": 17902.11387873646,
+        "return_pct": 113.12040331829122
+      },
+      {
+        "day": 3,
+        "months": 84,
+        "principal": 8400,
+        "final": 17902.013283616936,
+        "return_pct": 113.11920575734446
+      },
+      {
+        "day": 2,
+        "months": 84,
+        "principal": 8400,
+        "final": 17858.453007251504,
+        "return_pct": 112.60063103870839
+      },
+      {
+        "day": 7,
+        "months": 84,
+        "principal": 8400,
+        "final": 17836.958080982844,
+        "return_pct": 112.34473905931956
+      },
+      {
+        "day": 5,
+        "months": 84,
+        "principal": 8400,
+        "final": 17826.811700202135,
+        "return_pct": 112.22394881193019
+      },
+      {
+        "day": 6,
+        "months": 84,
+        "principal": 8400,
+        "final": 17825.73349467038,
+        "return_pct": 112.21111303179026
+      },
+      {
+        "day": 4,
+        "months": 84,
+        "principal": 8400,
+        "final": 17817.743973220015,
+        "return_pct": 112.11599968119063
+      },
+      {
+        "day": 8,
+        "months": 84,
+        "principal": 8400,
+        "final": 17791.544021777,
+        "return_pct": 111.80409549734524
+      },
+      {
+        "day": 12,
+        "months": 84,
+        "principal": 8400,
+        "final": 17787.47038604417,
+        "return_pct": 111.75559983385916
+      },
+      {
+        "day": 11,
+        "months": 84,
+        "principal": 8400,
+        "final": 17768.67086412845,
+        "return_pct": 111.53179600152919
+      },
+      {
+        "day": 9,
+        "months": 84,
+        "principal": 8400,
+        "final": 17758.31745740406,
+        "return_pct": 111.40854115957212
+      },
+      {
+        "day": 14,
+        "months": 84,
+        "principal": 8400,
+        "final": 17753.86798229046,
+        "return_pct": 111.35557121774356
+      },
+      {
+        "day": 10,
+        "months": 84,
+        "principal": 8400,
+        "final": 17727.270979761535,
+        "return_pct": 111.03894023525638
+      },
+      {
+        "day": 13,
+        "months": 84,
+        "principal": 8400,
+        "final": 17726.82629787737,
+        "return_pct": 111.03364640330201
+      },
+      {
+        "day": 20,
+        "months": 84,
+        "principal": 8400,
+        "final": 17697.78486886187,
+        "return_pct": 110.68791510549842
+      },
+      {
+        "day": 15,
+        "months": 84,
+        "principal": 8400,
+        "final": 17697.767288339823,
+        "return_pct": 110.68770581356931
+      },
+      {
+        "day": 21,
+        "months": 84,
+        "principal": 8400,
+        "final": 17695.190744215266,
+        "return_pct": 110.65703266922937
+      },
+      {
+        "day": 18,
+        "months": 84,
+        "principal": 8400,
+        "final": 17694.263529996686,
+        "return_pct": 110.64599440472244
+      },
+      {
+        "day": 16,
+        "months": 84,
+        "principal": 8400,
+        "final": 17683.005880482917,
+        "return_pct": 110.51197476765378
+      },
+      {
+        "day": 19,
+        "months": 84,
+        "principal": 8400,
+        "final": 17681.98645142281,
+        "return_pct": 110.4998387074144
+      },
+      {
+        "day": 22,
+        "months": 84,
+        "principal": 8400,
+        "final": 17670.603232957958,
+        "return_pct": 110.36432420188045
+      },
+      {
+        "day": 23,
+        "months": 84,
+        "principal": 8400,
+        "final": 17657.327128885634,
+        "return_pct": 110.20627534387661
+      },
+      {
+        "day": 17,
+        "months": 84,
+        "principal": 8400,
+        "final": 17652.75188379369,
+        "return_pct": 110.1518081404011
+      },
+      {
+        "day": 25,
+        "months": 84,
+        "principal": 8400,
+        "final": 17627.27332266608,
+        "return_pct": 109.84849193650095
+      },
+      {
+        "day": 24,
+        "months": 84,
+        "principal": 8400,
+        "final": 17624.322931415496,
+        "return_pct": 109.81336823113685
+      },
+      {
+        "day": 27,
+        "months": 84,
+        "principal": 8400,
+        "final": 17618.385922603284,
+        "return_pct": 109.742689554801
+      },
+      {
+        "day": 26,
+        "months": 84,
+        "principal": 8400,
+        "final": 17603.13784057338,
+        "return_pct": 109.56116476873072
+      },
+      {
+        "day": 28,
+        "months": 84,
+        "principal": 8400,
+        "final": 17594.871507228447,
+        "return_pct": 109.4627560384339
+      },
+      {
+        "day": 29,
+        "months": 84,
+        "principal": 8400,
+        "final": 17564.872857024195,
+        "return_pct": 109.10562925028802
+      },
+      {
+        "day": 30,
+        "months": 84,
+        "principal": 8400,
+        "final": 17563.660393029822,
+        "return_pct": 109.09119515511692
+      }
+    ],
+    "2020-01-01/2025-12-31": [
+      {
+        "day": 1,
+        "months": 72,
+        "principal": 7200,
+        "final": 13618.293301512804,
+        "return_pct": 89.14296252101117
+      },
+      {
+        "day": 3,
+        "months": 72,
+        "principal": 7200,
+        "final": 13615.45717045732,
+        "return_pct": 89.10357181190724
+      },
+      {
+        "day": 7,
+        "months": 72,
+        "principal": 7200,
+        "final": 13586.983829892206,
+        "return_pct": 88.70810874850285
+      },
+      {
+        "day": 6,
+        "months": 72,
+        "principal": 7200,
+        "final": 13583.044666145743,
+        "return_pct": 88.65339814091308
+      },
+      {
+        "day": 5,
+        "months": 72,
+        "principal": 7200,
+        "final": 13576.116853918815,
+        "return_pct": 88.55717852665022
+      },
+      {
+        "day": 2,
+        "months": 72,
+        "principal": 7200,
+        "final": 13575.792260785727,
+        "return_pct": 88.55267028869065
+      },
+      {
+        "day": 12,
+        "months": 72,
+        "principal": 7200,
+        "final": 13570.072907955646,
+        "return_pct": 88.4732348327173
+      },
+      {
+        "day": 4,
+        "months": 72,
+        "principal": 7200,
+        "final": 13560.216912497652,
+        "return_pct": 88.33634600691182
+      },
+      {
+        "day": 8,
+        "months": 72,
+        "principal": 7200,
+        "final": 13555.841704014745,
+        "return_pct": 88.27557922242701
+      },
+      {
+        "day": 11,
+        "months": 72,
+        "principal": 7200,
+        "final": 13540.444328859185,
+        "return_pct": 88.06172678971089
+      },
+      {
+        "day": 14,
+        "months": 72,
+        "principal": 7200,
+        "final": 13535.013033041436,
+        "return_pct": 87.98629212557549
+      },
+      {
+        "day": 9,
+        "months": 72,
+        "principal": 7200,
+        "final": 13532.374712561368,
+        "return_pct": 87.94964878557457
+      },
+      {
+        "day": 20,
+        "months": 72,
+        "principal": 7200,
+        "final": 13520.340466040616,
+        "return_pct": 87.78250647278634
+      },
+      {
+        "day": 21,
+        "months": 72,
+        "principal": 7200,
+        "final": 13519.985473772804,
+        "return_pct": 87.77757602462228
+      },
+      {
+        "day": 18,
+        "months": 72,
+        "principal": 7200,
+        "final": 13517.688521460706,
+        "return_pct": 87.74567390917647
+      },
+      {
+        "day": 13,
+        "months": 72,
+        "principal": 7200,
+        "final": 13512.284875335557,
+        "return_pct": 87.67062326854942
+      },
+      {
+        "day": 10,
+        "months": 72,
+        "principal": 7200,
+        "final": 13508.666927091774,
+        "return_pct": 87.62037398738573
+      },
+      {
+        "day": 15,
+        "months": 72,
+        "principal": 7200,
+        "final": 13508.376601985363,
+        "return_pct": 87.61634169424116
+      },
+      {
+        "day": 19,
+        "months": 72,
+        "principal": 7200,
+        "final": 13504.681009581984,
+        "return_pct": 87.56501402197199
+      },
+      {
+        "day": 16,
+        "months": 72,
+        "principal": 7200,
+        "final": 13499.501001460796,
+        "return_pct": 87.49306946473328
+      },
+      {
+        "day": 22,
+        "months": 72,
+        "principal": 7200,
+        "final": 13488.83131891261,
+        "return_pct": 87.34487942934179
+      },
+      {
+        "day": 23,
+        "months": 72,
+        "principal": 7200,
+        "final": 13476.24912759554,
+        "return_pct": 87.17012677216027
+      },
+      {
+        "day": 17,
+        "months": 72,
+        "principal": 7200,
+        "final": 13474.168476978648,
+        "return_pct": 87.14122884692566
+      },
+      {
+        "day": 25,
+        "months": 72,
+        "principal": 7200,
+        "final": 13454.529589147423,
+        "return_pct": 86.86846651593643
+      },
+      {
+        "day": 24,
+        "months": 72,
+        "principal": 7200,
+        "final": 13449.363914025402,
+        "return_pct": 86.79672102813059
+      },
+      {
+        "day": 27,
+        "months": 72,
+        "principal": 7200,
+        "final": 13442.131166736037,
+        "return_pct": 86.69626620466717
+      },
+      {
+        "day": 26,
+        "months": 72,
+        "principal": 7200,
+        "final": 13432.070553487407,
+        "return_pct": 86.55653546510287
+      },
+      {
+        "day": 28,
+        "months": 72,
+        "principal": 7200,
+        "final": 13425.964330260893,
+        "return_pct": 86.47172680917907
+      },
+      {
+        "day": 30,
+        "months": 72,
+        "principal": 7200,
+        "final": 13410.84842618787,
+        "return_pct": 86.26178369705374
+      },
+      {
+        "day": 29,
+        "months": 72,
+        "principal": 7200,
+        "final": 13401.315365901351,
+        "return_pct": 86.12938008196322
+      }
+    ]
+  }
+}

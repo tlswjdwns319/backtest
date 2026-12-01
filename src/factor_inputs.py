@@ -59,9 +59,13 @@ def main():
             close=m[m.ticker==t].set_index("date").close
             rows.extend(features(raw,dates,close,p["Stock Splits"],t))
         except Exception as e:errors[t]=str(e)
+    if not rows: raise RuntimeError('No historical factor observations; preserve previous results')
     out=Path("results/advanced_research");out.mkdir(parents=True,exist_ok=True)
     cols=["ticker","date","per","roic","buyback_yield","div_growth","debt_growth"]
-    pd.DataFrame(rows,columns=cols).to_csv(out/"factor_inputs.csv",index=False)
+    frame=pd.DataFrame(rows,columns=cols)
+    if frame.duplicated(["ticker","date"]).any(): raise RuntimeError("Duplicate factor inputs")
+    frame=frame.sort_values(["ticker","date"])
+    frame.to_csv(out/"factor_inputs.csv",index=False,float_format="%.10g")
     (out/"factor_coverage.json").write_text(json.dumps({"rows":len(rows),"errors":errors,"method":"SEC first annual filings, each field filed strictly before signal, gross repurchases not net issuance, approximate ROIC excluding financials, long-term debt only"},indent=2))
     print("Factor observations",len(rows),"errors",errors)
 if __name__=="__main__":main()

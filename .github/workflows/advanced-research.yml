@@ -1,0 +1,43 @@
+name: advanced-research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/advanced_research.py','src/factor_inputs.py','tests/test_advanced_research.py','.github/workflows/advanced-research.yml','results/index_mix/monthly_inputs.csv']
+permissions:
+  contents: write
+concurrency:
+  group: advanced-research
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python -m src.factor_inputs
+      - run: python -m src.advanced_research
+      - uses: actions/upload-artifact@v4
+        with:
+          name: advanced-research
+          path: results/advanced_research/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/advanced_research/
+          git diff --cached --quiet || (git commit -m "research: advanced results" && git pull --rebase && git push)
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m src.run_all --out /tmp/regression-results

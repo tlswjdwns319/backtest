@@ -14,6 +14,7 @@ from . import config as C
 from . import backtest as B
 from . import valuation as V
 from . import report as R
+from . import robustness as RB
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -118,6 +119,12 @@ def run(data, outdir):
     save(sigs, "monthly_fair_value")
     save(strat, "strategy_compare")
     save(agg, "strategy_compare_pooled")
+    try:
+        rob = RB.run(fw_df, C.THRESHOLDS, C.HORIZONS)
+    except Exception as e:  # noqa: BLE001
+        rob = pd.DataFrame()
+        errors["robustness"] = f"{e}"
+    save(rob, "robustness")
     save(etf, "etf_compare")
     save(pd.DataFrame(band_rows), "valuation_bands")
 
@@ -133,6 +140,7 @@ def run(data, outdir):
         json.dump(meta, f, ensure_ascii=False, indent=1, default=str)
     with open(os.path.join(outdir, "REPORT.md"), "w") as f:
         f.write(R.build_report(rank, cur_df, summ, strat, agg, etf, meta))
+        f.write("\n" + RB.markdown(rob))
     return meta
 
 
@@ -158,7 +166,7 @@ def main():
     h.update(json.dumps(data.get("errors", {}), sort_keys=True, default=str).encode())
     fingerprint = h.hexdigest()
     manifest = Path(a.out) / "calculation_cache.json"
-    outputs = ["current_valuation.csv", "current_metrics.csv", "backtest_summary.csv", "backtest_signals_forward.csv", "monthly_fair_value.csv", "strategy_compare.csv", "ranking.csv", "REPORT.md", "run_meta.json"]
+    outputs = ["current_valuation.csv", "current_metrics.csv", "backtest_summary.csv", "backtest_signals_forward.csv", "monthly_fair_value.csv", "strategy_compare.csv", "robustness.csv", "ranking.csv", "REPORT.md", "run_meta.json"]
     def filehash(name):
         return hashlib.sha256((Path(a.out)/name).read_bytes()).hexdigest()
     reuse = False

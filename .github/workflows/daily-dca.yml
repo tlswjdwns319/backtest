@@ -1,0 +1,133 @@
+name: daily-dca
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily-dca.yml']
+permissions:
+  contents: read
+concurrency:
+  group: daily-dca
+  cancel-in-progress: true
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy yfinance requests
+      - name: Collect daily data and compare
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os, time, io
+          import numpy as np
+          import pandas as pd
+          import requests
+          import yfinance as yf
+          from pathlib import Path
+          start, end = "2000-08-01", "2026-01-01"
+          def price(symbol):
+              for attempt in range(3):
+                  try:
+                      x = yf.download(symbol, start="2000-07-01", end=end, auto_adjust=True, progress=False, threads=False)
+                      s = x["Close"].squeeze()
+                      if not isinstance(s,pd.Series) or s.empty:
+                          raise ValueError("empty price")
+                      s.index = pd.to_datetime(s.index).tz_localize(None)
+                      s = s.dropna().sort_index()
+                      if s.index.has_duplicates or (s <= 0).any():
+                          raise ValueError("bad price")
+                      print(symbol, len(s), s.index[0], s.index[-1], flush=True)
+                      return s
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(3*(attempt+1))
+          p = {t:price(t) for t in ["SPY","QQQ","IWD","DVY","SCHD"]}
+          dates = p["SPY"].loc[start:"2025-12-31"].index
+          if len(dates)<6200 or dates[0].month!=8 or dates[-1]!=pd.Timestamp("2025-12-31"):
+              raise ValueError("Incomplete SPY calendar")
+          q=p["QQQ"].reindex(dates)
+          if q.isna().any(): raise ValueError("Missing QQQ prices")
+          # Link daily total-return proxies at overlapping closes; no price-level jumps.
+          div = pd.Series(index=dates,dtype=float)
+          div.iloc[0]=1.0
+          active="IWD"
+          switches=[]
+          for i in range(1,len(dates)):
+              d, prev=dates[i],dates[i-1]
+              desired="SCHD" if prev in p["SCHD"].index else ("DVY" if prev in p["DVY"].index else "IWD")
+              if desired!=active:
+                  switches.append({"date":str(d.date()),"proxy":desired})
+                  active=desired
+              s=p[active]
+              if prev not in s.index or d not in s.index:
+                  raise ValueError("Missing dividend proxy observation "+str(d))
+              div.iloc[i]=div.iloc[i-1]*s.loc[d]/s.loc[prev]
+          url="https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2000-07-01&coed=2025-12-31"
+          response=requests.get(url,timeout=35)
+          response.raise_for_status()
+          fx=pd.read_csv(io.StringIO(response.text),index_col=0,parse_dates=True)["DEXKOUS"]
+          fx=pd.to_numeric(fx,errors="coerce").dropna().sort_index()
+          if fx.empty or fx.index.has_duplicates or (fx<=0).any(): raise ValueError("Invalid FX")
+          prior=fx.index.get_indexer(dates,method="pad")
+          if (prior<0).any() or ((dates-fx.index[prior]).days>7).any(): raise ValueError("FX gap")
+          usd=pd.DataFrame({"SP500":p["SPY"].reindex(dates),"Nasdaq100":q,"DividendProxy":div})
+          krw=usd.mul(fx.reindex(dates,method="ffill"),axis=0)
+          if not np.isfinite(krw.to_numpy()).all(): raise ValueError("Nonfinite data")
+          w=np.array([.4,.4,.2])
+          budget=1_500_000
+          months=pd.Series(dates,index=dates).groupby(dates.to_period("M"))
+          flows={name:pd.Series(0.,index=dates) for name in ["monthly18","daily"]}
+          for _,group in months:
+              ds=group.index
+              day=ds[ds.day>=18][0]
+              flows["monthly18"].loc[day]=budget
+              flows["daily"].loc[ds]=budget/len(ds)
+          years=pd.Series(dates,index=dates).groupby(dates.year).last()
+          rebalance=set(years.tolist())
+          def sim(cashflows):
+              units=np.zeros(3)
+              invested=0.
+              annual={}
+              nav=1.
+              peak=1.
+              mdd=0.
+              prior_value=0.
+              for d, row in krw.iterrows():
+                  prices=row.to_numpy()
+                  before=float(units@prices)
+                  if prior_value>0:
+                      nav*=before/prior_value
+                      peak=max(peak,nav)
+                      mdd=min(mdd,nav/peak-1)
+                  cash=float(cashflows.loc[d])
+                  units+=cash*w/prices
+                  invested+=cash
+                  value=float(units@prices)
+                  if d in rebalance:
+                      units=value*w/prices
+                      annual[str(d.year)]={"value":round(value),"principal":round(invested)}
+                  prior_value=value
+              return {"principal":round(invested),"final":round(value),"gain_pct":100*(value/invested-1),"flow_adjusted_mdd_pct":100*mdd,"annual":annual}
+          result={k:sim(v) for k,v in flows.items()}
+          assert result["daily"]["principal"]==result["monthly18"]["principal"]==budget*len(months)
+          report={"period":[str(dates[0].date()),str(dates[-1].date())],"trading_days":len(dates),"months":len(months),"weights":w.tolist(),"monthly_budget_krw":budget,"fx":"FRED DEXKOUS same-date or last available","dividend_proxy":"IWD (value, not dividend index), then DVY, then SCHD; not identical to prior monthly proxy","switches":switches,"assumptions":"Adjusted ETF close; annual year-end rebalance; contributions available beginning of month; monthly purchase first session on or after 18th; no taxes, transaction costs or idle-cash interest; fractional shares; ETF expenses embedded","results":result,"daily_minus_monthly_krw":result["daily"]["final"]-result["monthly18"]["final"]}
+          out=Path("/tmp/daily-dca")
+          out.mkdir(exist_ok=True)
+          payload=json.dumps(report,indent=2,allow_nan=False)
+          (out/"report.json").write_text(payload)
+          # Raw observations are temporary artifacts, not committed to Git.
+          krw.assign(usdkrw=fx.reindex(dates,method="ffill")).to_csv(out/"daily_inputs.csv")
+          print(payload)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+              f.write("## Daily vs monthly DCA\n\n```json\n"+payload+"\n```\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-dca-results
+          path: /tmp/daily-dca/
+          retention-days: 7

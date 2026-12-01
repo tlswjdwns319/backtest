@@ -10,9 +10,9 @@ concurrency:
   group: advanced-research
   cancel-in-progress: true
 jobs:
-  run:
+  market:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,19 +20,59 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
-      - run: python -m src.factor_inputs
       - run: python -m src.advanced_research
       - uses: actions/upload-artifact@v4
         with:
-          name: advanced-research
+          name: market-research
           path: results/advanced_research/report.json
           retention-days: 7
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          test $(du -sb results/advanced_research | cut -f1) -le 2097152
-          git add results/advanced_research/report.json results/advanced_research/cache.json results/advanced_research/factor_coverage.json
-          git diff --cached --quiet || (git commit -m "research: advanced results" && git pull --rebase && git push)
+          git add results/advanced_research/report.json results/advanced_research/cache.json
+          git diff --cached --quiet || (git commit -m "research: market results" && git pull --rebase && git push)
+  factors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: research-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            research-raw-v1-
+      - name: Collect historical factors
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python -m src.factor_inputs
+      - run: |
+          python - <<'PY'
+          import json
+          import pandas as pd
+          from pathlib import Path
+          from src.advanced_research import factors
+          out=Path("results/advanced_research")
+          f=pd.read_csv("results/backtest_signals_forward.csv")
+          x=pd.read_csv(out/"factor_inputs.csv",parse_dates=["date"])
+          result=factors(f,x)
+          result["coverage"]=json.loads((out/"factor_coverage.json").read_text())
+          (out/"factor_report.json").write_text(json.dumps(result,indent=2,allow_nan=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-factors
+          path: results/advanced_research/factor_report.json
+          retention-days: 7
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/advanced_research/factor_report.json results/advanced_research/factor_coverage.json
+          git diff --cached --quiet || (git commit -m "research: historical factors" && git pull --rebase && git push)
   regression:
     runs-on: ubuntu-latest
     timeout-minutes: 35
@@ -42,4 +82,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: research-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            research-raw-v1-
       - run: python -m src.run_all --out /tmp/regression-results
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}

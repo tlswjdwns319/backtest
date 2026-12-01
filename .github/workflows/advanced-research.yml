@@ -8,7 +8,7 @@ permissions:
   contents: write
 concurrency:
   group: advanced-research
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -25,11 +25,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: advanced-research
-          path: results/advanced_research/
+          path: results/advanced_research/report.json
+          retention-days: 7
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/advanced_research/
+          test $(du -sb results/advanced_research | cut -f1) -le 2097152
+          git add results/advanced_research/report.json results/advanced_research/cache.json results/advanced_research/factor_coverage.json
           git diff --cached --quiet || (git commit -m "research: advanced results" && git pull --rebase && git push)
   regression:
     runs-on: ubuntu-latest

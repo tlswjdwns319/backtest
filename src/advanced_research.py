@@ -1,5 +1,5 @@
 """Independent research, no trading. Public output uses normalized units only."""
-import argparse, hashlib, json
+import argparse, hashlib, json, os
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -30,12 +30,14 @@ def simulate(r,n=100000,block=12,years=30,seed=SEED,initial=100,monthly=1,withdr
     Nominal contributions indexed by inflation; annual rebalance; no tax in market model."""
     rng=np.random.default_rng(seed)
     t=12*(years+retire_years)
-    ix=blocks(n,t,len(r),rng,block)
+    # Generate one block of indices at a time instead of retaining n*t indices.
+    starts=None
     h=np.tile(initial*W,(n,1)); peak=np.full(n,initial,dtype=float); dd=np.zeros(n)
     first={k:np.full(n,-1) for k in [200,500,1000,2000]}
     snapshots={}; failed=np.zeros(n,dtype=bool); unit=np.ones(n); up=np.ones(n)
     for i in range(t):
-        ret=1+r[ix[:,i]]
+        if i%block==0: starts=rng.integers(0,len(r),size=n)
+        ret=1+r[(starts+i%block)%len(r)]
         gross=(h*ret).sum(axis=1)/np.maximum(h.sum(axis=1),1e-100)
         unit*=np.where(h.sum(axis=1)>0,gross*(1-fee)**(1/12),1)
         up=np.maximum(up,unit); dd=np.minimum(dd,unit/up-1)
@@ -170,7 +172,21 @@ def main():
     f=pd.read_csv("results/backtest_signals_forward.csv")
     fp=OUT/"factor_inputs.csv"
     features=pd.read_csv(fp,parse_dates=["date"]) if fp.exists() else None
+    # Fingerprint inputs, code, dependencies and run configuration.
+    inputs=[SOURCE,Path("results/backtest_signals_forward.csv"),Path(__file__),Path("src/factor_inputs.py")]
+    if fp.exists(): inputs.append(fp)
+    key=hashlib.sha256(json.dumps({"files":{str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs},"paths":a.paths,"numpy":np.__version__,"pandas":pd.__version__},sort_keys=True).encode()).hexdigest()
+    target=OUT/"report.json"; manifest=OUT/"cache.json"
+    if target.exists() and manifest.exists() and os.getenv("FORCE_RECALC")!="1":
+        try:
+            m=json.loads(manifest.read_text())
+            if m=={"key":key,"sha256":hashlib.sha256(target.read_bytes()).hexdigest()}:
+                print("Identical validated results; reuse");return
+        except (ValueError,OSError): pass
     result={"inputs":{"monthly_sha256":hashlib.sha256(SOURCE.read_bytes()).hexdigest(),"forward_sha256":hashlib.sha256(Path("results/backtest_signals_forward.csv").read_bytes()).hexdigest(),"start":str(r.index[0]),"end":str(r.index[-1])},"monte_carlo":simulate(r.to_numpy(),a.paths,retire_years=0),"sensitivity":[simulate(r.to_numpy(),min(a.paths,10000),block=b,retire_years=0) for b in [3,36]],"stress":stress(r),"optimization":optimize(r),"lifecycle_example":lifecycle(r.to_numpy(),example(),min(a.paths,10000)),"factors":factors(f,features),"limitations":["Monthly historical proxy series, not actual new ETF","Historical bootstrap is conditional on sample, not true future probabilities","Circular blocks preserve within-block joint FX and equity returns but not structural regime changes","All public amounts are illustrative normalized units, no personal financial information"]}
-    (OUT/"report.json").write_text(json.dumps(result,indent=2,allow_nan=False))
+    payload=json.dumps(result,indent=2,allow_nan=False)
+    if len(payload.encode())>1024*1024: raise RuntimeError("Report exceeds 1 MiB")
+    tmp=target.with_suffix(".tmp");tmp.write_text(payload);os.replace(tmp,target)
+    tmp=manifest.with_suffix(".tmp");tmp.write_text(json.dumps({"key":key,"sha256":hashlib.sha256(target.read_bytes()).hexdigest()},sort_keys=True));os.replace(tmp,manifest)
     print("Advanced research complete",a.paths)
 if __name__=="__main__":main()

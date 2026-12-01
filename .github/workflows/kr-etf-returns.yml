@@ -1,0 +1,25 @@
+name: kr-etf-returns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/kr_etf_returns.py','.github/workflows/kr-etf-returns.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance pandas
+      - run: python -m src.kr_etf_returns
+      - if: always()
+        run: |
+          if [ ! -f results/kr_etf_returns.json ]; then exit 1; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/kr_etf_returns.json
+          git diff --cached --quiet || (git commit -m "research: ETF returns" && git pull --rebase && git push)

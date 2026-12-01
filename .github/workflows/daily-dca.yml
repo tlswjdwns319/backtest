@@ -117,6 +117,32 @@ jobs:
           result={k:sim(v) for k,v in flows.items()}
           assert result["daily"]["principal"]==result["monthly18"]["principal"]==result["monthly1"]["principal"]==budget*len(months)
           report={"period":[str(dates[0].date()),str(dates[-1].date())],"trading_days":len(dates),"months":len(months),"weights":w.tolist(),"monthly_budget_krw":budget,"fx":"FRED DEXKOUS same-date or last available","dividend_proxy":"IWD (value, not dividend index), then DVY, then SCHD; not identical to prior monthly proxy","switches":switches,"assumptions":"Adjusted ETF close; annual year-end rebalance; contributions available beginning of month; monthly purchase first session of month or first session on or after 18th; no taxes, transaction costs or idle-cash interest; fractional shares; ETF expenses embedded","results":result,"daily_minus_monthly_krw":result["daily"]["final"]-result["monthly18"]["final"],"daily_minus_monthly1_krw":result["daily"]["final"]-result["monthly1"]["final"]}
+          # Equal holding period, common monthly sample, no look-ahead trade selection.
+          equal=[]
+          samples=[]
+          for _,group in months:
+              ds=group.index
+              if dates.get_loc(ds[-1])+21<len(dates):
+                  samples.append(ds)
+          for day in list(range(1,32))+["daily"]:
+              vals=[]; residual=[]
+              for ds in samples:
+                  p0=krw.loc[ds[0]].to_numpy()
+                  p1=krw.loc[ds[-1]].to_numpy()
+                  picks=ds if day=="daily" else [next((d for d in ds if d.day>=day),ds[-1])]
+                  rr=[]; aa=[]
+                  for d in picks:
+                      i=dates.get_loc(d)
+                      px=krw.loc[d].to_numpy()
+                      rr.append(float(w@(krw.iloc[i+21].to_numpy()/px-1)))
+                      frac=ds.get_loc(d)/(len(ds)-1)
+                      aa.append(float(w@(px/(p0*(p1/p0)**frac)-1)))
+                  vals.append(float(np.mean(rr)))
+                  residual.append(float(np.mean(aa)))
+              equal.append({"day":day,"mean_21d_pct":100*float(np.mean(vals)),"trend_adjusted_price_pct":100*float(np.mean(residual)),"positive_months":sum(v>0 for v in vals),"months":len(vals)})
+          report["equal_holding_rank"]=sorted(equal,key=lambda x:-x["mean_21d_pct"])
+          report["equal_holding_note"]="Each purchase held exactly 21 US sessions. Same months for every strategy; daily averages equal allocations within month. Trend residual is retrospective descriptive only. Month-end fallback for nonexistent dates."
+          report["equal_holding_period"]=[str(samples[0][0].date()),str(samples[-1][-1].date())]
           out=Path("/tmp/daily-dca")
           out.mkdir(exist_ok=True)
           payload=json.dumps(report,indent=2,allow_nan=False)

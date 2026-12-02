@@ -1,0 +1,3670 @@
+{
+  "days": 5031,
+  "annual": [
+    {
+      "date": "2006-12-29",
+      "principal": 2510000,
+      "BRK-B": {
+        "value": 2868453,
+        "profit": 358453,
+        "return_pct": 14.281
+      },
+      "SPY": {
+        "value": 2675082,
+        "profit": 165082,
+        "return_pct": 6.577
+      }
+    },
+    {
+      "date": "2007-12-31",
+      "principal": 5020000,
+      "BRK-B": {
+        "value": 6846145,
+        "profit": 1826145,
+        "return_pct": 36.3774
+      },
+      "SPY": {
+        "value": 5362736,
+        "profit": 342736,
+        "return_pct": 6.8274
+      }
+    },
+    {
+      "date": "2008-12-31",
+      "principal": 7550000,
+      "BRK-B": {
+        "value": 8604394,
+        "profit": 1054394,
+        "return_pct": 13.9655
+      },
+      "SPY": {
+        "value": 6804895,
+        "profit": -745105,
+        "return_pct": -9.8689
+      }
+    },
+    {
+      "date": "2009-12-31",
+      "principal": 10070000,
+      "BRK-B": {
+        "value": 10590534,
+        "profit": 520534,
+        "return_pct": 5.1692
+      },
+      "SPY": {
+        "value": 10698164,
+        "profit": 628164,
+        "return_pct": 6.238
+      }
+    },
+    {
+      "date": "2010-12-31",
+      "principal": 12590000,
+      "BRK-B": {
+        "value": 15068214,
+        "profit": 2478214,
+        "return_pct": 19.684
+      },
+      "SPY": {
+        "value": 14713035,
+        "profit": 2123035,
+        "return_pct": 16.8629
+      }
+    },
+    {
+      "date": "2011-12-30",
+      "principal": 15110000,
+      "BRK-B": {
+        "value": 17311176,
+        "profit": 2201176,
+        "return_pct": 14.5677
+      },
+      "SPY": {
+        "value": 18009089,
+        "profit": 2899089,
+        "return_pct": 19.1866
+      }
+    },
+    {
+      "date": "2012-12-31",
+      "principal": 17610000,
+      "BRK-B": {
+        "value": 21221741,
+        "profit": 3611741,
+        "return_pct": 20.5096
+      },
+      "SPY": {
+        "value": 21641854,
+        "profit": 4031854,
+        "return_pct": 22.8953
+      }
+    },
+    {
+      "date": "2013-12-31",
+      "principal": 20130000,
+      "BRK-B": {
+        "value": 30467588,
+        "profit": 10337588,
+        "return_pct": 51.3541
+      },
+      "SPY": {
+        "value": 31192039,
+        "profit": 11062039,
+        "return_pct": 54.953
+      }
+    },
+    {
+      "date": "2014-12-31",
+      "principal": 22650000,
+      "BRK-B": {
+        "value": 42919786,
+        "profit": 20269786,
+        "return_pct": 89.4913
+      },
+      "SPY": {
+        "value": 39405719,
+        "profit": 16755719,
+        "return_pct": 73.9767
+      }
+    },
+    {
+      "date": "2015-12-31",
+      "principal": 25170000,
+      "BRK-B": {
+        "value": 42912914,
+        "profit": 17742914,
+        "return_pct": 70.4923
+      },
+      "SPY": {
+        "value": 45369602,
+        "profit": 20199602,
+        "return_pct": 80.2527
+      }
+    },
+    {
+      "date": "2016-12-30",
+      "principal": 27690000,
+      "BRK-B": {
+        "value": 57504297,
+        "profit": 29814297,
+        "return_pct": 107.6717
+      },
+      "SPY": {
+        "value": 55146834,
+        "profit": 27456834,
+        "return_pct": 99.1579
+      }
+    },
+    {
+      "date": "2017-12-29",
+      "principal": 30200000,
+      "BRK-B": {
+        "value": 64712832,
+        "profit": 34512832,
+        "return_pct": 114.2809
+      },
+      "SPY": {
+        "value": 62138695,
+        "profit": 31938695,
+        "return_pct": 105.7573
+      }
+    },
+    {
+      "date": "2018-12-31",
+      "principal": 32710000,
+      "BRK-B": {
+        "value": 72050774,
+        "profit": 39340774,
+        "return_pct": 120.2714
+      },
+      "SPY": {
+        "value": 64169845,
+        "profit": 31459845,
+        "return_pct": 96.1781
+      }
+    },
+    {
+      "date": "2019-12-31",
+      "principal": 35230000,
+      "BRK-B": {
+        "value": 85712341,
+        "profit": 50482341,
+        "return_pct": 143.2936
+      },
+      "SPY": {
+        "value": 90236921,
+        "profit": 55006921,
+        "return_pct": 156.1366
+      }
+    },
+    {
+      "date": "2020-12-31",
+      "principal": 37760000,
+      "BRK-B": {
+        "value": 85134170,
+        "profit": 47374170,
+        "return_pct": 125.4613
+      },
+      "SPY": {
+        "value": 103135022,
+        "profit": 65375022,
+        "return_pct": 173.133
+      }
+    },
+    {
+      "date": "2021-12-31",
+      "principal": 40280000,
+      "BRK-B": {
+        "value": 123028268,
+        "profit": 82748268,
+        "return_pct": 205.4326
+      },
+      "SPY": {
+        "value": 148249054,
+        "profit": 107969054,
+        "return_pct": 268.0463
+      }
+    },
+    {
+      "date": "2022-12-30",
+      "principal": 42790000,
+      "BRK-B": {
+        "value": 137253519,
+        "profit": 94463519,
+        "return_pct": 220.7607
+      },
+      "SPY": {
+        "value": 130932741,
+        "profit": 88142741,
+        "return_pct": 205.9891
+      }
+    },
+    {
+      "date": "2023-12-29",
+      "principal": 45290000,
+      "BRK-B": {
+        "value": 164987106,
+        "profit": 119697106,
+        "return_pct": 264.2904
+      },
+      "SPY": {
+        "value": 172023820,
+        "profit": 126733820,
+        "return_pct": 279.8274
+      }
+    },
+    {
+      "date": "2024-12-31",
+      "principal": 47810000,
+      "BRK-B": {
+        "value": 242956281,
+        "profit": 195146281,
+        "return_pct": 408.1704
+      },
+      "SPY": {
+        "value": 248934094,
+        "profit": 201124094,
+        "return_pct": 420.6737
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "principal": 50310000,
+      "BRK-B": {
+        "value": 265937217,
+        "profit": 215627217,
+        "return_pct": 428.5971
+      },
+      "SPY": {
+        "value": 289270007,
+        "profit": 238960007,
+        "return_pct": 474.9752
+      }
+    }
+  ],
+  "monthly": [
+    {
+      "date": "2006-01-31",
+      "principal": 200000,
+      "BRK-B": {
+        "value": 194000,
+        "profit": -6000,
+        "return_pct": -3.0002
+      },
+      "SPY": {
+        "value": 194968,
+        "profit": -5032,
+        "return_pct": -2.5158
+      }
+    },
+    {
+      "date": "2006-02-28",
+      "principal": 390000,
+      "BRK-B": {
+        "value": 383150,
+        "profit": -6850,
+        "return_pct": -1.7564
+      },
+      "SPY": {
+        "value": 389455,
+        "profit": -545,
+        "return_pct": -0.1397
+      }
+    },
+    {
+      "date": "2006-03-31",
+      "principal": 620000,
+      "BRK-B": {
+        "value": 632108,
+        "profit": 12108,
+        "return_pct": 1.9529
+      },
+      "SPY": {
+        "value": 626353,
+        "profit": 6353,
+        "return_pct": 1.0247
+      }
+    },
+    {
+      "date": "2006-04-28",
+      "principal": 810000,
+      "BRK-B": {
+        "value": 791370,
+        "profit": -18630,
+        "return_pct": -2.3
+      },
+      "SPY": {
+        "value": 805493,
+        "profit": -4507,
+        "return_pct": -0.5564
+      }
+    },
+    {
+      "date": "2006-05-31",
+      "principal": 1030000,
+      "BRK-B": {
+        "value": 1050219,
+        "profit": 20219,
+        "return_pct": 1.963
+      },
+      "SPY": {
+        "value": 1001677,
+        "profit": -28323,
+        "return_pct": -2.7498
+      }
+    },
+    {
+      "date": "2006-06-30",
+      "principal": 1250000,
+      "BRK-B": {
+        "value": 1263021,
+        "profit": 13021,
+        "return_pct": 1.0417
+      },
+      "SPY": {
+        "value": 1230079,
+        "profit": -19921,
+        "return_pct": -1.5937
+      }
+    },
+    {
+      "date": "2006-07-31",
+      "principal": 1450000,
+      "BRK-B": {
+        "value": 1475777,
+        "profit": 25777,
+        "return_pct": 1.7777
+      },
+      "SPY": {
+        "value": 1447701,
+        "profit": -2299,
+        "return_pct": -0.1585
+      }
+    },
+    {
+      "date": "2006-08-31",
+      "principal": 1680000,
+      "BRK-B": {
+        "value": 1797013,
+        "profit": 117013,
+        "return_pct": 6.9651
+      },
+      "SPY": {
+        "value": 1721922,
+        "profit": 41922,
+        "return_pct": 2.4953
+      }
+    },
+    {
+      "date": "2006-09-29",
+      "principal": 1880000,
+      "BRK-B": {
+        "value": 1950762,
+        "profit": 70762,
+        "return_pct": 3.7639
+      },
+      "SPY": {
+        "value": 1942166,
+        "profit": 62166,
+        "return_pct": 3.3067
+      }
+    },
+    {
+      "date": "2006-10-31",
+      "principal": 2100000,
+      "BRK-B": {
+        "value": 2381391,
+        "profit": 281391,
+        "return_pct": 13.3996
+      },
+      "SPY": {
+        "value": 2215312,
+        "profit": 115312,
+        "return_pct": 5.491
+      }
+    },
+    {
+      "date": "2006-11-30",
+      "principal": 2310000,
+      "BRK-B": {
+        "value": 2583341,
+        "profit": 273341,
+        "return_pct": 11.8329
+      },
+      "SPY": {
+        "value": 2438365,
+        "profit": 128365,
+        "return_pct": 5.5569
+      }
+    },
+    {
+      "date": "2006-12-29",
+      "principal": 2510000,
+      "BRK-B": {
+        "value": 2868453,
+        "profit": 358453,
+        "return_pct": 14.281
+      },
+      "SPY": {
+        "value": 2675082,
+        "profit": 165082,
+        "return_pct": 6.577
+      }
+    },
+    {
+      "date": "2007-01-31",
+      "principal": 2710000,
+      "BRK-B": {
+        "value": 3106806,
+        "profit": 396806,
+        "return_pct": 14.6423
+      },
+      "SPY": {
+        "value": 2950259,
+        "profit": 240259,
+        "return_pct": 8.8656
+      }
+    },
+    {
+      "date": "2007-02-28",
+      "principal": 2900000,
+      "BRK-B": {
+        "value": 3175610,
+        "profit": 275610,
+        "return_pct": 9.5038
+      },
+      "SPY": {
+        "value": 3082649,
+        "profit": 182649,
+        "return_pct": 6.2982
+      }
+    },
+    {
+      "date": "2007-03-30",
+      "principal": 3120000,
+      "BRK-B": {
+        "value": 3499145,
+        "profit": 379145,
+        "return_pct": 12.1521
+      },
+      "SPY": {
+        "value": 3336391,
+        "profit": 216391,
+        "return_pct": 6.9356
+      }
+    },
+    {
+      "date": "2007-04-30",
+      "principal": 3320000,
+      "BRK-B": {
+        "value": 3649724,
+        "profit": 329724,
+        "return_pct": 9.9314
+      },
+      "SPY": {
+        "value": 3649553,
+        "profit": 329553,
+        "return_pct": 9.9263
+      }
+    },
+    {
+      "date": "2007-05-31",
+      "principal": 3540000,
+      "BRK-B": {
+        "value": 3852115,
+        "profit": 312115,
+        "return_pct": 8.8168
+      },
+      "SPY": {
+        "value": 3981674,
+        "profit": 441674,
+        "return_pct": 12.4767
+      }
+    },
+    {
+      "date": "2007-06-29",
+      "principal": 3750000,
+      "BRK-B": {
+        "value": 4019767,
+        "profit": 269767,
+        "return_pct": 7.1938
+      },
+      "SPY": {
+        "value": 4110930,
+        "profit": 360930,
+        "return_pct": 9.6248
+      }
+    },
+    {
+      "date": "2007-07-31",
+      "principal": 3960000,
+      "BRK-B": {
+        "value": 4210488,
+        "profit": 250488,
+        "return_pct": 6.3255
+      },
+      "SPY": {
+        "value": 4168376,
+        "profit": 208376,
+        "return_pct": 5.262
+      }
+    },
+    {
+      "date": "2007-08-31",
+      "principal": 4190000,
+      "BRK-B": {
+        "value": 4876183,
+        "profit": 686183,
+        "return_pct": 16.3767
+      },
+      "SPY": {
+        "value": 4543643,
+        "profit": 353643,
+        "return_pct": 8.4402
+      }
+    },
+    {
+      "date": "2007-09-28",
+      "principal": 4380000,
+      "BRK-B": {
+        "value": 5012123,
+        "profit": 632123,
+        "return_pct": 14.432
+      },
+      "SPY": {
+        "value": 4787256,
+        "profit": 407256,
+        "return_pct": 9.2981
+      }
+    },
+    {
+      "date": "2007-10-31",
+      "principal": 4610000,
+      "BRK-B": {
+        "value": 5774087,
+        "profit": 1164087,
+        "return_pct": 25.2514
+      },
+      "SPY": {
+        "value": 5025198,
+        "profit": 415198,
+        "return_pct": 9.0065
+      }
+    },
+    {
+      "date": "2007-11-30",
+      "principal": 4820000,
+      "BRK-B": {
+        "value": 6474323,
+        "profit": 1654323,
+        "return_pct": 34.322
+      },
+      "SPY": {
+        "value": 5139172,
+        "profit": 319172,
+        "return_pct": 6.6218
+      }
+    },
+    {
+      "date": "2007-12-31",
+      "principal": 5020000,
+      "BRK-B": {
+        "value": 6846145,
+        "profit": 1826145,
+        "return_pct": 36.3774
+      },
+      "SPY": {
+        "value": 5362736,
+        "profit": 342736,
+        "return_pct": 6.8274
+      }
+    },
+    {
+      "date": "2008-01-31",
+      "principal": 5230000,
+      "BRK-B": {
+        "value": 6844364,
+        "profit": 1614364,
+        "return_pct": 30.8674
+      },
+      "SPY": {
+        "value": 5289419,
+        "profit": 59419,
+        "return_pct": 1.1361
+      }
+    },
+    {
+      "date": "2008-02-29",
+      "principal": 5430000,
+      "BRK-B": {
+        "value": 7227859,
+        "profit": 1797859,
+        "return_pct": 33.1097
+      },
+      "SPY": {
+        "value": 5346501,
+        "profit": -83499,
+        "return_pct": -1.5377
+      }
+    },
+    {
+      "date": "2008-03-31",
+      "principal": 5630000,
+      "BRK-B": {
+        "value": 7457754,
+        "profit": 1827754,
+        "return_pct": 32.4645
+      },
+      "SPY": {
+        "value": 5758629,
+        "profit": 128629,
+        "return_pct": 2.2847
+      }
+    },
+    {
+      "date": "2008-04-30",
+      "principal": 5850000,
+      "BRK-B": {
+        "value": 7785077,
+        "profit": 1935077,
+        "return_pct": 33.0782
+      },
+      "SPY": {
+        "value": 6359378,
+        "profit": 509378,
+        "return_pct": 8.7073
+      }
+    },
+    {
+      "date": "2008-05-30",
+      "principal": 6060000,
+      "BRK-B": {
+        "value": 8262626,
+        "profit": 2202626,
+        "return_pct": 36.347
+      },
+      "SPY": {
+        "value": 6815186,
+        "profit": 755186,
+        "return_pct": 12.4618
+      }
+    },
+    {
+      "date": "2008-06-30",
+      "principal": 6270000,
+      "BRK-B": {
+        "value": 7704675,
+        "profit": 1434675,
+        "return_pct": 22.8816
+      },
+      "SPY": {
+        "value": 6560675,
+        "profit": 290675,
+        "return_pct": 4.636
+      }
+    },
+    {
+      "date": "2008-07-31",
+      "principal": 6490000,
+      "BRK-B": {
+        "value": 7321769,
+        "profit": 831769,
+        "return_pct": 12.8162
+      },
+      "SPY": {
+        "value": 6503911,
+        "profit": 13911,
+        "return_pct": 0.2143
+      }
+    },
+    {
+      "date": "2008-08-29",
+      "principal": 6700000,
+      "BRK-B": {
+        "value": 8253319,
+        "profit": 1553319,
+        "return_pct": 23.1839
+      },
+      "SPY": {
+        "value": 7329937,
+        "profit": 629937,
+        "return_pct": 9.402
+      }
+    },
+    {
+      "date": "2008-09-30",
+      "principal": 6910000,
+      "BRK-B": {
+        "value": 10533493,
+        "profit": 3623493,
+        "return_pct": 52.4384
+      },
+      "SPY": {
+        "value": 7568201,
+        "profit": 658201,
+        "return_pct": 9.5253
+      }
+    },
+    {
+      "date": "2008-10-31",
+      "principal": 7140000,
+      "BRK-B": {
+        "value": 9961847,
+        "profit": 2821847,
+        "return_pct": 39.5217
+      },
+      "SPY": {
+        "value": 6913780,
+        "profit": -226220,
+        "return_pct": -3.1684
+      }
+    },
+    {
+      "date": "2008-11-28",
+      "principal": 7330000,
+      "BRK-B": {
+        "value": 10641139,
+        "profit": 3311139,
+        "return_pct": 45.1724
+      },
+      "SPY": {
+        "value": 7596105,
+        "profit": 266105,
+        "return_pct": 3.6304
+      }
+    },
+    {
+      "date": "2008-12-31",
+      "principal": 7550000,
+      "BRK-B": {
+        "value": 8604394,
+        "profit": 1054394,
+        "return_pct": 13.9655
+      },
+      "SPY": {
+        "value": 6804895,
+        "profit": -745105,
+        "return_pct": -9.8689
+      }
+    },
+    {
+      "date": "2009-01-30",
+      "principal": 7750000,
+      "BRK-B": {
+        "value": 8949384,
+        "profit": 1199384,
+        "return_pct": 15.4759
+      },
+      "SPY": {
+        "value": 7025419,
+        "profit": -724581,
+        "return_pct": -9.3494
+      }
+    },
+    {
+      "date": "2009-02-27",
+      "principal": 7940000,
+      "BRK-B": {
+        "value": 8717241,
+        "profit": 777241,
+        "return_pct": 9.7889
+      },
+      "SPY": {
+        "value": 7150520,
+        "profit": -789480,
+        "return_pct": -9.9431
+      }
+    },
+    {
+      "date": "2009-03-31",
+      "principal": 8160000,
+      "BRK-B": {
+        "value": 8803536,
+        "profit": 643536,
+        "return_pct": 7.8865
+      },
+      "SPY": {
+        "value": 7154878,
+        "profit": -1005122,
+        "return_pct": -12.3177
+      }
+    },
+    {
+      "date": "2009-04-30",
+      "principal": 8370000,
+      "BRK-B": {
+        "value": 9112899,
+        "profit": 742899,
+        "return_pct": 8.8757
+      },
+      "SPY": {
+        "value": 7526848,
+        "profit": -843152,
+        "return_pct": -10.0735
+      }
+    },
+    {
+      "date": "2009-05-29",
+      "principal": 8570000,
+      "BRK-B": {
+        "value": 8841180,
+        "profit": 271180,
+        "return_pct": 3.1643
+      },
+      "SPY": {
+        "value": 7995823,
+        "profit": -574177,
+        "return_pct": -6.6998
+      }
+    },
+    {
+      "date": "2009-06-30",
+      "principal": 8790000,
+      "BRK-B": {
+        "value": 9007214,
+        "profit": 217214,
+        "return_pct": 2.4711
+      },
+      "SPY": {
+        "value": 8368474,
+        "profit": -421526,
+        "return_pct": -4.7955
+      }
+    },
+    {
+      "date": "2009-07-31",
+      "principal": 9010000,
+      "BRK-B": {
+        "value": 9723038,
+        "profit": 713038,
+        "return_pct": 7.9138
+      },
+      "SPY": {
+        "value": 8856318,
+        "profit": -153682,
+        "return_pct": -1.7057
+      }
+    },
+    {
+      "date": "2009-08-31",
+      "principal": 9220000,
+      "BRK-B": {
+        "value": 10466359,
+        "profit": 1246359,
+        "return_pct": 13.518
+      },
+      "SPY": {
+        "value": 9591434,
+        "profit": 371434,
+        "return_pct": 4.0286
+      }
+    },
+    {
+      "date": "2009-09-30",
+      "principal": 9430000,
+      "BRK-B": {
+        "value": 10171077,
+        "profit": 741077,
+        "return_pct": 7.8587
+      },
+      "SPY": {
+        "value": 9556630,
+        "profit": 126630,
+        "return_pct": 1.3428
+      }
+    },
+    {
+      "date": "2009-10-30",
+      "principal": 9650000,
+      "BRK-B": {
+        "value": 10329069,
+        "profit": 679069,
+        "return_pct": 7.037
+      },
+      "SPY": {
+        "value": 9643681,
+        "profit": -6319,
+        "return_pct": -0.0655
+      }
+    },
+    {
+      "date": "2009-11-30",
+      "principal": 9850000,
+      "BRK-B": {
+        "value": 10589729,
+        "profit": 739729,
+        "return_pct": 7.5099
+      },
+      "SPY": {
+        "value": 10287286,
+        "profit": 437286,
+        "return_pct": 4.4395
+      }
+    },
+    {
+      "date": "2009-12-31",
+      "principal": 10070000,
+      "BRK-B": {
+        "value": 10590534,
+        "profit": 520534,
+        "return_pct": 5.1692
+      },
+      "SPY": {
+        "value": 10698164,
+        "profit": 628164,
+        "return_pct": 6.238
+      }
+    },
+    {
+      "date": "2010-01-29",
+      "principal": 10260000,
+      "BRK-B": {
+        "value": 12480848,
+        "profit": 2220848,
+        "return_pct": 21.6457
+      },
+      "SPY": {
+        "value": 10450381,
+        "profit": 190381,
+        "return_pct": 1.8556
+      }
+    },
+    {
+      "date": "2010-02-26",
+      "principal": 10450000,
+      "BRK-B": {
+        "value": 13288164,
+        "profit": 2838164,
+        "return_pct": 27.1595
+      },
+      "SPY": {
+        "value": 10972538,
+        "profit": 522538,
+        "return_pct": 5.0004
+      }
+    },
+    {
+      "date": "2010-03-31",
+      "principal": 10680000,
+      "BRK-B": {
+        "value": 13380607,
+        "profit": 2700607,
+        "return_pct": 25.2866
+      },
+      "SPY": {
+        "value": 11594018,
+        "profit": 914018,
+        "return_pct": 8.5582
+      }
+    },
+    {
+      "date": "2010-04-30",
+      "principal": 10890000,
+      "BRK-B": {
+        "value": 12619880,
+        "profit": 1729880,
+        "return_pct": 15.885
+      },
+      "SPY": {
+        "value": 11738821,
+        "profit": 848821,
+        "return_pct": 7.7945
+      }
+    },
+    {
+      "date": "2010-05-28",
+      "principal": 11090000,
+      "BRK-B": {
+        "value": 12659076,
+        "profit": 1569076,
+        "return_pct": 14.1486
+      },
+      "SPY": {
+        "value": 11848890,
+        "profit": 758890,
+        "return_pct": 6.843
+      }
+    },
+    {
+      "date": "2010-06-30",
+      "principal": 11310000,
+      "BRK-B": {
+        "value": 14846403,
+        "profit": 3536403,
+        "return_pct": 31.2679
+      },
+      "SPY": {
+        "value": 11694579,
+        "profit": 384579,
+        "return_pct": 3.4003
+      }
+    },
+    {
+      "date": "2010-07-30",
+      "principal": 11520000,
+      "BRK-B": {
+        "value": 14296011,
+        "profit": 2776011,
+        "return_pct": 24.0973
+      },
+      "SPY": {
+        "value": 12306222,
+        "profit": 786222,
+        "return_pct": 6.8248
+      }
+    },
+    {
+      "date": "2010-08-31",
+      "principal": 11740000,
+      "BRK-B": {
+        "value": 14836595,
+        "profit": 3096595,
+        "return_pct": 26.3764
+      },
+      "SPY": {
+        "value": 12127665,
+        "profit": 387665,
+        "return_pct": 3.3021
+      }
+    },
+    {
+      "date": "2010-09-30",
+      "principal": 11950000,
+      "BRK-B": {
+        "value": 15025475,
+        "profit": 3075475,
+        "return_pct": 25.7362
+      },
+      "SPY": {
+        "value": 12785230,
+        "profit": 835230,
+        "return_pct": 6.9894
+      }
+    },
+    {
+      "date": "2010-10-29",
+      "principal": 12160000,
+      "BRK-B": {
+        "value": 14456842,
+        "profit": 2296842,
+        "return_pct": 18.8885
+      },
+      "SPY": {
+        "value": 13298913,
+        "profit": 1138913,
+        "return_pct": 9.3661
+      }
+    },
+    {
+      "date": "2010-11-30",
+      "principal": 12370000,
+      "BRK-B": {
+        "value": 15119004,
+        "profit": 2749004,
+        "return_pct": 22.2232
+      },
+      "SPY": {
+        "value": 13904140,
+        "profit": 1534140,
+        "return_pct": 12.4021
+      }
+    },
+    {
+      "date": "2010-12-31",
+      "principal": 12590000,
+      "BRK-B": {
+        "value": 15068214,
+        "profit": 2478214,
+        "return_pct": 19.684
+      },
+      "SPY": {
+        "value": 14713035,
+        "profit": 2123035,
+        "return_pct": 16.8629
+      }
+    },
+    {
+      "date": "2011-01-31",
+      "principal": 12790000,
+      "BRK-B": {
+        "value": 15421803,
+        "profit": 2631803,
+        "return_pct": 20.577
+      },
+      "SPY": {
+        "value": 15103401,
+        "profit": 2313401,
+        "return_pct": 18.0876
+      }
+    },
+    {
+      "date": "2011-02-28",
+      "principal": 12980000,
+      "BRK-B": {
+        "value": 16730725,
+        "profit": 3750725,
+        "return_pct": 28.8962
+      },
+      "SPY": {
+        "value": 15884603,
+        "profit": 2904603,
+        "return_pct": 22.3775
+      }
+    },
+    {
+      "date": "2011-03-31",
+      "principal": 13210000,
+      "BRK-B": {
+        "value": 15876459,
+        "profit": 2666459,
+        "return_pct": 20.1852
+      },
+      "SPY": {
+        "value": 15742013,
+        "profit": 2532013,
+        "return_pct": 19.1674
+      }
+    },
+    {
+      "date": "2011-04-29",
+      "principal": 13410000,
+      "BRK-B": {
+        "value": 15598350,
+        "profit": 2188350,
+        "return_pct": 16.3188
+      },
+      "SPY": {
+        "value": 15974103,
+        "profit": 2564103,
+        "return_pct": 19.1208
+      }
+    },
+    {
+      "date": "2011-05-31",
+      "principal": 13620000,
+      "BRK-B": {
+        "value": 15146521,
+        "profit": 1526521,
+        "return_pct": 11.2079
+      },
+      "SPY": {
+        "value": 16146944,
+        "profit": 2526944,
+        "return_pct": 18.5532
+      }
+    },
+    {
+      "date": "2011-06-30",
+      "principal": 13840000,
+      "BRK-B": {
+        "value": 14885979,
+        "profit": 1045979,
+        "return_pct": 7.5576
+      },
+      "SPY": {
+        "value": 15925087,
+        "profit": 2085087,
+        "return_pct": 15.0657
+      }
+    },
+    {
+      "date": "2011-07-29",
+      "principal": 14040000,
+      "BRK-B": {
+        "value": 14296324,
+        "profit": 256324,
+        "return_pct": 1.8257
+      },
+      "SPY": {
+        "value": 15620984,
+        "profit": 1580984,
+        "return_pct": 11.2606
+      }
+    },
+    {
+      "date": "2011-08-31",
+      "principal": 14270000,
+      "BRK-B": {
+        "value": 14437237,
+        "profit": 167237,
+        "return_pct": 1.1719
+      },
+      "SPY": {
+        "value": 15135587,
+        "profit": 865587,
+        "return_pct": 6.0658
+      }
+    },
+    {
+      "date": "2011-09-30",
+      "principal": 14480000,
+      "BRK-B": {
+        "value": 15820365,
+        "profit": 1340365,
+        "return_pct": 9.2567
+      },
+      "SPY": {
+        "value": 15847376,
+        "profit": 1367376,
+        "return_pct": 9.4432
+      }
+    },
+    {
+      "date": "2011-10-31",
+      "principal": 14690000,
+      "BRK-B": {
+        "value": 16538625,
+        "profit": 1848625,
+        "return_pct": 12.5842
+      },
+      "SPY": {
+        "value": 16763197,
+        "profit": 2073197,
+        "return_pct": 14.113
+      }
+    },
+    {
+      "date": "2011-11-30",
+      "principal": 14900000,
+      "BRK-B": {
+        "value": 17370515,
+        "profit": 2470515,
+        "return_pct": 16.5806
+      },
+      "SPY": {
+        "value": 17330276,
+        "profit": 2430276,
+        "return_pct": 16.3106
+      }
+    },
+    {
+      "date": "2011-12-30",
+      "principal": 15110000,
+      "BRK-B": {
+        "value": 17311176,
+        "profit": 2201176,
+        "return_pct": 14.5677
+      },
+      "SPY": {
+        "value": 18009089,
+        "profit": 2899089,
+        "return_pct": 19.1866
+      }
+    },
+    {
+      "date": "2012-01-31",
+      "principal": 15310000,
+      "BRK-B": {
+        "value": 17475083,
+        "profit": 2165083,
+        "return_pct": 14.1416
+      },
+      "SPY": {
+        "value": 18510106,
+        "profit": 3200106,
+        "return_pct": 20.9021
+      }
+    },
+    {
+      "date": "2012-02-29",
+      "principal": 15510000,
+      "BRK-B": {
+        "value": 17556208,
+        "profit": 2046208,
+        "return_pct": 13.1928
+      },
+      "SPY": {
+        "value": 19367311,
+        "profit": 3857311,
+        "return_pct": 24.8698
+      }
+    },
+    {
+      "date": "2012-03-30",
+      "principal": 15730000,
+      "BRK-B": {
+        "value": 18615914,
+        "profit": 2885914,
+        "return_pct": 18.3466
+      },
+      "SPY": {
+        "value": 20470453,
+        "profit": 4740453,
+        "return_pct": 30.1364
+      }
+    },
+    {
+      "date": "2012-04-30",
+      "principal": 15930000,
+      "BRK-B": {
+        "value": 18633544,
+        "profit": 2703544,
+        "return_pct": 16.9714
+      },
+      "SPY": {
+        "value": 20510341,
+        "profit": 4580341,
+        "return_pct": 28.7529
+      }
+    },
+    {
+      "date": "2012-05-31",
+      "principal": 16150000,
+      "BRK-B": {
+        "value": 19414907,
+        "profit": 3264907,
+        "return_pct": 20.2161
+      },
+      "SPY": {
+        "value": 20350320,
+        "profit": 4200320,
+        "return_pct": 26.0082
+      }
+    },
+    {
+      "date": "2012-06-29",
+      "principal": 16360000,
+      "BRK-B": {
+        "value": 19926583,
+        "profit": 3566583,
+        "return_pct": 21.8006
+      },
+      "SPY": {
+        "value": 20691415,
+        "profit": 4331415,
+        "return_pct": 26.4756
+      }
+    },
+    {
+      "date": "2012-07-31",
+      "principal": 16570000,
+      "BRK-B": {
+        "value": 20303585,
+        "profit": 3733585,
+        "return_pct": 22.5322
+      },
+      "SPY": {
+        "value": 20946592,
+        "profit": 4376592,
+        "return_pct": 26.4127
+      }
+    },
+    {
+      "date": "2012-08-31",
+      "principal": 16800000,
+      "BRK-B": {
+        "value": 20464859,
+        "profit": 3664859,
+        "return_pct": 21.8146
+      },
+      "SPY": {
+        "value": 21758079,
+        "profit": 4958079,
+        "return_pct": 29.5124
+      }
+    },
+    {
+      "date": "2012-09-28",
+      "principal": 16990000,
+      "BRK-B": {
+        "value": 21175281,
+        "profit": 4185281,
+        "return_pct": 24.6338
+      },
+      "SPY": {
+        "value": 22064473,
+        "profit": 5074473,
+        "return_pct": 29.8674
+      }
+    },
+    {
+      "date": "2012-10-31",
+      "principal": 17200000,
+      "BRK-B": {
+        "value": 20539828,
+        "profit": 3339828,
+        "return_pct": 19.4176
+      },
+      "SPY": {
+        "value": 21456105,
+        "profit": 4256105,
+        "return_pct": 24.7448
+      }
+    },
+    {
+      "date": "2012-11-30",
+      "principal": 17410000,
+      "BRK-B": {
+        "value": 21001781,
+        "profit": 3591781,
+        "return_pct": 20.6306
+      },
+      "SPY": {
+        "value": 21623463,
+        "profit": 4213463,
+        "return_pct": 24.2014
+      }
+    },
+    {
+      "date": "2012-12-31",
+      "principal": 17610000,
+      "BRK-B": {
+        "value": 21221741,
+        "profit": 3611741,
+        "return_pct": 20.5096
+      },
+      "SPY": {
+        "value": 21641854,
+        "profit": 4031854,
+        "return_pct": 22.8953
+      }
+    },
+    {
+      "date": "2013-01-31",
+      "principal": 17820000,
+      "BRK-B": {
+        "value": 23672468,
+        "profit": 5852468,
+        "return_pct": 32.8421
+      },
+      "SPY": {
+        "value": 23484727,
+        "profit": 5664727,
+        "return_pct": 31.7886
+      }
+    },
+    {
+      "date": "2013-02-28",
+      "principal": 18010000,
+      "BRK-B": {
+        "value": 25063708,
+        "profit": 7053708,
+        "return_pct": 39.1655
+      },
+      "SPY": {
+        "value": 23896244,
+        "profit": 5886244,
+        "return_pct": 32.6832
+      }
+    },
+    {
+      "date": "2013-03-28",
+      "principal": 18210000,
+      "BRK-B": {
+        "value": 26458287,
+        "profit": 8248287,
+        "return_pct": 45.2954
+      },
+      "SPY": {
+        "value": 25677143,
+        "profit": 7467143,
+        "return_pct": 41.0057
+      }
+    },
+    {
+      "date": "2013-04-30",
+      "principal": 18430000,
+      "BRK-B": {
+        "value": 26932447,
+        "profit": 8502447,
+        "return_pct": 46.1337
+      },
+      "SPY": {
+        "value": 26117218,
+        "profit": 7687218,
+        "return_pct": 41.7104
+      }
+    },
+    {
+      "date": "2013-05-31",
+      "principal": 18650000,
+      "BRK-B": {
+        "value": 29854443,
+        "profit": 11204443,
+        "return_pct": 60.0774
+      },
+      "SPY": {
+        "value": 27631657,
+        "profit": 8981657,
+        "return_pct": 48.159
+      }
+    },
+    {
+      "date": "2013-06-28",
+      "principal": 18850000,
+      "BRK-B": {
+        "value": 29804522,
+        "profit": 10954522,
+        "return_pct": 58.1142
+      },
+      "SPY": {
+        "value": 27755027,
+        "profit": 8905027,
+        "return_pct": 47.2415
+      }
+    },
+    {
+      "date": "2013-07-31",
+      "principal": 19070000,
+      "BRK-B": {
+        "value": 30567255,
+        "profit": 11497255,
+        "return_pct": 60.2897
+      },
+      "SPY": {
+        "value": 28930965,
+        "profit": 9860965,
+        "return_pct": 51.7093
+      }
+    },
+    {
+      "date": "2013-08-30",
+      "principal": 19290000,
+      "BRK-B": {
+        "value": 29205591,
+        "profit": 9915591,
+        "return_pct": 51.4028
+      },
+      "SPY": {
+        "value": 27946406,
+        "profit": 8656406,
+        "return_pct": 44.8751
+      }
+    },
+    {
+      "date": "2013-09-30",
+      "principal": 19490000,
+      "BRK-B": {
+        "value": 29034122,
+        "profit": 9544122,
+        "return_pct": 48.9693
+      },
+      "SPY": {
+        "value": 28090797,
+        "profit": 8600797,
+        "return_pct": 44.1293
+      }
+    },
+    {
+      "date": "2013-10-31",
+      "principal": 19720000,
+      "BRK-B": {
+        "value": 29323735,
+        "profit": 9603735,
+        "return_pct": 48.7005
+      },
+      "SPY": {
+        "value": 29283390,
+        "profit": 9563390,
+        "return_pct": 48.4959
+      }
+    },
+    {
+      "date": "2013-11-29",
+      "principal": 19920000,
+      "BRK-B": {
+        "value": 29805680,
+        "profit": 9885680,
+        "return_pct": 49.6269
+      },
+      "SPY": {
+        "value": 30266022,
+        "profit": 10346022,
+        "return_pct": 51.9379
+      }
+    },
+    {
+      "date": "2013-12-31",
+      "principal": 20130000,
+      "BRK-B": {
+        "value": 30467588,
+        "profit": 10337588,
+        "return_pct": 51.3541
+      },
+      "SPY": {
+        "value": 31192039,
+        "profit": 11062039,
+        "return_pct": 54.953
+      }
+    },
+    {
+      "date": "2014-01-31",
+      "principal": 20340000,
+      "BRK-B": {
+        "value": 29568792,
+        "profit": 9228792,
+        "return_pct": 45.3726
+      },
+      "SPY": {
+        "value": 31016767,
+        "profit": 10676767,
+        "return_pct": 52.4915
+      }
+    },
+    {
+      "date": "2014-02-28",
+      "principal": 20530000,
+      "BRK-B": {
+        "value": 30462835,
+        "profit": 9932835,
+        "return_pct": 48.382
+      },
+      "SPY": {
+        "value": 32191536,
+        "profit": 11661536,
+        "return_pct": 56.8024
+      }
+    },
+    {
+      "date": "2014-03-31",
+      "principal": 20740000,
+      "BRK-B": {
+        "value": 33051375,
+        "profit": 12311375,
+        "return_pct": 59.3605
+      },
+      "SPY": {
+        "value": 32627155,
+        "profit": 11887155,
+        "return_pct": 57.3151
+      }
+    },
+    {
+      "date": "2014-04-30",
+      "principal": 20950000,
+      "BRK-B": {
+        "value": 33273624,
+        "profit": 12323624,
+        "return_pct": 58.824
+      },
+      "SPY": {
+        "value": 32082895,
+        "profit": 11132895,
+        "return_pct": 53.1403
+      }
+    },
+    {
+      "date": "2014-05-30",
+      "principal": 21160000,
+      "BRK-B": {
+        "value": 32950211,
+        "profit": 11790211,
+        "return_pct": 55.7193
+      },
+      "SPY": {
+        "value": 32641513,
+        "profit": 11481513,
+        "return_pct": 54.2605
+      }
+    },
+    {
+      "date": "2014-06-30",
+      "principal": 21370000,
+      "BRK-B": {
+        "value": 32423563,
+        "profit": 11053563,
+        "return_pct": 51.7247
+      },
+      "SPY": {
+        "value": 33241369,
+        "profit": 11871369,
+        "return_pct": 55.5516
+      }
+    },
+    {
+      "date": "2014-07-31",
+      "principal": 21590000,
+      "BRK-B": {
+        "value": 32863998,
+        "profit": 11273998,
+        "return_pct": 52.2186
+      },
+      "SPY": {
+        "value": 33535135,
+        "profit": 11945135,
+        "return_pct": 55.3272
+      }
+    },
+    {
+      "date": "2014-08-29",
+      "principal": 21800000,
+      "BRK-B": {
+        "value": 35688624,
+        "profit": 13888624,
+        "return_pct": 63.7093
+      },
+      "SPY": {
+        "value": 34599557,
+        "profit": 12799557,
+        "return_pct": 58.7136
+      }
+    },
+    {
+      "date": "2014-09-30",
+      "principal": 22010000,
+      "BRK-B": {
+        "value": 37575322,
+        "profit": 15565322,
+        "return_pct": 70.7193
+      },
+      "SPY": {
+        "value": 35703735,
+        "profit": 13693735,
+        "return_pct": 62.216
+      }
+    },
+    {
+      "date": "2014-10-31",
+      "principal": 22240000,
+      "BRK-B": {
+        "value": 39030482,
+        "profit": 16790482,
+        "return_pct": 75.4968
+      },
+      "SPY": {
+        "value": 37428817,
+        "profit": 15188817,
+        "return_pct": 68.295
+      }
+    },
+    {
+      "date": "2014-11-28",
+      "principal": 22430000,
+      "BRK-B": {
+        "value": 43107385,
+        "profit": 20677385,
+        "return_pct": 92.1863
+      },
+      "SPY": {
+        "value": 40049363,
+        "profit": 17619363,
+        "return_pct": 78.5527
+      }
+    },
+    {
+      "date": "2014-12-31",
+      "principal": 22650000,
+      "BRK-B": {
+        "value": 42919786,
+        "profit": 20269786,
+        "return_pct": 89.4913
+      },
+      "SPY": {
+        "value": 39405719,
+        "profit": 16755719,
+        "return_pct": 73.9767
+      }
+    },
+    {
+      "date": "2015-01-30",
+      "principal": 22850000,
+      "BRK-B": {
+        "value": 41839076,
+        "profit": 18989076,
+        "return_pct": 83.1032
+      },
+      "SPY": {
+        "value": 38908079,
+        "profit": 16058079,
+        "return_pct": 70.2761
+      }
+    },
+    {
+      "date": "2015-02-27",
+      "principal": 23040000,
+      "BRK-B": {
+        "value": 42903286,
+        "profit": 19863286,
+        "return_pct": 86.2122
+      },
+      "SPY": {
+        "value": 41151133,
+        "profit": 18111133,
+        "return_pct": 78.6073
+      }
+    },
+    {
+      "date": "2015-03-31",
+      "principal": 23260000,
+      "BRK-B": {
+        "value": 42491401,
+        "profit": 19231401,
+        "return_pct": 82.6801
+      },
+      "SPY": {
+        "value": 40982459,
+        "profit": 17722459,
+        "return_pct": 76.1929
+      }
+    },
+    {
+      "date": "2015-04-30",
+      "principal": 23470000,
+      "BRK-B": {
+        "value": 40619929,
+        "profit": 17149929,
+        "return_pct": 73.0717
+      },
+      "SPY": {
+        "value": 40436044,
+        "profit": 16966044,
+        "return_pct": 72.2882
+      }
+    },
+    {
+      "date": "2015-05-29",
+      "principal": 23670000,
+      "BRK-B": {
+        "value": 42682114,
+        "profit": 19012114,
+        "return_pct": 80.3216
+      },
+      "SPY": {
+        "value": 42500066,
+        "profit": 18830066,
+        "return_pct": 79.5525
+      }
+    },
+    {
+      "date": "2015-06-30",
+      "principal": 23890000,
+      "BRK-B": {
+        "value": 41035093,
+        "profit": 17145093,
+        "return_pct": 71.7668
+      },
+      "SPY": {
+        "value": 42054157,
+        "profit": 18164157,
+        "return_pct": 76.0325
+      }
+    },
+    {
+      "date": "2015-07-31",
+      "principal": 24110000,
+      "BRK-B": {
+        "value": 44890583,
+        "profit": 20780583,
+        "return_pct": 86.1907
+      },
+      "SPY": {
+        "value": 44858389,
+        "profit": 20748389,
+        "return_pct": 86.0572
+      }
+    },
+    {
+      "date": "2015-08-31",
+      "principal": 24320000,
+      "BRK-B": {
+        "value": 43188106,
+        "profit": 18868106,
+        "return_pct": 77.5827
+      },
+      "SPY": {
+        "value": 43158089,
+        "profit": 18838089,
+        "return_pct": 77.4592
+      }
+    },
+    {
+      "date": "2015-09-30",
+      "principal": 24530000,
+      "BRK-B": {
+        "value": 42298995,
+        "profit": 17768995,
+        "return_pct": 72.4378
+      },
+      "SPY": {
+        "value": 42338296,
+        "profit": 17808296,
+        "return_pct": 72.598
+      }
+    },
+    {
+      "date": "2015-10-30",
+      "principal": 24750000,
+      "BRK-B": {
+        "value": 42701579,
+        "profit": 17951579,
+        "return_pct": 72.5316
+      },
+      "SPY": {
+        "value": 44454178,
+        "profit": 19704178,
+        "return_pct": 79.6128
+      }
+    },
+    {
+      "date": "2015-11-30",
+      "principal": 24950000,
+      "BRK-B": {
+        "value": 42621284,
+        "profit": 17671284,
+        "return_pct": 70.8268
+      },
+      "SPY": {
+        "value": 45164007,
+        "profit": 20214007,
+        "return_pct": 81.0181
+      }
+    },
+    {
+      "date": "2015-12-31",
+      "principal": 25170000,
+      "BRK-B": {
+        "value": 42912914,
+        "profit": 17742914,
+        "return_pct": 70.4923
+      },
+      "SPY": {
+        "value": 45369602,
+        "profit": 20199602,
+        "return_pct": 80.2527
+      }
+    },
+    {
+      "date": "2016-01-29",
+      "principal": 25360000,
+      "BRK-B": {
+        "value": 43840421,
+        "profit": 18480421,
+        "return_pct": 72.8723
+      },
+      "SPY": {
+        "value": 44807580,
+        "profit": 19447580,
+        "return_pct": 76.686
+      }
+    },
+    {
+      "date": "2016-02-29",
+      "principal": 25560000,
+      "BRK-B": {
+        "value": 46589383,
+        "profit": 21029383,
+        "return_pct": 82.2746
+      },
+      "SPY": {
+        "value": 46015361,
+        "profit": 20455361,
+        "return_pct": 80.0288
+      }
+    },
+    {
+      "date": "2016-03-31",
+      "principal": 25780000,
+      "BRK-B": {
+        "value": 45532823,
+        "profit": 19752823,
+        "return_pct": 76.6207
+      },
+      "SPY": {
+        "value": 45390554,
+        "profit": 19610554,
+        "return_pct": 76.0689
+      }
+    },
+    {
+      "date": "2016-04-29",
+      "principal": 25990000,
+      "BRK-B": {
+        "value": 47114295,
+        "profit": 21124295,
+        "return_pct": 81.2785
+      },
+      "SPY": {
+        "value": 45987422,
+        "profit": 19997422,
+        "return_pct": 76.9428
+      }
+    },
+    {
+      "date": "2016-05-31",
+      "principal": 26200000,
+      "BRK-B": {
+        "value": 47509824,
+        "profit": 21309824,
+        "return_pct": 81.3352
+      },
+      "SPY": {
+        "value": 48821260,
+        "profit": 22621260,
+        "return_pct": 86.3407
+      }
+    },
+    {
+      "date": "2016-06-30",
+      "principal": 26420000,
+      "BRK-B": {
+        "value": 47734756,
+        "profit": 21314756,
+        "return_pct": 80.6766
+      },
+      "SPY": {
+        "value": 47775117,
+        "profit": 21355117,
+        "return_pct": 80.8294
+      }
+    },
+    {
+      "date": "2016-07-29",
+      "principal": 26620000,
+      "BRK-B": {
+        "value": 46057751,
+        "profit": 19437751,
+        "return_pct": 73.0194
+      },
+      "SPY": {
+        "value": 47944710,
+        "profit": 21324710,
+        "return_pct": 80.1079
+      }
+    },
+    {
+      "date": "2016-08-31",
+      "principal": 26850000,
+      "BRK-B": {
+        "value": 48413138,
+        "profit": 21563138,
+        "return_pct": 80.3096
+      },
+      "SPY": {
+        "value": 48366145,
+        "profit": 21516145,
+        "return_pct": 80.1346
+      }
+    },
+    {
+      "date": "2016-09-30",
+      "principal": 27060000,
+      "BRK-B": {
+        "value": 45931753,
+        "profit": 18871753,
+        "return_pct": 69.7404
+      },
+      "SPY": {
+        "value": 47797901,
+        "profit": 20737901,
+        "return_pct": 76.6367
+      }
+    },
+    {
+      "date": "2016-10-31",
+      "principal": 27270000,
+      "BRK-B": {
+        "value": 48071483,
+        "profit": 20801483,
+        "return_pct": 76.2797
+      },
+      "SPY": {
+        "value": 49208275,
+        "profit": 21938275,
+        "return_pct": 80.4484
+      }
+    },
+    {
+      "date": "2016-11-30",
+      "principal": 27480000,
+      "BRK-B": {
+        "value": 54063639,
+        "profit": 26583639,
+        "return_pct": 96.7381
+      },
+      "SPY": {
+        "value": 52595848,
+        "profit": 25115848,
+        "return_pct": 91.3968
+      }
+    },
+    {
+      "date": "2016-12-30",
+      "principal": 27690000,
+      "BRK-B": {
+        "value": 57504297,
+        "profit": 29814297,
+        "return_pct": 107.6717
+      },
+      "SPY": {
+        "value": 55146834,
+        "profit": 27456834,
+        "return_pct": 99.1579
+      }
+    },
+    {
+      "date": "2017-01-31",
+      "principal": 27890000,
+      "BRK-B": {
+        "value": 55595938,
+        "profit": 27705938,
+        "return_pct": 99.34
+      },
+      "SPY": {
+        "value": 53891452,
+        "profit": 26001452,
+        "return_pct": 93.2286
+      }
+    },
+    {
+      "date": "2017-02-28",
+      "principal": 28080000,
+      "BRK-B": {
+        "value": 57131912,
+        "profit": 29051912,
+        "return_pct": 103.4612
+      },
+      "SPY": {
+        "value": 55116228,
+        "profit": 27036228,
+        "return_pct": 96.2829
+      }
+    },
+    {
+      "date": "2017-03-31",
+      "principal": 28310000,
+      "BRK-B": {
+        "value": 55196542,
+        "profit": 26886542,
+        "return_pct": 94.9719
+      },
+      "SPY": {
+        "value": 54840315,
+        "profit": 26530315,
+        "return_pct": 93.7136
+      }
+    },
+    {
+      "date": "2017-04-28",
+      "principal": 28500000,
+      "BRK-B": {
+        "value": 55855124,
+        "profit": 27355124,
+        "return_pct": 95.9829
+      },
+      "SPY": {
+        "value": 56544169,
+        "profit": 28044169,
+        "return_pct": 98.4006
+      }
+    },
+    {
+      "date": "2017-05-31",
+      "principal": 28720000,
+      "BRK-B": {
+        "value": 55243050,
+        "profit": 26523050,
+        "return_pct": 92.3505
+      },
+      "SPY": {
+        "value": 56684797,
+        "profit": 27964797,
+        "return_pct": 97.3705
+      }
+    },
+    {
+      "date": "2017-06-30",
+      "principal": 28940000,
+      "BRK-B": {
+        "value": 58055490,
+        "profit": 29115490,
+        "return_pct": 100.6064
+      },
+      "SPY": {
+        "value": 58499422,
+        "profit": 29559422,
+        "return_pct": 102.1404
+      }
+    },
+    {
+      "date": "2017-07-31",
+      "principal": 29140000,
+      "BRK-B": {
+        "value": 59029637,
+        "profit": 29889637,
+        "return_pct": 102.5725
+      },
+      "SPY": {
+        "value": 58758878,
+        "profit": 29618878,
+        "return_pct": 101.6434
+      }
+    },
+    {
+      "date": "2017-08-31",
+      "principal": 29370000,
+      "BRK-B": {
+        "value": 61377271,
+        "profit": 32007271,
+        "return_pct": 108.9795
+      },
+      "SPY": {
+        "value": 59186722,
+        "profit": 29816722,
+        "return_pct": 101.521
+      }
+    },
+    {
+      "date": "2017-09-29",
+      "principal": 29570000,
+      "BRK-B": {
+        "value": 63432885,
+        "profit": 33862885,
+        "return_pct": 114.5177
+      },
+      "SPY": {
+        "value": 61670696,
+        "profit": 32100696,
+        "return_pct": 108.5583
+      }
+    },
+    {
+      "date": "2017-10-31",
+      "principal": 29790000,
+      "BRK-B": {
+        "value": 63379306,
+        "profit": 33589306,
+        "return_pct": 112.7536
+      },
+      "SPY": {
+        "value": 61856886,
+        "profit": 32066886,
+        "return_pct": 107.6431
+      }
+    },
+    {
+      "date": "2017-11-30",
+      "principal": 30000000,
+      "BRK-B": {
+        "value": 63841495,
+        "profit": 33841495,
+        "return_pct": 112.805
+      },
+      "SPY": {
+        "value": 62194191,
+        "profit": 32194191,
+        "return_pct": 107.314
+      }
+    },
+    {
+      "date": "2017-12-29",
+      "principal": 30200000,
+      "BRK-B": {
+        "value": 64712832,
+        "profit": 34512832,
+        "return_pct": 114.2809
+      },
+      "SPY": {
+        "value": 62138695,
+        "profit": 31938695,
+        "return_pct": 105.7573
+      }
+    },
+    {
+      "date": "2018-01-31",
+      "principal": 30410000,
+      "BRK-B": {
+        "value": 70263782,
+        "profit": 39853782,
+        "return_pct": 131.0549
+      },
+      "SPY": {
+        "value": 65910067,
+        "profit": 35500067,
+        "return_pct": 116.7381
+      }
+    },
+    {
+      "date": "2018-02-28",
+      "principal": 30600000,
+      "BRK-B": {
+        "value": 68982065,
+        "profit": 38382065,
+        "return_pct": 125.4316
+      },
+      "SPY": {
+        "value": 64525109,
+        "profit": 33925109,
+        "return_pct": 110.8664
+      }
+    },
+    {
+      "date": "2018-03-29",
+      "principal": 30810000,
+      "BRK-B": {
+        "value": 65277506,
+        "profit": 34467506,
+        "return_pct": 111.8712
+      },
+      "SPY": {
+        "value": 61694860,
+        "profit": 30884860,
+        "return_pct": 100.243
+      }
+    },
+    {
+      "date": "2018-04-30",
+      "principal": 31020000,
+      "BRK-B": {
+        "value": 64125668,
+        "profit": 33105668,
+        "return_pct": 106.7236
+      },
+      "SPY": {
+        "value": 62736033,
+        "profit": 31716033,
+        "return_pct": 102.2438
+      }
+    },
+    {
+      "date": "2018-05-31",
+      "principal": 31240000,
+      "BRK-B": {
+        "value": 64305852,
+        "profit": 33065852,
+        "return_pct": 105.8446
+      },
+      "SPY": {
+        "value": 65184725,
+        "profit": 33944725,
+        "return_pct": 108.6579
+      }
+    },
+    {
+      "date": "2018-06-29",
+      "principal": 31450000,
+      "BRK-B": {
+        "value": 64675881,
+        "profit": 33225881,
+        "return_pct": 105.6467
+      },
+      "SPY": {
+        "value": 67653355,
+        "profit": 36203355,
+        "return_pct": 115.114
+      }
+    },
+    {
+      "date": "2018-07-31",
+      "principal": 31660000,
+      "BRK-B": {
+        "value": 68836035,
+        "profit": 37176035,
+        "return_pct": 117.4227
+      },
+      "SPY": {
+        "value": 70430404,
+        "profit": 38770404,
+        "return_pct": 122.4586
+      }
+    },
+    {
+      "date": "2018-08-31",
+      "principal": 31890000,
+      "BRK-B": {
+        "value": 73086635,
+        "profit": 41196635,
+        "return_pct": 129.1836
+      },
+      "SPY": {
+        "value": 73156355,
+        "profit": 41266355,
+        "return_pct": 129.4022
+      }
+    },
+    {
+      "date": "2018-09-28",
+      "principal": 32080000,
+      "BRK-B": {
+        "value": 74708017,
+        "profit": 42628017,
+        "return_pct": 132.8804
+      },
+      "SPY": {
+        "value": 73336298,
+        "profit": 41256298,
+        "return_pct": 128.6044
+      }
+    },
+    {
+      "date": "2018-10-31",
+      "principal": 32310000,
+      "BRK-B": {
+        "value": 73856564,
+        "profit": 41546564,
+        "return_pct": 128.5873
+      },
+      "SPY": {
+        "value": 70402653,
+        "profit": 38092653,
+        "return_pct": 117.8974
+      }
+    },
+    {
+      "date": "2018-11-30",
+      "principal": 32520000,
+      "BRK-B": {
+        "value": 77205181,
+        "profit": 44685181,
+        "return_pct": 137.4083
+      },
+      "SPY": {
+        "value": 70526367,
+        "profit": 38006367,
+        "return_pct": 116.8707
+      }
+    },
+    {
+      "date": "2018-12-31",
+      "principal": 32710000,
+      "BRK-B": {
+        "value": 72050774,
+        "profit": 39340774,
+        "return_pct": 120.2714
+      },
+      "SPY": {
+        "value": 64169845,
+        "profit": 31459845,
+        "return_pct": 96.1781
+      }
+    },
+    {
+      "date": "2019-01-31",
+      "principal": 32920000,
+      "BRK-B": {
+        "value": 72678524,
+        "profit": 39758524,
+        "return_pct": 120.7732
+      },
+      "SPY": {
+        "value": 69459917,
+        "profit": 36539917,
+        "return_pct": 110.9961
+      }
+    },
+    {
+      "date": "2019-02-28",
+      "principal": 33110000,
+      "BRK-B": {
+        "value": 72188221,
+        "profit": 39078221,
+        "return_pct": 118.0254
+      },
+      "SPY": {
+        "value": 72731896,
+        "profit": 39621896,
+        "return_pct": 119.6675
+      }
+    },
+    {
+      "date": "2019-03-29",
+      "principal": 33320000,
+      "BRK-B": {
+        "value": 72997169,
+        "profit": 39677169,
+        "return_pct": 119.0791
+      },
+      "SPY": {
+        "value": 75028639,
+        "profit": 41708639,
+        "return_pct": 125.176
+      }
+    },
+    {
+      "date": "2019-04-30",
+      "principal": 33530000,
+      "BRK-B": {
+        "value": 80963796,
+        "profit": 47433796,
+        "return_pct": 141.4667
+      },
+      "SPY": {
+        "value": 80290398,
+        "profit": 46760398,
+        "return_pct": 139.4584
+      }
+    },
+    {
+      "date": "2019-05-31",
+      "principal": 33750000,
+      "BRK-B": {
+        "value": 75577461,
+        "profit": 41827461,
+        "return_pct": 123.9332
+      },
+      "SPY": {
+        "value": 77022637,
+        "profit": 43272637,
+        "return_pct": 128.2152
+      }
+    },
+    {
+      "date": "2019-06-28",
+      "principal": 33950000,
+      "BRK-B": {
+        "value": 79348247,
+        "profit": 45398247,
+        "return_pct": 133.7209
+      },
+      "SPY": {
+        "value": 80096904,
+        "profit": 46146904,
+        "return_pct": 135.9261
+      }
+    },
+    {
+      "date": "2019-07-31",
+      "principal": 34170000,
+      "BRK-B": {
+        "value": 78547673,
+        "profit": 44377673,
+        "return_pct": 129.8732
+      },
+      "SPY": {
+        "value": 83510915,
+        "profit": 49340915,
+        "return_pct": 144.3983
+      }
+    },
+    {
+      "date": "2019-08-30",
+      "principal": 34390000,
+      "BRK-B": {
+        "value": 79879036,
+        "profit": 45489036,
+        "return_pct": 132.274
+      },
+      "SPY": {
+        "value": 84319240,
+        "profit": 49929240,
+        "return_pct": 145.1853
+      }
+    },
+    {
+      "date": "2019-09-30",
+      "principal": 34590000,
+      "BRK-B": {
+        "value": 80846628,
+        "profit": 46256628,
+        "return_pct": 133.7283
+      },
+      "SPY": {
+        "value": 85062091,
+        "profit": 50472091,
+        "return_pct": 145.9153
+      }
+    },
+    {
+      "date": "2019-10-31",
+      "principal": 34820000,
+      "BRK-B": {
+        "value": 81001816,
+        "profit": 46181816,
+        "return_pct": 132.6301
+      },
+      "SPY": {
+        "value": 85229432,
+        "profit": 50409432,
+        "return_pct": 144.7715
+      }
+    },
+    {
+      "date": "2019-11-29",
+      "principal": 35020000,
+      "BRK-B": {
+        "value": 85024814,
+        "profit": 50004814,
+        "return_pct": 142.7893
+      },
+      "SPY": {
+        "value": 89443617,
+        "profit": 54423617,
+        "return_pct": 155.4072
+      }
+    },
+    {
+      "date": "2019-12-31",
+      "principal": 35230000,
+      "BRK-B": {
+        "value": 85712341,
+        "profit": 50482341,
+        "return_pct": 143.2936
+      },
+      "SPY": {
+        "value": 90236921,
+        "profit": 55006921,
+        "return_pct": 156.1366
+      }
+    },
+    {
+      "date": "2020-01-31",
+      "principal": 35440000,
+      "BRK-B": {
+        "value": 87775068,
+        "profit": 52335068,
+        "return_pct": 147.6723
+      },
+      "SPY": {
+        "value": 93209172,
+        "profit": 57769172,
+        "return_pct": 163.0056
+      }
+    },
+    {
+      "date": "2020-02-28",
+      "principal": 35630000,
+      "BRK-B": {
+        "value": 82478251,
+        "profit": 46848251,
+        "return_pct": 131.4854
+      },
+      "SPY": {
+        "value": 87707020,
+        "profit": 52077020,
+        "return_pct": 146.1606
+      }
+    },
+    {
+      "date": "2020-03-31",
+      "principal": 35850000,
+      "BRK-B": {
+        "value": 73535726,
+        "profit": 37685726,
+        "return_pct": 105.1206
+      },
+      "SPY": {
+        "value": 77224441,
+        "profit": 41374441,
+        "return_pct": 115.4099
+      }
+    },
+    {
+      "date": "2020-04-30",
+      "principal": 36060000,
+      "BRK-B": {
+        "value": 74639654,
+        "profit": 38579654,
+        "return_pct": 106.9874
+      },
+      "SPY": {
+        "value": 86180236,
+        "profit": 50120236,
+        "return_pct": 138.9912
+      }
+    },
+    {
+      "date": "2020-05-29",
+      "principal": 36260000,
+      "BRK-B": {
+        "value": 76148120,
+        "profit": 39888120,
+        "return_pct": 110.0058
+      },
+      "SPY": {
+        "value": 92945788,
+        "profit": 56685788,
+        "return_pct": 156.3315
+      }
+    },
+    {
+      "date": "2020-06-30",
+      "principal": 36480000,
+      "BRK-B": {
+        "value": 71320494,
+        "profit": 34840494,
+        "return_pct": 95.5057
+      },
+      "SPY": {
+        "value": 92050151,
+        "profit": 55570151,
+        "return_pct": 152.3305
+      }
+    },
+    {
+      "date": "2020-07-31",
+      "principal": 36700000,
+      "BRK-B": {
+        "value": 77938595,
+        "profit": 41238595,
+        "return_pct": 112.3667
+      },
+      "SPY": {
+        "value": 97059699,
+        "profit": 60359699,
+        "return_pct": 164.4678
+      }
+    },
+    {
+      "date": "2020-08-31",
+      "principal": 36910000,
+      "BRK-B": {
+        "value": 86640028,
+        "profit": 49730028,
+        "return_pct": 134.7332
+      },
+      "SPY": {
+        "value": 103598197,
+        "profit": 66688197,
+        "return_pct": 180.6779
+      }
+    },
+    {
+      "date": "2020-09-30",
+      "principal": 37120000,
+      "BRK-B": {
+        "value": 83285954,
+        "profit": 46165954,
+        "return_pct": 124.3695
+      },
+      "SPY": {
+        "value": 98120747,
+        "profit": 61000747,
+        "return_pct": 164.3339
+      }
+    },
+    {
+      "date": "2020-10-30",
+      "principal": 37340000,
+      "BRK-B": {
+        "value": 77011579,
+        "profit": 39671579,
+        "return_pct": 106.2442
+      },
+      "SPY": {
+        "value": 93259139,
+        "profit": 55919139,
+        "return_pct": 149.7567
+      }
+    },
+    {
+      "date": "2020-11-30",
+      "principal": 37540000,
+      "BRK-B": {
+        "value": 85346077,
+        "profit": 47806077,
+        "return_pct": 127.347
+      },
+      "SPY": {
+        "value": 101034729,
+        "profit": 63494729,
+        "return_pct": 169.1389
+      }
+    },
+    {
+      "date": "2020-12-31",
+      "principal": 37760000,
+      "BRK-B": {
+        "value": 85134170,
+        "profit": 47374170,
+        "return_pct": 125.4613
+      },
+      "SPY": {
+        "value": 103135022,
+        "profit": 65375022,
+        "return_pct": 173.133
+      }
+    },
+    {
+      "date": "2021-01-29",
+      "principal": 37950000,
+      "BRK-B": {
+        "value": 86338998,
+        "profit": 48388998,
+        "return_pct": 127.5072
+      },
+      "SPY": {
+        "value": 105303586,
+        "profit": 67353586,
+        "return_pct": 177.4798
+      }
+    },
+    {
+      "date": "2021-02-26",
+      "principal": 38140000,
+      "BRK-B": {
+        "value": 91728787,
+        "profit": 53588787,
+        "return_pct": 140.5055
+      },
+      "SPY": {
+        "value": 108904962,
+        "profit": 70764962,
+        "return_pct": 185.54
+      }
+    },
+    {
+      "date": "2021-03-31",
+      "principal": 38370000,
+      "BRK-B": {
+        "value": 97956636,
+        "profit": 59586636,
+        "return_pct": 155.2949
+      },
+      "SPY": {
+        "value": 114423040,
+        "profit": 76053040,
+        "return_pct": 198.2096
+      }
+    },
+    {
+      "date": "2021-04-30",
+      "principal": 38580000,
+      "BRK-B": {
+        "value": 104598220,
+        "profit": 66018220,
+        "return_pct": 171.1203
+      },
+      "SPY": {
+        "value": 119497976,
+        "profit": 80917976,
+        "return_pct": 209.7407
+      }
+    },
+    {
+      "date": "2021-05-28",
+      "principal": 38780000,
+      "BRK-B": {
+        "value": 110202043,
+        "profit": 71422043,
+        "return_pct": 184.1724
+      },
+      "SPY": {
+        "value": 120364318,
+        "profit": 81584318,
+        "return_pct": 210.3773
+      }
+    },
+    {
+      "date": "2021-06-30",
+      "principal": 39000000,
+      "BRK-B": {
+        "value": 107547191,
+        "profit": 68547191,
+        "return_pct": 175.762
+      },
+      "SPY": {
+        "value": 125048588,
+        "profit": 86048588,
+        "return_pct": 220.6374
+      }
+    },
+    {
+      "date": "2021-07-30",
+      "principal": 39210000,
+      "BRK-B": {
+        "value": 109943779,
+        "profit": 70733779,
+        "return_pct": 180.3973
+      },
+      "SPY": {
+        "value": 130743623,
+        "profit": 91533623,
+        "return_pct": 233.4446
+      }
+    },
+    {
+      "date": "2021-08-31",
+      "principal": 39430000,
+      "BRK-B": {
+        "value": 113751590,
+        "profit": 74321590,
+        "return_pct": 188.49
+      },
+      "SPY": {
+        "value": 135612604,
+        "profit": 96182604,
+        "return_pct": 243.9325
+      }
+    },
+    {
+      "date": "2021-09-30",
+      "principal": 39640000,
+      "BRK-B": {
+        "value": 111233121,
+        "profit": 71593121,
+        "return_pct": 180.6083
+      },
+      "SPY": {
+        "value": 132330711,
+        "profit": 92690711,
+        "return_pct": 233.8313
+      }
+    },
+    {
+      "date": "2021-10-29",
+      "principal": 39850000,
+      "BRK-B": {
+        "value": 116312806,
+        "profit": 76462806,
+        "return_pct": 191.8766
+      },
+      "SPY": {
+        "value": 140783046,
+        "profit": 100933046,
+        "return_pct": 253.2824
+      }
+    },
+    {
+      "date": "2021-11-30",
+      "principal": 40060000,
+      "BRK-B": {
+        "value": 113529041,
+        "profit": 73469041,
+        "return_pct": 183.3975
+      },
+      "SPY": {
+        "value": 141344811,
+        "profit": 101284811,
+        "return_pct": 252.8328
+      }
+    },
+    {
+      "date": "2021-12-31",
+      "principal": 40280000,
+      "BRK-B": {
+        "value": 123028268,
+        "profit": 82748268,
+        "return_pct": 205.4326
+      },
+      "SPY": {
+        "value": 148249054,
+        "profit": 107969054,
+        "return_pct": 268.0463
+      }
+    },
+    {
+      "date": "2022-01-31",
+      "principal": 40480000,
+      "BRK-B": {
+        "value": 130969942,
+        "profit": 90489942,
+        "return_pct": 223.5423
+      },
+      "SPY": {
+        "value": 142778693,
+        "profit": 102298693,
+        "return_pct": 252.7142
+      }
+    },
+    {
+      "date": "2022-02-28",
+      "principal": 40670000,
+      "BRK-B": {
+        "value": 134189196,
+        "profit": 93519196,
+        "return_pct": 229.9464
+      },
+      "SPY": {
+        "value": 138235678,
+        "profit": 97565678,
+        "return_pct": 239.8959
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "principal": 40900000,
+      "BRK-B": {
+        "value": 148696540,
+        "profit": 107796540,
+        "return_pct": 263.5612
+      },
+      "SPY": {
+        "value": 144773822,
+        "profit": 103873822,
+        "return_pct": 253.9702
+      }
+    },
+    {
+      "date": "2022-04-29",
+      "principal": 41100000,
+      "BRK-B": {
+        "value": 141190010,
+        "profit": 100090010,
+        "return_pct": 243.528
+      },
+      "SPY": {
+        "value": 137089778,
+        "profit": 95989778,
+        "return_pct": 233.5518
+      }
+    },
+    {
+      "date": "2022-05-31",
+      "principal": 41310000,
+      "BRK-B": {
+        "value": 136316830,
+        "profit": 95006830,
+        "return_pct": 229.9851
+      },
+      "SPY": {
+        "value": 135536786,
+        "profit": 94226786,
+        "return_pct": 228.0968
+      }
+    },
+    {
+      "date": "2022-06-30",
+      "principal": 41520000,
+      "BRK-B": {
+        "value": 123892940,
+        "profit": 82372940,
+        "return_pct": 198.3934
+      },
+      "SPY": {
+        "value": 130803674,
+        "profit": 89283674,
+        "return_pct": 215.0378
+      }
+    },
+    {
+      "date": "2022-07-29",
+      "principal": 41720000,
+      "BRK-B": {
+        "value": 136633458,
+        "profit": 94913458,
+        "return_pct": 227.5011
+      },
+      "SPY": {
+        "value": 143073281,
+        "profit": 101353281,
+        "return_pct": 242.9369
+      }
+    },
+    {
+      "date": "2022-08-31",
+      "principal": 41950000,
+      "BRK-B": {
+        "value": 131744896,
+        "profit": 89794896,
+        "return_pct": 214.0522
+      },
+      "SPY": {
+        "value": 141639138,
+        "profit": 99689138,
+        "return_pct": 237.638
+      }
+    },
+    {
+      "date": "2022-09-30",
+      "principal": 42160000,
+      "BRK-B": {
+        "value": 134192878,
+        "profit": 92032878,
+        "return_pct": 218.2943
+      },
+      "SPY": {
+        "value": 137677272,
+        "profit": 95517272,
+        "return_pct": 226.559
+      }
+    },
+    {
+      "date": "2022-10-31",
+      "principal": 42370000,
+      "BRK-B": {
+        "value": 147789239,
+        "profit": 105419239,
+        "return_pct": 248.8063
+      },
+      "SPY": {
+        "value": 148350252,
+        "profit": 105980252,
+        "return_pct": 250.1304
+      }
+    },
+    {
+      "date": "2022-11-30",
+      "principal": 42580000,
+      "BRK-B": {
+        "value": 147706619,
+        "profit": 105126619,
+        "return_pct": 246.892
+      },
+      "SPY": {
+        "value": 144963640,
+        "profit": 102383640,
+        "return_pct": 240.4501
+      }
+    },
+    {
+      "date": "2022-12-30",
+      "principal": 42790000,
+      "BRK-B": {
+        "value": 137253519,
+        "profit": 94463519,
+        "return_pct": 220.7607
+      },
+      "SPY": {
+        "value": 130932741,
+        "profit": 88142741,
+        "return_pct": 205.9891
+      }
+    },
+    {
+      "date": "2023-01-31",
+      "principal": 42990000,
+      "BRK-B": {
+        "value": 135514371,
+        "profit": 92524371,
+        "return_pct": 215.223
+      },
+      "SPY": {
+        "value": 136253411,
+        "profit": 93263411,
+        "return_pct": 216.9421
+      }
+    },
+    {
+      "date": "2023-02-28",
+      "principal": 43180000,
+      "BRK-B": {
+        "value": 142812025,
+        "profit": 99632025,
+        "return_pct": 230.7365
+      },
+      "SPY": {
+        "value": 142885090,
+        "profit": 99705090,
+        "return_pct": 230.9057
+      }
+    },
+    {
+      "date": "2023-03-31",
+      "principal": 43410000,
+      "BRK-B": {
+        "value": 142579681,
+        "profit": 99169681,
+        "return_pct": 228.4489
+      },
+      "SPY": {
+        "value": 146220668,
+        "profit": 102810668,
+        "return_pct": 236.8364
+      }
+    },
+    {
+      "date": "2023-04-28",
+      "principal": 43600000,
+      "BRK-B": {
+        "value": 155938746,
+        "profit": 112338746,
+        "return_pct": 257.6577
+      },
+      "SPY": {
+        "value": 152694724,
+        "profit": 109094724,
+        "return_pct": 250.2173
+      }
+    },
+    {
+      "date": "2023-05-31",
+      "principal": 43820000,
+      "BRK-B": {
+        "value": 151032598,
+        "profit": 107212598,
+        "return_pct": 244.6659
+      },
+      "SPY": {
+        "value": 152032741,
+        "profit": 108212741,
+        "return_pct": 246.9483
+      }
+    },
+    {
+      "date": "2023-06-30",
+      "principal": 44030000,
+      "BRK-B": {
+        "value": 159802487,
+        "profit": 115772487,
+        "return_pct": 262.94
+      },
+      "SPY": {
+        "value": 161277961,
+        "profit": 117247961,
+        "return_pct": 266.2911
+      }
+    },
+    {
+      "date": "2023-07-31",
+      "principal": 44230000,
+      "BRK-B": {
+        "value": 159640425,
+        "profit": 115410425,
+        "return_pct": 260.9325
+      },
+      "SPY": {
+        "value": 161204698,
+        "profit": 116974698,
+        "return_pct": 264.4691
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "principal": 44460000,
+      "BRK-B": {
+        "value": 169841591,
+        "profit": 125381591,
+        "return_pct": 282.0099
+      },
+      "SPY": {
+        "value": 164865602,
+        "profit": 120405602,
+        "return_pct": 270.8178
+      }
+    },
+    {
+      "date": "2023-09-29",
+      "principal": 44660000,
+      "BRK-B": {
+        "value": 168544634,
+        "profit": 123884634,
+        "return_pct": 277.3951
+      },
+      "SPY": {
+        "value": 160261908,
+        "profit": 115601908,
+        "return_pct": 258.8489
+      }
+    },
+    {
+      "date": "2023-10-31",
+      "principal": 44880000,
+      "BRK-B": {
+        "value": 164834523,
+        "profit": 119954523,
+        "return_pct": 267.2783
+      },
+      "SPY": {
+        "value": 157367737,
+        "profit": 112487737,
+        "return_pct": 250.6411
+      }
+    },
+    {
+      "date": "2023-11-30",
+      "principal": 45090000,
+      "BRK-B": {
+        "value": 166201054,
+        "profit": 121111054,
+        "return_pct": 268.5985
+      },
+      "SPY": {
+        "value": 164190179,
+        "profit": 119100179,
+        "return_pct": 264.1388
+      }
+    },
+    {
+      "date": "2023-12-29",
+      "principal": 45290000,
+      "BRK-B": {
+        "value": 164987106,
+        "profit": 119697106,
+        "return_pct": 264.2904
+      },
+      "SPY": {
+        "value": 172023820,
+        "profit": 126733820,
+        "return_pct": 279.8274
+      }
+    },
+    {
+      "date": "2024-01-31",
+      "principal": 45500000,
+      "BRK-B": {
+        "value": 183773866,
+        "profit": 138273866,
+        "return_pct": 303.8986
+      },
+      "SPY": {
+        "value": 180923824,
+        "profit": 135423824,
+        "return_pct": 297.6348
+      }
+    },
+    {
+      "date": "2024-02-29",
+      "principal": 45700000,
+      "BRK-B": {
+        "value": 196456378,
+        "profit": 150756378,
+        "return_pct": 329.8827
+      },
+      "SPY": {
+        "value": 190753636,
+        "profit": 145053636,
+        "return_pct": 317.404
+      }
+    },
+    {
+      "date": "2024-03-28",
+      "principal": 45900000,
+      "BRK-B": {
+        "value": 203483668,
+        "profit": 157583668,
+        "return_pct": 343.3195
+      },
+      "SPY": {
+        "value": 198644928,
+        "profit": 152744928,
+        "return_pct": 332.7776
+      }
+    },
+    {
+      "date": "2024-04-30",
+      "principal": 46120000,
+      "BRK-B": {
+        "value": 197309909,
+        "profit": 151189909,
+        "return_pct": 327.8185
+      },
+      "SPY": {
+        "value": 195940564,
+        "profit": 149820564,
+        "return_pct": 324.8494
+      }
+    },
+    {
+      "date": "2024-05-31",
+      "principal": 46340000,
+      "BRK-B": {
+        "value": 206847954,
+        "profit": 160507954,
+        "return_pct": 346.3702
+      },
+      "SPY": {
+        "value": 206599553,
+        "profit": 160259553,
+        "return_pct": 345.8342
+      }
+    },
+    {
+      "date": "2024-06-28",
+      "principal": 46530000,
+      "BRK-B": {
+        "value": 201941285,
+        "profit": 155411285,
+        "return_pct": 334.0023
+      },
+      "SPY": {
+        "value": 212708901,
+        "profit": 166178901,
+        "return_pct": 357.1436
+      }
+    },
+    {
+      "date": "2024-07-31",
+      "principal": 46750000,
+      "BRK-B": {
+        "value": 216753673,
+        "profit": 170003673,
+        "return_pct": 363.6442
+      },
+      "SPY": {
+        "value": 214366731,
+        "profit": 167616731,
+        "return_pct": 358.5385
+      }
+    },
+    {
+      "date": "2024-08-30",
+      "principal": 46970000,
+      "BRK-B": {
+        "value": 229765222,
+        "profit": 182795222,
+        "return_pct": 389.1744
+      },
+      "SPY": {
+        "value": 214266513,
+        "profit": 167296513,
+        "return_pct": 356.1774
+      }
+    },
+    {
+      "date": "2024-09-30",
+      "principal": 47170000,
+      "BRK-B": {
+        "value": 218900741,
+        "profit": 171730741,
+        "return_pct": 364.0677
+      },
+      "SPY": {
+        "value": 215521178,
+        "profit": 168351178,
+        "return_pct": 356.9031
+      }
+    },
+    {
+      "date": "2024-10-31",
+      "principal": 47400000,
+      "BRK-B": {
+        "value": 224902112,
+        "profit": 177502112,
+        "return_pct": 374.477
+      },
+      "SPY": {
+        "value": 224000745,
+        "profit": 176600745,
+        "return_pct": 372.5754
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "principal": 47600000,
+      "BRK-B": {
+        "value": 244515607,
+        "profit": 196915607,
+        "return_pct": 413.6882
+      },
+      "SPY": {
+        "value": 240908904,
+        "profit": 193308904,
+        "return_pct": 406.1111
+      }
+    },
+    {
+      "date": "2024-12-31",
+      "principal": 47810000,
+      "BRK-B": {
+        "value": 242956281,
+        "profit": 195146281,
+        "return_pct": 408.1704
+      },
+      "SPY": {
+        "value": 248934094,
+        "profit": 201124094,
+        "return_pct": 420.6737
+      }
+    },
+    {
+      "date": "2025-01-31",
+      "principal": 48010000,
+      "BRK-B": {
+        "value": 247330037,
+        "profit": 199320037,
+        "return_pct": 415.1636
+      },
+      "SPY": {
+        "value": 251670687,
+        "profit": 203660687,
+        "return_pct": 424.2047
+      }
+    },
+    {
+      "date": "2025-02-28",
+      "principal": 48200000,
+      "BRK-B": {
+        "value": 272332848,
+        "profit": 224132848,
+        "return_pct": 465.0059
+      },
+      "SPY": {
+        "value": 249550470,
+        "profit": 201350470,
+        "return_pct": 417.7396
+      }
+    },
+    {
+      "date": "2025-03-31",
+      "principal": 48410000,
+      "BRK-B": {
+        "value": 285469673,
+        "profit": 237059673,
+        "return_pct": 489.6915
+      },
+      "SPY": {
+        "value": 238342874,
+        "profit": 189932874,
+        "return_pct": 392.3422
+      }
+    },
+    {
+      "date": "2025-04-30",
+      "principal": 48620000,
+      "BRK-B": {
+        "value": 276589154,
+        "profit": 227969154,
+        "return_pct": 468.8794
+      },
+      "SPY": {
+        "value": 228678331,
+        "profit": 180058331,
+        "return_pct": 370.338
+      }
+    },
+    {
+      "date": "2025-05-30",
+      "principal": 48830000,
+      "BRK-B": {
+        "value": 253434006,
+        "profit": 204604006,
+        "return_pct": 419.0129
+      },
+      "SPY": {
+        "value": 235666821,
+        "profit": 186836821,
+        "return_pct": 382.6271
+      }
+    },
+    {
+      "date": "2025-06-30",
+      "principal": 49030000,
+      "BRK-B": {
+        "value": 239596321,
+        "profit": 190566321,
+        "return_pct": 388.6729
+      },
+      "SPY": {
+        "value": 243024097,
+        "profit": 193994097,
+        "return_pct": 395.6641
+      }
+    },
+    {
+      "date": "2025-07-31",
+      "principal": 49250000,
+      "BRK-B": {
+        "value": 240306155,
+        "profit": 191056155,
+        "return_pct": 387.9313
+      },
+      "SPY": {
+        "value": 256687258,
+        "profit": 207437258,
+        "return_pct": 421.1924
+      }
+    },
+    {
+      "date": "2025-08-29",
+      "principal": 49460000,
+      "BRK-B": {
+        "value": 255184877,
+        "profit": 205724877,
+        "return_pct": 415.9419
+      },
+      "SPY": {
+        "value": 260960019,
+        "profit": 211500019,
+        "return_pct": 427.6183
+      }
+    },
+    {
+      "date": "2025-09-30",
+      "principal": 49670000,
+      "BRK-B": {
+        "value": 258006863,
+        "profit": 208336863,
+        "return_pct": 419.442
+      },
+      "SPY": {
+        "value": 273362350,
+        "profit": 223692350,
+        "return_pct": 450.3571
+      }
+    },
+    {
+      "date": "2025-10-31",
+      "principal": 49900000,
+      "BRK-B": {
+        "value": 249440514,
+        "profit": 199540514,
+        "return_pct": 399.8808
+      },
+      "SPY": {
+        "value": 284843447,
+        "profit": 234943447,
+        "return_pct": 470.8286
+      }
+    },
+    {
+      "date": "2025-11-28",
+      "principal": 50090000,
+      "BRK-B": {
+        "value": 275962577,
+        "profit": 225872577,
+        "return_pct": 450.9335
+      },
+      "SPY": {
+        "value": 293441506,
+        "profit": 243351506,
+        "return_pct": 485.8285
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "principal": 50310000,
+      "BRK-B": {
+        "value": 265937217,
+        "profit": 215627217,
+        "return_pct": 428.5971
+      },
+      "SPY": {
+        "value": 289270007,
+        "profit": 238960007,
+        "return_pct": 474.9752
+      }
+    }
+  ],
+  "final": {
+    "date": "2025-12-31",
+    "principal": 50310000,
+    "BRK-B": {
+      "value": 265937217,
+      "profit": 215627217,
+      "return_pct": 428.5971
+    },
+    "SPY": {
+      "value": 289270007,
+      "profit": 238960007,
+      "return_pct": 474.9752
+    }
+  },
+  "annual_dca_value_wins": {
+    "BRK-B": 9,
+    "SPY": 11
+  },
+  "sources": [
+    "Yahoo adjusted closes",
+    "FRED DEXKOUS"
+  ],
+  "assumptions": "10000 KRW per US trading day at adjusted close, fractional units, dividend reinvestment proxy, previous available FX, no tax or fees"
+}

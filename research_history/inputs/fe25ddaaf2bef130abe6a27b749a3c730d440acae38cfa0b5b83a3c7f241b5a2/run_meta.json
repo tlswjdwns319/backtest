@@ -1,0 +1,74 @@
+{
+ "sources": {
+  "filings": "SEC EDGAR companyfacts (data.sec.gov), 10-K 최초 공시값",
+  "prices": "Yahoo Finance via yfinance (수정주가=배당·분할 반영)",
+  "forward": "Yahoo Finance info (애널리스트 컨센서스, 감사 안 된 보조 지표)"
+ },
+ "run_utc": "2026-12-02T01:00:00+00:00",
+ "price_date": "2026-12-01",
+ "errors": {
+  "BRK-B_진단": "유효 모델 0/3, 최근 연간 행 결측 컬럼: eps_ps, bv_ps, fcf_ps, eps3, fcf3, eps_cagr5, sh_adj, shares, eps",
+  "CI_진단": "유효 모델 2/3, 최근 연간 행 결측 컬럼: fcf_ps, fcf3",
+  "ABNB_진단": "유효 모델 2/3, 최근 연간 행 결측 컬럼: fcf_ps, fcf3, eps_cagr5, eps"
+ },
+ "signal_range": [
+  "2009-10-30",
+  "2026-12-01"
+ ],
+ "n_tickers_ok": 19,
+ "config": {
+  "SCEN": {
+   "cons": {
+    "r": 0.1,
+    "gscale": 0.5,
+    "q": 0.25
+   },
+   "base": {
+    "r": 0.09,
+    "gscale": 1.0,
+    "q": 0.5
+   },
+   "opt": {
+    "r": 0.08,
+    "gscale": 1.25,
+    "q": 0.75
+   }
+  },
+  "G_TERM": 0.025,
+  "G0_CLIP": [
+   0.0,
+   0.1
+  ],
+  "G_CAP": 0.12,
+  "FADE_YEARS": 10,
+  "FIN_G": 0.03,
+  "BAND_WINDOWS": [
+   60,
+   120
+  ],
+  "BAND_MIN": 36,
+  "MIN_MODELS": 2,
+  "THRESHOLDS": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   40
+  ],
+  "HORIZONS": [
+   1,
+   3,
+   5,
+   10
+  ],
+  "GATE": {
+   "horizon": 3,
+   "min_n": 30,
+   "min_excess_prob": 0.55,
+   "min_median_excess": 0.0
+  }
+ }
+}

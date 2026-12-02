@@ -1,0 +1,760 @@
+{
+  "final": {
+    "principal": 65390000,
+    "days": 6539,
+    "dividend_USD": 26128.62,
+    "dividend_cash_KRW_at_end": 37744102,
+    "dividend_cash_converted_KRW": 31621988,
+    "BRK": {
+      "value": 460892523,
+      "return_pct": 604.8364
+    },
+    "SPY_price_only": {
+      "value": 340966915,
+      "return_pct": 421.4359
+    },
+    "SPY_cash_USD": {
+      "value": 378711017,
+      "return_pct": 479.1574
+    },
+    "SPY_cash_KRW": {
+      "value": 372588903,
+      "return_pct": 469.7949
+    },
+    "SPY_reinvest": {
+      "value": 460420432,
+      "return_pct": 604.1144
+    }
+  },
+  "year_only": [
+    {
+      "year": 2000,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 13.99,
+      "dividend_cash_KRW_at_end": 17724,
+      "dividend_cash_converted_KRW": 16197,
+      "BRK": {
+        "value": 3598990,
+        "return_pct": 42.8171
+      },
+      "SPY_price_only": {
+        "value": 2594769,
+        "return_pct": 2.967
+      },
+      "SPY_cash_USD": {
+        "value": 2612494,
+        "return_pct": 3.6704
+      },
+      "SPY_cash_KRW": {
+        "value": 2610967,
+        "return_pct": 3.6098
+      },
+      "SPY_reinvest": {
+        "value": 2611228,
+        "return_pct": 3.6202
+      }
+    },
+    {
+      "year": 2001,
+      "principal": 2480000,
+      "days": 248,
+      "dividend_USD": 13.73,
+      "dividend_cash_KRW_at_end": 18038,
+      "dividend_cash_converted_KRW": 17877,
+      "BRK": {
+        "value": 2786585,
+        "return_pct": 12.3623
+      },
+      "SPY_price_only": {
+        "value": 2418625,
+        "return_pct": -2.4748
+      },
+      "SPY_cash_USD": {
+        "value": 2436663,
+        "return_pct": -1.7475
+      },
+      "SPY_cash_KRW": {
+        "value": 2436502,
+        "return_pct": -1.7539
+      },
+      "SPY_reinvest": {
+        "value": 2437379,
+        "return_pct": -1.7186
+      }
+    },
+    {
+      "year": 2002,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 18.0,
+      "dividend_cash_KRW_at_end": 21350,
+      "dividend_cash_converted_KRW": 21871,
+      "BRK": {
+        "value": 2416120,
+        "return_pct": -4.1222
+      },
+      "SPY_price_only": {
+        "value": 2155068,
+        "return_pct": -14.4814
+      },
+      "SPY_cash_USD": {
+        "value": 2176418,
+        "return_pct": -13.6342
+      },
+      "SPY_cash_KRW": {
+        "value": 2176939,
+        "return_pct": -13.6135
+      },
+      "SPY_reinvest": {
+        "value": 2175983,
+        "return_pct": -13.6515
+      }
+    },
+    {
+      "year": 2003,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 23.23,
+      "dividend_cash_KRW_at_end": 27689,
+      "dividend_cash_converted_KRW": 27653,
+      "BRK": {
+        "value": 2917243,
+        "return_pct": 15.7636
+      },
+      "SPY_price_only": {
+        "value": 2911836,
+        "return_pct": 15.549
+      },
+      "SPY_cash_USD": {
+        "value": 2939525,
+        "return_pct": 16.6478
+      },
+      "SPY_cash_KRW": {
+        "value": 2939489,
+        "return_pct": 16.6464
+      },
+      "SPY_reinvest": {
+        "value": 2941549,
+        "return_pct": 16.7281
+      }
+    },
+    {
+      "year": 2004,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 28.02,
+      "dividend_cash_KRW_at_end": 29000,
+      "dividend_cash_converted_KRW": 30953,
+      "BRK": {
+        "value": 2281718,
+        "return_pct": -9.4557
+      },
+      "SPY_price_only": {
+        "value": 2428759,
+        "return_pct": -3.6207
+      },
+      "SPY_cash_USD": {
+        "value": 2457759,
+        "return_pct": -2.4699
+      },
+      "SPY_cash_KRW": {
+        "value": 2459712,
+        "return_pct": -2.3924
+      },
+      "SPY_reinvest": {
+        "value": 2458943,
+        "return_pct": -2.4229
+      }
+    },
+    {
+      "year": 2005,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 27.43,
+      "dividend_cash_KRW_at_end": 27700,
+      "dividend_cash_converted_KRW": 27909,
+      "BRK": {
+        "value": 2556467,
+        "return_pct": 1.4471
+      },
+      "SPY_price_only": {
+        "value": 2563459,
+        "return_pct": 1.7246
+      },
+      "SPY_cash_USD": {
+        "value": 2591159,
+        "return_pct": 2.8238
+      },
+      "SPY_cash_KRW": {
+        "value": 2591369,
+        "return_pct": 2.8321
+      },
+      "SPY_reinvest": {
+        "value": 2591391,
+        "return_pct": 2.833
+      }
+    },
+    {
+      "year": 2006,
+      "principal": 2510000,
+      "days": 251,
+      "dividend_USD": 30.88,
+      "dividend_cash_KRW_at_end": 28715,
+      "dividend_cash_converted_KRW": 29038,
+      "BRK": {
+        "value": 2868453,
+        "return_pct": 14.281
+      },
+      "SPY_price_only": {
+        "value": 2644946,
+        "return_pct": 5.3764
+      },
+      "SPY_cash_USD": {
+        "value": 2673661,
+        "return_pct": 6.5204
+      },
+      "SPY_cash_KRW": {
+        "value": 2673984,
+        "return_pct": 6.5332
+      },
+      "SPY_reinvest": {
+        "value": 2675083,
+        "return_pct": 6.577
+      }
+    },
+    {
+      "year": 2007,
+      "principal": 2510000,
+      "days": 251,
+      "dividend_USD": 30.86,
+      "dividend_cash_KRW_at_end": 28880,
+      "dividend_cash_converted_KRW": 28772,
+      "BRK": {
+        "value": 3117362,
+        "return_pct": 24.1977
+      },
+      "SPY_price_only": {
+        "value": 2503837,
+        "return_pct": -0.2455
+      },
+      "SPY_cash_USD": {
+        "value": 2532717,
+        "return_pct": 0.9051
+      },
+      "SPY_cash_KRW": {
+        "value": 2532609,
+        "return_pct": 0.9008
+      },
+      "SPY_reinvest": {
+        "value": 2532444,
+        "return_pct": 0.8942
+      }
+    },
+    {
+      "year": 2008,
+      "principal": 2530000,
+      "days": 253,
+      "dividend_USD": 31.33,
+      "dividend_cash_KRW_at_end": 39537,
+      "dividend_cash_converted_KRW": 36698,
+      "BRK": {
+        "value": 2338882,
+        "return_pct": -7.5541
+      },
+      "SPY_price_only": {
+        "value": 2200155,
+        "return_pct": -13.0374
+      },
+      "SPY_cash_USD": {
+        "value": 2239692,
+        "return_pct": -11.4746
+      },
+      "SPY_cash_KRW": {
+        "value": 2236853,
+        "return_pct": -11.5868
+      },
+      "SPY_reinvest": {
+        "value": 2233862,
+        "return_pct": -11.7051
+      }
+    },
+    {
+      "year": 2009,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 27.69,
+      "dividend_cash_KRW_at_end": 32223,
+      "dividend_cash_converted_KRW": 33786,
+      "BRK": {
+        "value": 2478962,
+        "return_pct": -1.6285
+      },
+      "SPY_price_only": {
+        "value": 2734480,
+        "return_pct": 8.5111
+      },
+      "SPY_cash_USD": {
+        "value": 2766704,
+        "return_pct": 9.7898
+      },
+      "SPY_cash_KRW": {
+        "value": 2768266,
+        "return_pct": 9.8518
+      },
+      "SPY_reinvest": {
+        "value": 2770134,
+        "return_pct": 9.926
+      }
+    },
+    {
+      "year": 2010,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 26.92,
+      "dividend_cash_KRW_at_end": 30430,
+      "dividend_cash_converted_KRW": 31310,
+      "BRK": {
+        "value": 2525440,
+        "return_pct": 0.2159
+      },
+      "SPY_price_only": {
+        "value": 2721028,
+        "return_pct": 7.9773
+      },
+      "SPY_cash_USD": {
+        "value": 2751458,
+        "return_pct": 9.1848
+      },
+      "SPY_cash_KRW": {
+        "value": 2752337,
+        "return_pct": 9.2197
+      },
+      "SPY_reinvest": {
+        "value": 2753733,
+        "return_pct": 9.2751
+      }
+    },
+    {
+      "year": 2011,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 28.19,
+      "dividend_cash_KRW_at_end": 32657,
+      "dividend_cash_converted_KRW": 31865,
+      "BRK": {
+        "value": 2605444,
+        "return_pct": 3.3906
+      },
+      "SPY_price_only": {
+        "value": 2613674,
+        "return_pct": 3.7172
+      },
+      "SPY_cash_USD": {
+        "value": 2646331,
+        "return_pct": 5.0131
+      },
+      "SPY_cash_KRW": {
+        "value": 2645539,
+        "return_pct": 4.9817
+      },
+      "SPY_reinvest": {
+        "value": 2647285,
+        "return_pct": 5.051
+      }
+    },
+    {
+      "year": 2012,
+      "principal": 2500000,
+      "days": 250,
+      "dividend_USD": 32.33,
+      "dividend_cash_KRW_at_end": 34375,
+      "dividend_cash_converted_KRW": 35720,
+      "BRK": {
+        "value": 2543769,
+        "return_pct": 1.7507
+      },
+      "SPY_price_only": {
+        "value": 2436119,
+        "return_pct": -2.5552
+      },
+      "SPY_cash_USD": {
+        "value": 2470494,
+        "return_pct": -1.1802
+      },
+      "SPY_cash_KRW": {
+        "value": 2471839,
+        "return_pct": -1.1264
+      },
+      "SPY_reinvest": {
+        "value": 2470668,
+        "return_pct": -1.1733
+      }
+    },
+    {
+      "year": 2013,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 29.92,
+      "dividend_cash_KRW_at_end": 31574,
+      "dividend_cash_converted_KRW": 32534,
+      "BRK": {
+        "value": 2628769,
+        "return_pct": 4.3162
+      },
+      "SPY_price_only": {
+        "value": 2739205,
+        "return_pct": 8.6986
+      },
+      "SPY_cash_USD": {
+        "value": 2770779,
+        "return_pct": 9.9515
+      },
+      "SPY_cash_KRW": {
+        "value": 2771739,
+        "return_pct": 9.9896
+      },
+      "SPY_reinvest": {
+        "value": 2773365,
+        "return_pct": 10.0542
+      }
+    },
+    {
+      "year": 2014,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 30.12,
+      "dividend_cash_KRW_at_end": 32855,
+      "dividend_cash_converted_KRW": 32147,
+      "BRK": {
+        "value": 3031000,
+        "return_pct": 20.2778
+      },
+      "SPY_price_only": {
+        "value": 2784954,
+        "return_pct": 10.514
+      },
+      "SPY_cash_USD": {
+        "value": 2817809,
+        "return_pct": 11.8178
+      },
+      "SPY_cash_KRW": {
+        "value": 2817100,
+        "return_pct": 11.7897
+      },
+      "SPY_reinvest": {
+        "value": 2818736,
+        "return_pct": 11.8546
+      }
+    },
+    {
+      "year": 2015,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 28.04,
+      "dividend_cash_KRW_at_end": 32783,
+      "dividend_cash_converted_KRW": 32384,
+      "BRK": {
+        "value": 2458319,
+        "return_pct": -2.4476
+      },
+      "SPY_price_only": {
+        "value": 2578712,
+        "return_pct": 2.3298
+      },
+      "SPY_cash_USD": {
+        "value": 2611495,
+        "return_pct": 3.6307
+      },
+      "SPY_cash_KRW": {
+        "value": 2611096,
+        "return_pct": 3.6149
+      },
+      "SPY_reinvest": {
+        "value": 2611633,
+        "return_pct": 3.6362
+      }
+    },
+    {
+      "year": 2016,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 28.96,
+      "dividend_cash_KRW_at_end": 34860,
+      "dividend_cash_converted_KRW": 33708,
+      "BRK": {
+        "value": 2974384,
+        "return_pct": 18.0311
+      },
+      "SPY_price_only": {
+        "value": 2799777,
+        "return_pct": 11.1023
+      },
+      "SPY_cash_USD": {
+        "value": 2834637,
+        "return_pct": 12.4856
+      },
+      "SPY_cash_KRW": {
+        "value": 2833485,
+        "return_pct": 12.4399
+      },
+      "SPY_reinvest": {
+        "value": 2835873,
+        "return_pct": 12.5346
+      }
+    },
+    {
+      "year": 2017,
+      "principal": 2510000,
+      "days": 251,
+      "dividend_USD": 26.87,
+      "dividend_cash_KRW_at_end": 28678,
+      "dividend_cash_converted_KRW": 29863,
+      "BRK": {
+        "value": 2694551,
+        "return_pct": 7.3526
+      },
+      "SPY_price_only": {
+        "value": 2591925,
+        "return_pct": 3.2639
+      },
+      "SPY_cash_USD": {
+        "value": 2620603,
+        "return_pct": 4.4065
+      },
+      "SPY_cash_KRW": {
+        "value": 2621788,
+        "return_pct": 4.4537
+      },
+      "SPY_reinvest": {
+        "value": 2622285,
+        "return_pct": 4.4735
+      }
+    },
+    {
+      "year": 2018,
+      "principal": 2510000,
+      "days": 251,
+      "dividend_USD": 26.48,
+      "dividend_cash_KRW_at_end": 29465,
+      "dividend_cash_converted_KRW": 29483,
+      "BRK": {
+        "value": 2555158,
+        "return_pct": 1.7991
+      },
+      "SPY_price_only": {
+        "value": 2318647,
+        "return_pct": -7.6236
+      },
+      "SPY_cash_USD": {
+        "value": 2348112,
+        "return_pct": -6.4497
+      },
+      "SPY_cash_KRW": {
+        "value": 2348130,
+        "return_pct": -6.449
+      },
+      "SPY_reinvest": {
+        "value": 2346436,
+        "return_pct": -6.5165
+      }
+    },
+    {
+      "year": 2019,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 26.36,
+      "dividend_cash_KRW_at_end": 30453,
+      "dividend_cash_converted_KRW": 30756,
+      "BRK": {
+        "value": 2724979,
+        "return_pct": 8.1341
+      },
+      "SPY_price_only": {
+        "value": 2774328,
+        "return_pct": 10.0924
+      },
+      "SPY_cash_USD": {
+        "value": 2804782,
+        "return_pct": 11.3009
+      },
+      "SPY_cash_KRW": {
+        "value": 2805084,
+        "return_pct": 11.3128
+      },
+      "SPY_reinvest": {
+        "value": 2806608,
+        "return_pct": 11.3733
+      }
+    },
+    {
+      "year": 2020,
+      "principal": 2530000,
+      "days": 253,
+      "dividend_USD": 23.38,
+      "dividend_cash_KRW_at_end": 25389,
+      "dividend_cash_converted_KRW": 26916,
+      "BRK": {
+        "value": 2656079,
+        "return_pct": 4.9834
+      },
+      "SPY_price_only": {
+        "value": 2736280,
+        "return_pct": 8.1534
+      },
+      "SPY_cash_USD": {
+        "value": 2761669,
+        "return_pct": 9.1569
+      },
+      "SPY_cash_KRW": {
+        "value": 2763196,
+        "return_pct": 9.2172
+      },
+      "SPY_reinvest": {
+        "value": 2764981,
+        "return_pct": 9.2878
+      }
+    },
+    {
+      "year": 2021,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 18.76,
+      "dividend_cash_KRW_at_end": 22297,
+      "dividend_cash_converted_KRW": 21883,
+      "BRK": {
+        "value": 2887943,
+        "return_pct": 14.6009
+      },
+      "SPY_price_only": {
+        "value": 2933679,
+        "return_pct": 16.4158
+      },
+      "SPY_cash_USD": {
+        "value": 2955976,
+        "return_pct": 17.3006
+      },
+      "SPY_cash_KRW": {
+        "value": 2955562,
+        "return_pct": 17.2842
+      },
+      "SPY_reinvest": {
+        "value": 2957639,
+        "return_pct": 17.3666
+      }
+    },
+    {
+      "year": 2022,
+      "principal": 2510000,
+      "days": 251,
+      "dividend_USD": 18.25,
+      "dividend_cash_KRW_at_end": 22997,
+      "dividend_cash_converted_KRW": 24078,
+      "BRK": {
+        "value": 2496271,
+        "return_pct": -0.547
+      },
+      "SPY_price_only": {
+        "value": 2299396,
+        "return_pct": -8.3906
+      },
+      "SPY_cash_USD": {
+        "value": 2322393,
+        "return_pct": -7.4744
+      },
+      "SPY_cash_KRW": {
+        "value": 2323475,
+        "return_pct": -7.4313
+      },
+      "SPY_reinvest": {
+        "value": 2322220,
+        "return_pct": -7.4813
+      }
+    },
+    {
+      "year": 2023,
+      "principal": 2500000,
+      "days": 250,
+      "dividend_USD": 18.43,
+      "dividend_cash_KRW_at_end": 23794,
+      "dividend_cash_converted_KRW": 23968,
+      "BRK": {
+        "value": 2640369,
+        "return_pct": 5.6148
+      },
+      "SPY_price_only": {
+        "value": 2756767,
+        "return_pct": 10.2707
+      },
+      "SPY_cash_USD": {
+        "value": 2780561,
+        "return_pct": 11.2224
+      },
+      "SPY_cash_KRW": {
+        "value": 2780735,
+        "return_pct": 11.2294
+      },
+      "SPY_reinvest": {
+        "value": 2781919,
+        "return_pct": 11.2768
+      }
+    },
+    {
+      "year": 2024,
+      "principal": 2520000,
+      "days": 252,
+      "dividend_USD": 15.34,
+      "dividend_cash_KRW_at_end": 22676,
+      "dividend_cash_converted_KRW": 21354,
+      "BRK": {
+        "value": 2918670,
+        "return_pct": 15.8202
+      },
+      "SPY_price_only": {
+        "value": 2975090,
+        "return_pct": 18.0591
+      },
+      "SPY_cash_USD": {
+        "value": 2997766,
+        "return_pct": 18.959
+      },
+      "SPY_cash_KRW": {
+        "value": 2996444,
+        "return_pct": 18.9065
+      },
+      "SPY_reinvest": {
+        "value": 2998664,
+        "return_pct": 18.9946
+      }
+    },
+    {
+      "year": 2025,
+      "principal": 2500000,
+      "days": 250,
+      "dividend_USD": 12.91,
+      "dividend_cash_KRW_at_end": 18652,
+      "dividend_cash_converted_KRW": 18496,
+      "BRK": {
+        "value": 2591329,
+        "return_pct": 3.6532
+      },
+      "SPY_price_only": {
+        "value": 2812308,
+        "return_pct": 12.4923
+      },
+      "SPY_cash_USD": {
+        "value": 2830959,
+        "return_pct": 13.2384
+      },
+      "SPY_cash_KRW": {
+        "value": 2830804,
+        "return_pct": 13.2321
+      },
+      "SPY_reinvest": {
+        "value": 2832118,
+        "return_pct": 13.2847
+      }
+    }
+  ],
+  "assumptions": "daily close fractional buy KRW 10000, SPY dividends credited ex-date to prior shares, no interest taxes or fees, USD cash valued at ending FX or KRW converted ex-date, Yahoo split-adjusted Close and dividend data, FRED DEXKOUS"
+}

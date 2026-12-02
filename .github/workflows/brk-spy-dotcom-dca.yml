@@ -1,0 +1,25 @@
+name: Dotcom daily DCA research
+on:
+  push:
+    branches: [research/brk-spy-dotcom-dca-20261203]
+    paths: ['.github/workflows/brk-spy-dotcom-dca.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy requests yfinance
+      - run: python src/brk_spy_dotcom_dca.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/brk_spy_dotcom_dca
+          git commit -m "Archive dotcom daily DCA results"
+          git push

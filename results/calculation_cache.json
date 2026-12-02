@@ -1,0 +1,14 @@
+{
+  "key": "83a17006ec2bbec61bde77a3cdee775d91d93ba9ec9028b13b4bd6b42fcccb6f",
+  "outputs": {
+    "current_valuation.csv": "73026f267a7b8bb18bcfbd938c1d8323b92e4d7d7788c92f2bd37280b356e2ca",
+    "current_metrics.csv": "d029fad10a62b57666b3abf26eb9bb4073f026b6e30b8256e5072802f44347e7",
+    "backtest_summary.csv": "c80dc559e1304a609ee1db27c3beebd2e24a8006d645c9a4cbb2c0cca3b8de41",
+    "backtest_signals_forward.csv": "565146ac3e942d6e9973c398629cdbed623fd8ea70c9b9817b31652ca4cc9437",
+    "monthly_fair_value.csv": "9b7d1be05b05b226b072bbdf65f59a516ce834c6fd34d7a99ca757e20b7bcc76",
+    "strategy_compare.csv": "bcf15ff68d7fbfc637bd1452bc46dbef59311fcbdb99889ff4ce190ac512e9cf",
+    "ranking.csv": "f8a241dc3d9683b122627b667e98f7ffe0fd0c585eabd78cbc36a4109a26ad9d",
+    "REPORT.md": "9ed0a7321e7aa15a226a6e03145aa9f270a09fe8d6700428eb4f1c020d2c33fd",
+    "run_meta.json": "fe25ddaaf2bef130abe6a27b749a3c730d440acae38cfa0b5b83a3c7f241b5a2"
+  }
+}

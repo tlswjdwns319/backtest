@@ -2,7 +2,7 @@ name: ISA first day and daily direct
 on:
   push:
     branches: [research/isa-direct-firstday-20261203]
-    paths: ['.github/workflows/isa-direct-firstday.yml']
+    paths: ['.github/workflows/isa-direct-firstday.yml', 'src/isa_direct_firstday.py']
   workflow_dispatch:
 permissions:
   contents: write

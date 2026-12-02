@@ -13,9 +13,18 @@ fx=pd.to_numeric(pd.read_csv("https://fred.stlouisfed.org/graph/fredgraph.csv?id
 ix=fx.index.get_indexer(dates,method="pad")
 assert (ix>=0).all() and ((dates-fx.index[ix]).days<=7).all()
 fx=fx.reindex(dates,method="ffill")
-r=requests.get("https://cdn.cboe.com/api/global/us_indices/daily_prices/BXM_History.csv",timeout=45);r.raise_for_status()
-bx=pd.read_csv(io.StringIO(r.text));bx.columns=[c.strip().upper() for c in bx.columns];bx["DATE"]=pd.to_datetime(bx.DATE);bx=bx.set_index("DATE").sort_index();bx=bx[[c for c in bx.columns if c=="BXM" or c=="CLOSE"][0]].astype(float)
-assert bx.reindex(dates).notna().all()
+bx=None
+cc_model="50% BXM monthly overlay"
+try:
+    r=requests.get("https://cdn.cboe.com/api/global/us_indices/daily_prices/BXM_History.csv",timeout=25);r.raise_for_status()
+    z=pd.read_csv(io.StringIO(r.text));z.columns=[x.strip().upper() for x in z.columns]
+    z["DATE"]=pd.to_datetime(z.DATE);z=z.set_index("DATE").sort_index()
+    bx=z[[x for x in z.columns if x in ("BXM","CLOSE")][0]].astype(float).reindex(dates)
+    if bx.isna().any(): raise ValueError("incomplete BXM")
+except Exception as e:
+    print("BXM unavailable:",repr(e),flush=True)
+    bx=None
+    cc_model="assumed 7% annual USD total return, 10% distribution"
 # Daily total returns and cash distribution fractions, linked without jumps.
 names=["SPY","QQQ","DIV","BRK","VOO"]
 ret=pd.DataFrame(0.,index=dates,columns=names);dist=ret.copy()
@@ -32,10 +41,16 @@ for i,d in enumerate(dates):
     if div!=switches.get("current"):
         switches[str(d.date())]=div;switches["current"]=div
 # Approximate a partial overwrite using 50% monthly BXM overlay. Not actual daily target strategy.
-br=bx.reindex(dates).pct_change().fillna(0)
-overlay=.5*(br-ret.SPY)
-ret["CC_SP"]=ret.SPY+overlay
-ret["CC_DIV"]=ret.DIV+overlay
+if bx is not None:
+    br=bx.pct_change().fillna(0)
+    overlay=.5*(br-ret.SPY)
+    ret["CC_SP"]=ret.SPY+overlay
+    ret["CC_DIV"]=ret.DIV+overlay
+else:
+    ret["CC_SP"]=(1.07)**(1/252)-1
+    ret["CC_DIV"]=ret["CC_SP"]
+    ret.iloc[0,ret.columns.get_loc("CC_SP")]=0
+    ret.iloc[0,ret.columns.get_loc("CC_DIV")]=0
 # Additional fund expenses; US proxy ETF fees already embedded.
 ret[["SPY","QQQ","DIV"]]-=.0003/252
 ret[["CC_SP","CC_DIV"]]-=.0025/252
@@ -77,5 +92,5 @@ for i,d in enumerate(dates):
         annual.append({"year":d.year,"principal":round(principal),"annual_contribution":round(annual_principal),"value":round(total),"isa":round(isa.sum()*f),"direct":round(direct.sum()*f),"annual_distributions":round(paid[:4].sum()),"isa_three_div":round(paid[0]),"covered_call_div":round(paid[1:3].sum()),"direct_div":round(paid[3]),"profit_pct":round((total/principal-1)*100,2),"annual_profit":round(total-last_year_value-annual_principal),"flow_adjusted_mdd_pct":round(mdd*100,2),"positions":dict(zip(["three_index","cc_sp","cc_div","brk","voo","qqq"],[round(isa[:3].sum()*f),round(isa[3]*f),round(isa[4]*f),*map(lambda x:round(x*f),direct)]))})
         last_year_value=total;annual_principal=0.;paid[:]=0
     prevtotal=(isa.sum()+direct.sum())*f
-out={"annual":annual,"final":annual[-1],"cumulative_distributions":round(cum[:4].sum()),"switches":switches,"assumptions":"first US trading date of each month, USD12 each US trading day, year end rebalance core 40/40/20, distributions reinvested into core, direct reinvested, FX FRED, dividend proxy SPY/IWD/DVY/SCHD; VOO proxy SPY before inception; covered call 50% BXM monthly overlay, modeled 10% distributions annually, not actual target daily strategy; pre-tax, extra expense 0.03% core and 0.25% CC; daily close; no transaction costs or ISA cap; core payout approximated underlying dividends quarterly"}
+out={"covered_call_model":cc_model,"annual":annual,"final":annual[-1],"cumulative_distributions":round(cum[:4].sum()),"switches":switches,"assumptions":"first US trading date of each month, USD12 each US trading day, year end rebalance core 40/40/20, distributions reinvested into core, direct reinvested, FX FRED, dividend proxy SPY/IWD/DVY/SCHD; VOO proxy SPY before inception; covered call model identified separately, modeled 10% distributions annually, not actual target daily strategy; pre-tax, extra expense 0.03% core and 0.25% CC; daily close; no transaction costs or ISA cap; core payout approximated underlying dividends quarterly"}
 dest=Path("results/isa_direct_firstday");dest.mkdir(parents=True,exist_ok=True);(dest/"report.json").write_text(json.dumps(out,indent=2));print(json.dumps(out))

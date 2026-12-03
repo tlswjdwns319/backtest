@@ -1,504 +1,504 @@
 ticker,name,market,currency,price,sector,pe,pb,roe,growth,de,fcf_yield,financial_date,quote_epoch,source,status,score80
-MMM,3M Company,US,USD,190.81,Industrials,28.479105,23.890072,0.7297,0.01,303.502,0.06462660065353433,1790726400.0,1796158926,Yahoo Finance snapshot,screen_only,21.0
-AOS,A. O. Smith Corporation,US,USD,65.13,Industrials,18.192738,4.7988505,0.26971,-0.002,39.219,0.04920649494241083,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ABT,Abbott Laboratories,US,USD,104.85,Healthcare,39.123135,3.5588214,0.09137999,0.145,60.899,0.03340967851847722,1790726400.0,1796159008,Yahoo Finance snapshot,screen_only,37.55
-ABBV,AbbVie Inc.,US,USD,284.83,Healthcare,48.939857,-109.84573,,0.103,,0.03514235221422315,1790726400.0,1796158862,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ACN,Accenture plc,US,USD,227.66,Technology,16.789085,4.2949047,0.26025,0.062,40.283,0.07944606766951093,1788134400.0,1796158803,Yahoo Finance snapshot,screen_only,57.62
-ADBE,Adobe Inc.,US,USD,223.14,Technology,12.4589615,7.416492,0.61902,0.129,57.693,0.10760560067516063,1787875200.0,1796158801,Yahoo Finance snapshot,screen_only,72.21
-AMD,"Advanced Micro Devices, Inc.",US,USD,463.7,Technology,99.0812,11.1196375,0.1196,0.447,13.469,0.009586405909037577,1790380800.0,1796158800,Yahoo Finance snapshot,screen_only,41.96
+MMM,3M Company,US,USD,191.92,Industrials,28.517088,24.029047,0.7297,0.01,303.502,0.06425282156004025,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,21.0
+AOS,A. O. Smith Corporation,US,USD,65.03,Industrials,18.31831,4.7914824,0.26971,-0.002,39.219,0.049282161958794354,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ABT,Abbott Laboratories,US,USD,106.08,Healthcare,40.03019,3.6005702,0.09137999,0.145,60.899,0.0330222909881407,1790726400.0,1796245402,Yahoo Finance snapshot,screen_only,37.55
+ABBV,AbbVie Inc.,US,USD,286.2,Healthcare,49.17526,-110.37409,,0.103,,0.03497412927940579,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ACN,Accenture plc,US,USD,235.43,Technology,17.362093,4.4414887,0.26025,0.062,40.283,0.07682407600258512,1788134400.0,1796245203,Yahoo Finance snapshot,screen_only,56.48
+ADBE,Adobe Inc.,US,USD,222.81,Technology,12.623796,7.405524,0.61902,0.129,57.693,0.10776497118599508,1787875200.0,1796245201,Yahoo Finance snapshot,screen_only,71.88
+AMD,"Advanced Micro Devices, Inc.",US,USD,457.75,Technology,97.80983,10.976954,0.1196,0.447,13.469,0.009711014257465775,1790380800.0,1796245201,Yahoo Finance snapshot,screen_only,41.96
 AES,The AES Corporation,US,USD,15.04,Utilities,6.0401607,1.8788257,0.08676,0.155,242.923,-0.3019470909779809,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AFL,Aflac Incorporated,US,USD,124.61,Financial Services,18.19124,2.109174,0.12165,-0.31,54.233,0.06156605857228721,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-A,"Agilent Technologies, Inc.",US,USD,179.81,Healthcare,34.914562,6.4922733,0.20031999,0.096,46.759,0.020124077913188564,1793404800.0,1796158803,Yahoo Finance snapshot,screen_only,44.6
-APD,"Air Products and Chemicals, Inc.",US,USD,314.77,Basic Materials,131.70291,4.9083877,0.03191,0.123,107.656,-0.004095562899368653,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ABNB,"Airbnb, Inc.",US,USD,184.54,Consumer Cyclical,33.49183,11.6723585,0.35788,0.189,27.008,0.029512505834940462,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-AKAM,"Akamai Technologies, Inc.",US,USD,96.5,Technology,37.548637,2.7004337,0.07852,0.064,183.511,0.01365366290710157,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,15.9
-ALB,Albemarle Corporation,US,USD,83.15,Basic Materials,19.703793,1.1813093,0.07047,0.188,18.467,0.12740215587978884,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,47.64
-ARE,"Alexandria Real Estate Equities, Inc.",US,USD,43.95,Real Estate,,0.5071018,-0.062470004,-0.108,71.945,0.16847790242651434,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-ALGN,"Align Technology, Inc.",US,USD,160.0,Healthcare,23.323614,2.6269126,0.119049996,0.019,3.402,0.050869302340869046,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,32.16
-ALLE,Allegion plc,US,USD,189.95,Industrials,23.625622,7.3726907,0.33556998,0.096,102.394,0.03627350571663351,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,42.11
-LNT,Alliant Energy Corporation,US,USD,72.7,Utilities,20.250696,2.4148812,0.12359,0.062,160.899,-0.08107011592043821,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ALL,The Allstate Corporation,US,USD,261.72,Financial Services,5.93604,2.150057,0.38929,0.005,23.207,0.13658757207649563,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-GOOGL,Alphabet Inc.,US,USD,299.975,Communication Services,15.664492,5.5917497,0.44286,0.247,22.187,-0.0003152206636629229,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-GOOG,Alphabet Inc.,US,USD,296.6,Communication Services,15.488252,5.528837,0.44286,0.247,22.187,-0.00031880756186028985,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MO,"Altria Group, Inc.",US,USD,75.64,Consumer Defensive,15.595877,-56.57442,,0.036,,0.05608899119978832,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AMZN,"Amazon.com, Inc.",US,USD,262.48,Consumer Cyclical,21.21908,4.624628,0.27416,0.121,49.681,-0.012237104816589049,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AMCR,Amcor plc,US,USD,44.9,Consumer Cyclical,19.188036,1.7675774,0.092530005,0.067,133.986,0.0428524130737808,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,34.18
-AEE,Ameren Corporation,US,USD,113.9,Utilities,19.808697,2.21997,0.11775,0.067,157.038,-0.0807187147934053,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AEP,"American Electric Power Company, Inc.",US,USD,127.97,Utilities,20.80813,2.12603,0.10601,0.137,161.928,-0.11152284119992052,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AXP,American Express Company,US,USD,314.51,Financial Services,17.718874,5.895331,0.35933998,0.113,167.573,,1790726400.0,1796158954,Yahoo Finance snapshot,sector_model_required,
-AIG,"American International Group, Inc.",US,USD,80.81,Financial Services,13.182708,1.0780416,0.08225001,0.164,26.755,0.18013467462082097,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-AMT,American Tower Corporation,US,USD,182.17,Real Estate,25.657747,24.04567,0.32959998,0.025,463.814,0.03571394417124464,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-AWK,"American Water Works Company, Inc.",US,USD,150.94,Utilities,26.114187,2.5188992,0.09948,0.041,137.683,-0.0542627246904049,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AMP,"Ameriprise Financial, Inc.",US,USD,504.79,Financial Services,11.3691435,8.592608,0.71976,0.061,76.477,0.07254336068513444,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-AME,"AMETEK, Inc.",US,USD,242.89,Industrials,33.828693,4.7621756,0.1468,0.173,59.564,0.027163648689283393,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,43.72
-AMGN,Amgen Inc.,US,USD,466.63,Healthcare,27.051014,17.586117,0.78353,0.085,376.303,0.029225786224902083,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,28.5
-APH,Amphenol Corporation,US,USD,83.81,Technology,36.43913,12.081592,0.40078,0.651,103.47,0.020762020717668563,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,44.65
-ADI,"Analog Devices, Inc.",US,USD,369.19,Technology,36.15965,5.255299,0.14758,0.422,34.796,0.024857207190268345,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,44.76
-AON,Aon plc,US,USD,339.82,Financial Services,18.59989,7.1389256,0.43375,0.026,283.332,0.06099222759806333,1790726400.0,1796158901,Yahoo Finance snapshot,sector_model_required,
-APA,APA Corporation,US,USD,47.6,Energy,7.739837,2.253361,0.33321998,0.315,42.234,0.13203929390705324,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,80.0
-APO,"Apollo Global Management, Inc.",US,USD,123.53,Financial Services,,4.5748463,0.018860001,-0.523,124.196,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-AAPL,Apple Inc.,US,USD,351.19,Technology,39.10802,45.53222,1.42257,0.117,84.286,0.0207028882797804,1790380800.0,1796158801,Yahoo Finance snapshot,screen_only,43.27
-AMAT,"Applied Materials, Inc.",US,USD,345.56,Technology,27.381933,10.496643,0.4337,0.531,25.021,0.009190093550857426,1792886400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-APP,AppLovin Corporation,US,USD,427.82,Communication Services,28.809427,42.971073,2.1008599,0.555,106.592,0.026233609493472924,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,44.34
-APTV,Aptiv PLC,US,USD,38.31,Consumer Cyclical,10.7011175,0.88781255,0.12696,0.023,64.804,0.2001264568133213,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,57.11
-ACGL,Arch Capital Group Ltd.,US,USD,105.62,Financial Services,8.636141,1.5488393,0.18741,-0.089,18.641,0.11345693640964304,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-ADM,Archer-Daniels-Midland Company,US,USD,67.86,Consumer Defensive,13.253906,1.3600017,0.10639,0.096,41.663,-0.034973505928004814,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ARES,Ares Management Corporation,US,USD,137.04,Financial Services,112.32786,13.157945,0.11063,-0.187,167.167,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-ANET,"Arista Networks, Inc.",US,USD,195.71,Technology,52.46917,15.0338,0.33519,0.585,,0.012138363584082835,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AJG,Arthur J. Gallagher & Co.,US,USD,281.61,Financial Services,42.99389,3.0037758,0.072119996,0.209,56.038,0.03824072037254648,1790726400.0,1796158895,Yahoo Finance snapshot,sector_model_required,
-AIZ,"Assurant, Inc.",US,USD,319.43,Financial Services,15.0674515,2.6209426,0.18265,0.092,36.861,0.16155771583027342,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-T,AT&T Inc.,US,USD,22.77,Communication Services,12.176471,1.4418694,0.11613,0.053,144.768,0.07798283685387325,1790726400.0,1796158968,Yahoo Finance snapshot,screen_only,48.08
-ATO,Atmos Energy Corporation,US,USD,171.6,Utilities,20.212015,1.8902011,0.098409995,0.08,70.524,-0.07692344841048748,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ADSK,"Autodesk, Inc.",US,USD,247.66,Technology,30.765217,15.2999325,0.55483,0.166,123.147,0.06169767924026467,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,42.69
-ADP,"Automatic Data Processing, Inc.",US,USD,312.42,Technology,27.69681,24.271288,0.78942,0.061,109.764,0.0524074506561697,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,35.12
-AZO,"AutoZone, Inc.",US,USD,3220.99,Consumer Cyclical,21.146204,-20.816708,,0.056,,0.02307403873048582,1787961600.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-AVY,Avery Dennison Corporation,US,USD,186.03,Consumer Cyclical,20.133118,5.8883295,0.30798,0.052,151.549,0.06925306639222747,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,39.78
-AXON,"Axon Enterprise, Inc.",US,USD,351.44,Industrials,113.00322,7.6034703,0.07613,0.279,79.409,0.0023093980430487202,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,34.67
-BKR,Baker Hughes Company,US,USD,49.52,Energy,16.617449,2.4416943,0.15063,0.145,88.828,0.10329472219436615,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,57.45
-BALL,Ball Corporation,US,USD,66.0,Consumer Cyclical,33.16583,3.0246093,0.094890006,0.239,133.084,0.015338279075328897,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,31.18
-BAC,Bank of America Corporation,US,USD,48.7,Financial Services,11.485849,1.2406063,0.1073,0.034,,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-BAX,Baxter International Inc.,US,USD,25.82,Healthcare,,2.054424,-0.09044,0.05,136.015,0.09151866513799234,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BDX,"Becton, Dickinson and Company",US,USD,213.43,Healthcare,42.17984,2.3477063,0.056560002,0.054,68.398,0.0766831432180088,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,24.22
-BRK-B,Berkshire Hathaway Inc.,US,USD,573.72,Financial Services,16.057095,0.001069549,0.10574,0.112,17.127,0.04305123175805517,1790726400.0,1796159026,Yahoo Finance snapshot,sector_model_required,
-BBY,"Best Buy Co., Inc.",US,USD,103.59,Consumer Cyclical,14.77746,6.739314,0.50476,0.058,126.834,0.07874893078480066,1793404800.0,1796158802,Yahoo Finance snapshot,screen_only,53.56
+AFL,Aflac Incorporated,US,USD,124.95,Financial Services,18.483727,2.1149287,0.12165,-0.31,54.233,0.061398532903787155,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+A,"Agilent Technologies, Inc.",US,USD,183.92,Healthcare,35.992172,6.6406703,0.20031999,0.096,46.759,0.0196743713543598,1793404800.0,1796245203,Yahoo Finance snapshot,screen_only,44.6
+APD,"Air Products and Chemicals, Inc.",US,USD,320.99,Basic Materials,136.01271,5.0053797,0.03191,0.123,107.656,-0.004016200943447149,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ABNB,"Airbnb, Inc.",US,USD,184.32,Consumer Cyclical,33.391304,11.658444,0.35788,0.189,27.008,0.029547729524008134,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+AKAM,"Akamai Technologies, Inc.",US,USD,94.97,Technology,35.973484,2.6576185,0.07852,0.064,183.511,0.01387362855579337,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,15.9
+ALB,Albemarle Corporation,US,USD,83.71,Basic Materials,19.836494,1.1892653,0.07047,0.188,18.467,0.12654987408617369,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,47.37
+ARE,"Alexandria Real Estate Equities, Inc.",US,USD,40.15,Real Estate,,0.46325678,-0.062470004,-0.108,71.945,0.18442350053348666,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+ALGN,"Align Technology, Inc.",US,USD,158.6,Healthcare,23.35788,2.6039274,0.119049996,0.019,3.402,0.05131833301365529,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,32.09
+ALLE,Allegion plc,US,USD,191.78,Industrials,23.853233,7.44372,0.33556998,0.096,102.394,0.03592737867517992,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,41.65
+LNT,Alliant Energy Corporation,US,USD,73.36,Utilities,20.434542,2.4368045,0.12359,0.062,160.899,-0.08034075307723067,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ALL,The Allstate Corporation,US,USD,265.93,Financial Services,6.031526,2.1846426,0.38929,0.005,23.207,0.13442522664576223,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+GOOGL,Alphabet Inc.,US,USD,291.63,Communication Services,15.228722,5.436193,0.44286,0.247,22.187,-0.00032424071403812404,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+GOOG,Alphabet Inc.,US,USD,288.49,Communication Services,15.064752,5.3776608,0.44286,0.247,22.187,-0.00032776984940754956,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MO,"Altria Group, Inc.",US,USD,77.34,Consumer Defensive,16.1125,-57.84592,,0.036,,0.05485610900939617,1790726400.0,1796245342,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AMZN,"Amazon.com, Inc.",US,USD,262.47,Consumer Cyclical,21.218271,4.6244516,0.27416,0.121,49.681,-0.01223757162346206,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AMCR,Amcor plc,US,USD,44.54,Consumer Cyclical,19.03419,1.7534052,0.092530005,0.067,133.986,0.04358767814435375,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,34.49
+AEE,Ameren Corporation,US,USD,114.66,Utilities,19.94087,2.234783,0.11775,0.067,157.038,-0.08018368639369935,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AEP,"American Electric Power Company, Inc.",US,USD,130.29,Utilities,21.116692,2.1645732,0.10601,0.137,161.928,-0.10953702444251973,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AXP,American Express Company,US,USD,320.43,Financial Services,18.052395,6.006298,0.35933998,0.113,167.573,,1790726400.0,1796245295,Yahoo Finance snapshot,sector_model_required,
+AIG,"American International Group, Inc.",US,USD,81.48,Financial Services,13.2920065,1.0869797,0.08225001,0.164,26.755,0.17865343603262884,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+AMT,American Tower Corporation,US,USD,182.89,Real Estate,26.08987,24.140707,0.32959998,0.025,463.814,0.03557334739429529,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+AWK,"American Water Works Company, Inc.",US,USD,153.38,Utilities,26.814688,2.5596182,0.09948,0.041,137.683,-0.05339950424710228,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AMP,"Ameriprise Financial, Inc.",US,USD,500.37,Financial Services,11.269594,8.517371,0.71976,0.061,76.477,0.07318417342389257,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+AME,"AMETEK, Inc.",US,USD,242.15,Industrials,33.216736,4.7476664,0.1468,0.173,59.564,0.027246660592546816,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,43.72
+AMGN,Amgen Inc.,US,USD,482.4,Healthcare,27.965218,18.180447,0.78353,0.085,376.303,0.0282703753538733,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,28.5
+APH,Amphenol Corporation,US,USD,81.86,Technology,33.54918,11.80049,0.40078,0.651,103.47,0.021256594553703316,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,44.65
+ADI,"Analog Devices, Inc.",US,USD,351.77,Technology,32.753258,5.007331,0.14758,0.422,34.796,0.026088162709967215,1793404800.0,1796245201,Yahoo Finance snapshot,screen_only,44.76
+AON,Aon plc,US,USD,340.03,Financial Services,18.611383,7.1433372,0.43375,0.026,283.332,0.06095455647992438,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+APA,APA Corporation,US,USD,48.02,Energy,7.8081303,2.2732437,0.33321998,0.315,42.234,0.1308844264127552,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,80.0
+APO,"Apollo Global Management, Inc.",US,USD,122.79,Financial Services,,4.547441,0.018860001,-0.523,124.196,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+AAPL,Apple Inc.,US,USD,350.95,Technology,39.38833,45.501106,1.42257,0.117,84.286,0.020717045467278657,1790380800.0,1796245201,Yahoo Finance snapshot,screen_only,43.27
+AMAT,"Applied Materials, Inc.",US,USD,331.23,Technology,25.188595,10.061358,0.4337,0.531,25.021,0.009587683805036953,1792886400.0,1796245200,Yahoo Finance snapshot,screen_only,50.0
+APP,AppLovin Corporation,US,USD,422.37,Communication Services,27.179537,42.423664,2.1008599,0.555,106.592,0.02657211011777962,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,44.34
+APTV,Aptiv PLC,US,USD,37.21,Consumer Cyclical,10.393855,0.86232066,0.12696,0.023,64.804,0.2060425928529033,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,57.73
+ACGL,Arch Capital Group Ltd.,US,USD,106.23,Financial Services,8.972129,1.5577846,0.18741,-0.089,18.641,0.11280543905201754,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+ADM,Archer-Daniels-Midland Company,US,USD,67.31,Consumer Defensive,12.969171,1.3489789,0.10639,0.096,41.663,-0.035259281144072945,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ARES,Ares Management Corporation,US,USD,137.26,Financial Services,113.43801,13.179069,0.11063,-0.187,167.167,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+ANET,"Arista Networks, Inc.",US,USD,198.88,Technology,53.319035,15.277309,0.33519,0.585,,0.011944886988983522,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AJG,Arthur J. Gallagher & Co.,US,USD,288.19,Financial Services,43.998474,3.0739613,0.072119996,0.209,56.038,0.037367599345803915,1790726400.0,1796245227,Yahoo Finance snapshot,sector_model_required,
+AIZ,"Assurant, Inc.",US,USD,315.77,Financial Services,15.108612,2.590912,0.18265,0.092,36.861,0.1634302889581726,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+T,AT&T Inc.,US,USD,23.05,Communication Services,12.527173,1.4595997,0.11613,0.053,144.768,0.07703555040123866,1790726400.0,1796245357,Yahoo Finance snapshot,screen_only,47.38
+ATO,Atmos Energy Corporation,US,USD,172.11,Utilities,20.272085,1.8958187,0.098409995,0.08,70.524,-0.07669550963424678,1790726400.0,1796245273,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ADSK,"Autodesk, Inc.",US,USD,246.87,Technology,30.66708,15.251127,0.55483,0.166,123.147,0.06189511981421731,1793404800.0,1796245200,Yahoo Finance snapshot,screen_only,42.69
+ADP,"Automatic Data Processing, Inc.",US,USD,317.16,Technology,28.368515,24.639528,0.78942,0.061,109.764,0.051624217657876,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,35.12
+AZO,"AutoZone, Inc.",US,USD,3175.13,Consumer Cyclical,20.845127,-20.52032,,0.056,,0.023407310743154327,1787961600.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+AVY,Avery Dennison Corporation,US,USD,185.15,Consumer Cyclical,20.41345,5.860475,0.30798,0.052,151.549,0.06958222132817471,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,39.22
+AXON,"Axon Enterprise, Inc.",US,USD,354.95,Industrials,119.11074,7.67941,0.07613,0.279,79.409,0.002286561036822355,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,34.67
+BKR,Baker Hughes Company,US,USD,49.2,Energy,16.907217,2.425916,0.15063,0.145,88.828,0.1039665642487676,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,56.87
+BALL,Ball Corporation,US,USD,66.39,Consumer Cyclical,33.36181,3.0424821,0.094890006,0.239,133.084,0.015248175739040273,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,31.18
+BAC,Bank of America Corporation,US,USD,48.5,Financial Services,11.54762,1.2355114,0.1073,0.034,,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+BAX,Baxter International Inc.,US,USD,25.8,Healthcare,,2.0528326,-0.09044,0.05,136.015,0.09158961365500785,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BDX,"Becton, Dickinson and Company",US,USD,215.85,Healthcare,43.343376,2.3743262,0.056560002,0.054,68.398,0.07582340602100779,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,24.22
+BRK-B,Berkshire Hathaway Inc.,US,USD,575.96,Financial Services,16.128817,0.0010737249,0.10574,0.112,17.127,0.042883797301903316,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+BBY,"Best Buy Co., Inc.",US,USD,103.82,Consumer Cyclical,14.684583,6.754277,0.50476,0.058,126.834,0.0785744755286522,1793404800.0,1796245202,Yahoo Finance snapshot,screen_only,53.75
 TECH,Bio-Techne Corporation,US,USD,72.99,Healthcare,66.963295,5.2933497,0.08325,0.046,13.185,0.02422429290197758,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,27.93
-BIIB,Biogen Inc.,US,USD,255.59,Healthcare,110.64502,1.996407,0.01872,0.106,41.229,0.021389510676371674,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,27.47
-BLK,"BlackRock, Inc.",US,USD,1166.45,Financial Services,26.558516,3.1023102,0.11607,0.191,22.11,0.046941825664184,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-BX,Blackstone Inc.,US,USD,120.8,Financial Services,26.26087,10.931138,0.32381,-0.005,73.712,,1790726400.0,1796159008,Yahoo Finance snapshot,sector_model_required,
-XYZ,"Block, Inc.",US,USD,79.51,Technology,101.935905,2.0982213,0.02021,0.099,32.949,0.017415890531815244,1790726400.0,1796159029,Yahoo Finance snapshot,screen_only,26.92
-BE,Bloom Energy Corporation,US,USD,227.22,Industrials,137.70909,34.74312,0.39609,1.381,141.948,-2.5402238608757483e-05,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BNY,The Bank of New York Mellon Corporation,US,USD,150.94,Financial Services,16.715393,2.5833504,0.14866,0.115,,,1790726400.0,1796158953,Yahoo Finance snapshot,sector_model_required,
-BA,The Boeing Company,US,USD,173.57,Industrials,17.912283,21.013317,,0.039,738.525,0.03434408059784305,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BKNG,Booking Holdings Inc.,US,USD,150.78,Consumer Cyclical,16.353579,-10.808602,,-0.013,,0.06785665704391196,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BSX,Boston Scientific Corporation,US,USD,44.32,Healthcare,18.621847,2.5065038,0.14116,0.014,46.199,0.038789688839802,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,43.27
-BMY,Bristol-Myers Squibb Company,US,USD,61.67,Healthcare,13.674057,5.386026,0.44005,0.069,191.463,0.05048934451275582,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,50.41
-AVGO,Broadcom Inc.,US,USD,341.86,Technology,43.66028,16.371037,0.44245,0.855,59.604,0.01874885320953545,1785628800.0,1796158801,Yahoo Finance snapshot,screen_only,49.04
-BR,"Broadridge Financial Solutions, Inc.",US,USD,180.66,Technology,20.006645,7.802877,0.40148,0.05,139.132,0.06592149766237375,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,41.07
-BRO,"Brown & Brown, Inc.",US,USD,73.75,Financial Services,23.338608,1.9165801,0.09797,0.097,64.241,0.04945370530912676,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-BF-B,Brown-Forman Corporation,US,USD,28.63,Consumer Defensive,18.470968,3.308679,0.18122,-0.014,61.502,0.05218925558978775,1785456000.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BG,Bunge Global SA,US,USD,92.17,Consumer Defensive,15.285239,1.0867566,0.0692,0.074,104.737,-0.17035099683220614,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-BXP,"BXP, Inc.",US,USD,63.14,Real Estate,18.904192,1.9419924,0.08957,0.053,222.013,0.09769664740650376,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-CHRW,"C.H. Robinson Worldwide, Inc.",US,USD,145.48,Industrials,26.11849,10.678998,0.38924998,0.295,136.28,0.02250109778110709,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,41.37
-CDNS,"Cadence Design Systems, Inc.",US,USD,312.13,Technology,62.053677,12.4567995,0.22869,0.22,40.908,0.02039244171031044,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-CPT,Camden Property Trust,US,USD,98.04,Real Estate,9.162617,2.2004263,0.24454,-0.023,91.896,0.025184576406784755,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-COF,Capital One Financial Corporation,US,USD,182.54,Financial Services,11.185049,1.0433958,0.09392,0.062,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-CAH,"Cardinal Health, Inc.",US,USD,265.27,Healthcare,34.316944,-20.34435,,0.055,,0.08189249452791057,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-CCL,Carnival Corporation Ltd.,US,USD,29.88,Consumer Cyclical,13.105263,2.847341,0.23998,0.035,177.11,0.04499159099162326,1788134400.0,1796158802,Yahoo Finance snapshot,screen_only,49.58
-CARR,Carrier Global Corporation,US,USD,53.37,Industrials,,4.345737,-0.13436,0.123,113.962,0.04452343585182278,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-CVNA,Carvana Co.,US,USD,72.94,Consumer Cyclical,35.06731,12.098193,0.54672,0.424,100.778,0.008108423342800012,1790726400.0,1796158986,Yahoo Finance snapshot,screen_only,44.92
-CASY,"Casey's General Stores, Inc.",US,USD,691.55,Consumer Cyclical,33.311657,6.2466125,0.19983,0.243,70.547,0.019691343560004175,1785456000.0,1796158801,Yahoo Finance snapshot,screen_only,47.93
-CAT,Caterpillar Inc.,US,USD,590.01,Industrials,23.15581,12.567308,0.56135,0.173,210.413,0.014716551057023403,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,38.69
-CBOE,"Cboe Global Markets, Inc.",US,USD,363.92,Financial Services,25.90178,6.409187,0.27388,0.19,26.628,0.0223511420037139,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-CBRE,"CBRE Group, Inc.",US,USD,136.49,Real Estate,29.226982,4.538623,0.16184999,0.127,112.726,0.03237817674777292,1790726400.0,1796159006,Yahoo Finance snapshot,sector_model_required,
-CDW,CDW Corporation,US,USD,172.85,Technology,20.169197,8.196994,0.42472,0.177,298.448,0.04021697192589137,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,44.66
-COR,"Cencora, Inc.",US,USD,344.33,Healthcare,19.182728,18.843647,1.2900599,0.055,365.664,0.024612237713649312,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,37.13
-CNC,Centene Corporation,US,USD,63.83,Healthcare,21.56419,1.4227126,0.067389995,0.002,69.673,0.09755478707053587,1790726400.0,1796159043,Yahoo Finance snapshot,screen_only,26.84
-CNP,"CenterPoint Energy, Inc.",US,USD,40.89,Utilities,23.5,2.3083436,0.10142,0.102,212.085,-0.1839595358798513,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-CF,"CF Industries Holdings, Inc.",US,USD,120.45,Basic Materials,8.494358,3.125081,0.30855,0.121,41.083,0.09022409015189589,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,77.1
-CRL,"Charles River Laboratories International, Inc.",US,USD,344.8,Healthcare,374.7826,5.115423,0.0126600005,-0.022,87.075,0.026827331531048996,1790380800.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SCHW,The Charles Schwab Corporation,US,USD,93.5,Financial Services,15.982906,3.5666604,0.21113001,0.169,150.811,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-CHTR,"Charter Communications, Inc.",US,USD,146.86,Communication Services,13.802631,1.5304294,0.07019,0.091,368.638,0.12287268572514497,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,38.51
-CVX,Chevron Corporation,US,USD,213.61,Energy,15.683554,2.1448724,0.13853,0.348,16.769,0.06249500784161949,1790726400.0,1796158949,Yahoo Finance snapshot,screen_only,62.49
-CMG,"Chipotle Mexican Grill, Inc.",US,USD,38.34,Consumer Cyclical,35.174313,19.752705,0.48518002,0.096,228.053,0.024414652778475706,1790726400.0,1796159013,Yahoo Finance snapshot,screen_only,29.6
-CB,Chubb Limited,US,USD,373.67,Financial Services,13.097442,1.9520134,0.1425,0.003,32.945,0.07869039935809662,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-CHD,"Church & Dwight Co., Inc.",US,USD,110.93,Consumer Defensive,34.027607,5.869002,0.17797,0.01,52.942,0.029685251826697335,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,33.5
-CIEN,Ciena Corporation,US,USD,296.11,Technology,58.63564,13.745706,0.22396,0.37,107.496,0.015083459714934806,1785542400.0,1796158802,Yahoo Finance snapshot,screen_only,44.25
-CI,The Cigna Group,US,USD,267.48,Healthcare,11.793652,1.6264732,0.15648,0.056,71.227,0.11618801851850345,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,60.54
-CINF,Cincinnati Financial Corporation,US,USD,188.03,Financial Services,10.989479,1.7836274,0.16867,-0.182,5.407,0.08333320325448758,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-CTAS,Cintas Corporation,US,USD,224.15,Industrials,44.211044,17.20657,0.41375,0.109,52.096,0.019594374980268836,1788134400.0,1796158801,Yahoo Finance snapshot,screen_only,45.69
-CSCO,"Cisco Systems, Inc.",US,USD,101.68,Technology,27.042553,7.752955,0.3038,0.244,60.965,0.02596926486595359,1792800000.0,1796158801,Yahoo Finance snapshot,screen_only,48.9
-C,Citigroup Inc.,US,USD,119.09,Financial Services,11.385277,1.0301012,0.09353,0.08,,,1790726400.0,1796159043,Yahoo Finance snapshot,sector_model_required,
-CFG,"Citizens Financial Group, Inc.",US,USD,61.36,Financial Services,12.247504,1.1260989,0.08896,0.119,,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-CLX,The Clorox Company,US,USD,108.91,Consumer Defensive,19.58813,-338.22983,5.34363,0.333,4623.14,0.015698228744055555,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,45.82
-CME,CME Group Inc.,US,USD,318.83,Financial Services,26.133606,4.2905397,0.16131,0.13,14.507,0.026736974837751892,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-CMS,CMS Energy Corporation,US,USD,70.53,Utilities,25.099644,2.3277228,0.05313,0.08,196.28,-0.09356910175728829,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-KO,The Coca-Cola Company,US,USD,93.98,Consumer Defensive,27.722713,10.818464,0.40592998,0.074,107.449,0.010757055852969155,1790899200.0,1796158802,Yahoo Finance snapshot,screen_only,36.66
-CTSH,Cognizant Technology Solutions Corporation,US,USD,62.7,Technology,11.441606,1.9074565,0.17372,0.046,14.478,0.07418260376231318,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,64.09
-COHR,Coherent Corp.,US,USD,265.86,Technology,55.043476,4.621,0.092709996,0.499,37.276,-0.03217153478086739,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-COIN,"Coinbase Global, Inc.",US,USD,109.59,Financial Services,,2.0813627,-0.046830002,-0.342,49.395,0.12689768979227167,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-CL,Colgate-Palmolive Company,US,USD,97.12,Consumer Defensive,37.789886,268.28732,2.31736,0.046,1205.625,0.04369666498517215,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,24.6
-CMCSA,Comcast Corporation,US,USD,25.35,Communication Services,8.022152,0.9723448,0.11432,-0.061,94.28,0.14527649113265964,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FIX,"Comfort Systems USA, Inc.",US,USD,1222.06,Industrials,26.394386,12.800863,0.58608,0.537,11.227,0.04978657962357885,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,50.0
-COP,ConocoPhillips,US,USD,140.0,Energy,14.752371,2.5083313,0.17656,0.293,35.25,0.06926139648564415,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,68.15
-ED,"Consolidated Edison, Inc.",US,USD,117.95,Utilities,18.963022,1.6641741,0.090959996,0.085,106.442,-0.030698140981393722,1790726400.0,1796158942,Yahoo Finance snapshot,quality_or_data_gate_failed,
-STZ,"Constellation Brands, Inc.",US,USD,143.6,Consumer Defensive,13.2350235,2.8396845,0.24014999,0.061,116.176,0.04602355630727569,1788134400.0,1796158802,Yahoo Finance snapshot,screen_only,58.01
-CEG,Constellation Energy Corporation,US,USD,253.43,Utilities,20.372187,2.723999,0.18344,0.454,70.786,-0.06030874260247729,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-COO,"The Cooper Companies, Inc.",US,USD,58.7,Healthcare,19.697987,1.3398768,0.06838,0.006,33.634,0.04861533237362236,1785456000.0,1796158801,Yahoo Finance snapshot,screen_only,33.04
-CPRT,"Copart, Inc.",US,USD,30.23,Industrials,19.503225,3.0780978,0.1616,0.024,0.97,0.03160651762326618,1785456000.0,1796158800,Yahoo Finance snapshot,screen_only,44.55
-GLW,Corning Incorporated,US,USD,118.17,Technology,47.842106,7.831533,0.17875,0.184,64.187,0.008548087965976791,1790726400.0,1796159014,Yahoo Finance snapshot,screen_only,46.46
-CPAY,"Corpay, Inc.",US,USD,449.04,Technology,24.68609,8.773226,0.32209998,0.179,310.597,0.06945293146322097,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,35.63
-CSGP,"CoStar Group, Inc.",US,USD,32.11,Real Estate,74.674416,1.6182029,0.02155,0.141,14.665,0.03424786695932599,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-COST,Costco Wholesale Corporation,US,USD,1077.06,Consumer Defensive,51.881504,13.334737,0.28402,0.111,28.436,0.01414849462621391,1788048000.0,1796158800,Yahoo Finance snapshot,screen_only,46.1
-CRH,CRH plc,US,USD,95.79,Basic Materials,17.904673,2.548691,0.13915,0.03,81.669,0.035750744396226095,1790726400.0,1796158865,Yahoo Finance snapshot,screen_only,42.94
-CRWD,"CrowdStrike Holdings, Inc.",US,USD,232.97,Technology,1941.4167,40.608334,0.02327,0.283,13.834,0.008672625285374573,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,32.33
-CCI,Crown Castle Inc.,US,USD,84.02,Real Estate,33.74297,-10.452848,,-0.072,,0.027441381119177575,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-CSX,CSX Corporation,US,USD,52.04,Industrials,26.963732,6.6683755,0.26389,0.12,135.169,0.0252422448348713,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,38.48
-CMI,Cummins Inc.,US,USD,456.17,Industrials,19.030872,4.690646,0.25047,0.135,56.601,0.037478822085197976,1790726400.0,1796158925,Yahoo Finance snapshot,screen_only,59.78
-CVS,CVS Health Corporation,US,USD,81.0,Healthcare,9.407666,1.288004,0.14364,0.054,93.318,0.11411057863888147,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,60.43
-DHR,Danaher Corporation,US,USD,224.79,Healthcare,37.21689,2.9488,0.081920005,0.083,51.8,0.030011694888002163,1790294400.0,1796159058,Yahoo Finance snapshot,screen_only,31.31
-DRI,"Darden Restaurants, Inc.",US,USD,243.26,Consumer Cyclical,23.617476,13.324934,0.55431,0.051,415.302,0.028876982261126363,1788048000.0,1796158803,Yahoo Finance snapshot,screen_only,27.87
-DDOG,"Datadog, Inc.",US,USD,184.87,Technology,256.7639,14.153269,0.06426,0.352,27.72,0.015978318759686402,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,36.43
-DVA,DaVita Inc.,US,USD,160.32,Healthcare,12.008989,-17.196182,0.96790004,0.046,1189.574,0.08975335131301647,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,50.58
-DECK,Deckers Outdoor Corporation,US,USD,81.66,Consumer Cyclical,10.815894,4.7017508,0.44274,0.035,23.24,0.07483555134722995,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,66.87
-DE,Deere & Company,US,USD,653.14,Industrials,36.305725,6.2916265,0.17886999,-0.018,216.659,0.022629494262120523,1793491200.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DELL,Dell Technologies Inc.,US,USD,353.01,Technology,20.523836,-158.30045,,1.034,,-0.002060608476723335,1793318400.0,1796159026,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DAL,"Delta Air Lines, Inc.",US,USD,83.23,Industrials,16.612774,2.4191253,0.15913999,0.211,88.549,0.045511570340045174,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,58.83
-DVN,Devon Energy Corporation,US,USD,44.49,Energy,10.443662,1.2081795,0.12555,0.74,26.661,0.026246950268382037,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,71.67
-DXCM,"DexCom, Inc.",US,USD,84.82,Healthcare,33.3937,12.479035,0.37669998,0.112,54.938,0.025665670312086365,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,45.71
-FANG,"Diamondback Energy, Inc.",US,USD,186.77,Energy,25.137283,1.3384501,0.04856,0.32,29.313,0.1158487532459942,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,34.86
-DLR,"Digital Realty Trust, Inc.",US,USD,169.93,Real Estate,71.399155,2.3266287,0.03339,0.207,69.085,0.060079978800460426,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-DG,Dollar General Corporation,US,USD,134.43,Consumer Defensive,17.45844,3.192884,0.19692,0.052,169.811,0.05860301820835791,1785456000.0,1796159051,Yahoo Finance snapshot,screen_only,42.99
-DLTR,"Dollar Tree, Inc.",US,USD,142.59,Consumer Defensive,17.26271,7.645167,0.4632,0.069,223.351,0.04359961960575427,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,42.37
-D,"Dominion Energy, Inc.",US,USD,68.67,Utilities,22.663366,2.115657,0.08821,0.241,161.557,-0.12937542744512173,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DPZ,"Domino's Pizza, Inc.",US,USD,351.69,Consumer Cyclical,19.549194,-2.925022,,0.034,,0.04892492725079109,1788652800.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DASH,"DoorDash, Inc.",US,USD,169.16,Consumer Cyclical,70.19087,6.8811784,0.104770005,0.34,30.745,0.08639181037240566,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,40.48
-DOV,Dover Corporation,US,USD,211.39,Industrials,24.666279,3.682111,0.15201999,0.075,42.753,0.030712449058570998,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,38.37
-DOW,Dow Inc.,US,USD,29.61,Basic Materials,,1.3269697,-0.03243,0.13,107.566,0.04187827570055908,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DHI,"D.R. Horton, Inc.",US,USD,148.16,Consumer Cyclical,14.6547985,1.7402335,0.12124,-0.032,26.057,0.05899569515118343,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DTE,DTE Energy Company,US,USD,137.76,Utilities,21.0,2.2640393,0.11017,0.057,227.149,-0.09422334458393027,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DUK,Duke Energy Corporation,US,USD,130.44,Utilities,19.126099,1.8701344,0.10099,0.066,162.977,-0.059228807999561824,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DD,"DuPont de Nemours, Inc.",US,USD,157.45,Basic Materials,54.86063,1.5383188,0.02182,0.041,23.229,0.22756389935489696,1790726400.0,1796159036,Yahoo Finance snapshot,screen_only,21.28
-ETN,Eaton Corporation plc,US,USD,351.36,Industrials,35.100895,6.5076303,0.19549999,0.28,99.52,0.022232054214464413,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,44.6
-EBAY,eBay Inc.,US,USD,109.0,Consumer Cyclical,23.799128,10.870648,0.46041,0.137,163.395,0.035600092763687655,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,39.76
-ECHO,EchoStar Corporation,US,USD,93.57,Communication Services,3.3926759,1.606021,0.8235,-0.688,56.961,-0.08370321169567699,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ECL,Ecolab Inc.,US,USD,307.72,Basic Materials,41.86667,8.279611,0.20767,0.127,133.334,0.016687223460646043,1790726400.0,1796158964,Yahoo Finance snapshot,screen_only,39.37
-EIX,Edison International,US,USD,62.52,Utilities,6.643996,1.3510535,0.18756,-0.15,219.575,-0.007321184776068375,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-EW,Edwards Lifesciences Corporation,US,USD,104.11,Healthcare,60.529068,5.5175157,0.09333,0.105,6.427,0.019132564522012275,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,34.83
-ELV,"Elevance Health, Inc.",US,USD,376.65,Healthcare,15.99363,1.8217919,0.114829995,0.014,68.663,0.09814911930222672,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,44.03
-EME,"EMCOR Group, Inc.",US,USD,676.87,Industrials,19.568373,6.964041,0.40552,0.288,13.246,0.04336685163454521,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,60.86
-EMR,Emerson Electric Co.,US,USD,170.2,Industrials,35.53236,4.573425,0.13119,0.071,62.001,0.03975106137833104,1790726400.0,1796158999,Yahoo Finance snapshot,screen_only,34.02
-ETR,Entergy Corporation,US,USD,109.03,Utilities,24.949657,2.631033,0.11021,0.145,173.099,-0.09784823652024818,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-EOG,"EOG Resources, Inc.",US,USD,152.65,Energy,9.854745,2.3977442,0.25829,0.427,24.96,0.07025252907119965,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,80.0
-EQT,EQT Corporation,US,USD,52.48,Energy,12.43602,1.2891498,0.104890004,-0.081,19.134,0.07286209090323814,1790726400.0,1796159046,Yahoo Finance snapshot,quality_or_data_gate_failed,
-EFX,Equifax Inc.,US,USD,175.99,Industrials,28.477348,4.6075506,0.15443,0.096,112.843,0.045868052610124534,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,33.76
-EQIX,"Equinix, Inc.",US,USD,1009.92,Real Estate,60.655857,6.8769403,0.1145,0.104,181.481,0.03178819512162344,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-ERIE,Erie Indemnity Company,US,USD,272.45,Financial Services,24.745686,5.5809336,0.23702,0.003,2.127,0.03574508412449373,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-ESS,"Essex Property Trust, Inc.",US,USD,273.67,Real Estate,50.77366,3.3230526,0.06515,0.022,121.003,0.05814568265154399,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-EL,The Estée Lauder Companies Inc.,US,USD,116.46,Consumer Defensive,116.46,10.449529,0.09284,0.067,227.836,0.0506493312514081,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,15.98
-EG,"Everest Group, Ltd.",US,USD,424.75,Financial Services,8.8766985,1.1146246,0.12765001,-0.144,25.189,0.10308081933209404,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-EVRG,"Evergy, Inc.",US,USD,87.37,Utilities,19.4588,1.8609952,0.10058,0.158,146.623,-0.07155539348531617,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-P,"Everpure, Inc.",US,USD,111.49,Technology,129.63953,21.981466,0.19294001,0.514,14.944,0.00010408057092052186,1793491200.0,1796159052,Yahoo Finance snapshot,screen_only,49.29
-ES,Eversource Energy,US,USD,71.74,Utilities,18.928759,1.6468103,0.087629996,-0.075,176.04,-0.029515592151698442,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-EXC,Exelon Corporation,US,USD,45.77,Utilities,17.878906,1.571988,0.090579994,0.092,176.533,-0.06943884469766902,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-EXE,Expand Energy Corporation,US,USD,87.78,Energy,7.5737705,1.039604,0.14624,0.116,23.949,0.06741580681065361,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,71.22
-EXPE,"Expedia Group, Inc.",US,USD,248.655,Consumer Cyclical,14.575323,17.858015,0.76747,0.119,195.096,0.07958528895504681,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,53.24
-EXPD,"Expeditors International of Washington, Inc.",US,USD,203.45,Industrials,25.851334,11.257124,0.45082,0.419,24.569,0.03002721141341467,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,50.0
-EXR,Extra Space Storage Inc.,US,USD,157.42,Real Estate,31.931036,2.5597165,0.07705,0.011,102.976,0.04652588934271298,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-XOM,ExxonMobil Holdings Corporation,US,USD,162.11,Energy,16.677982,2.4879906,0.15528,0.326,12.568,0.042823967055135914,1790726400.0,1796158963,Yahoo Finance snapshot,screen_only,62.17
-FFIV,"F5, Inc.",US,USD,333.29,Technology,26.620607,4.727451,0.19011,0.133,6.132,0.031882987289624125,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,47.31
-FDS,FactSet Research Systems Inc.,US,USD,322.78,Financial Services,22.245348,5.6848483,0.25475,0.063,77.049,0.057446175943415285,1788134400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-FICO,Fair Isaac Corporation,US,USD,695.31,Technology,19.143997,-3.8382685,,0.274,,0.056758742044843546,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FAST,Fastenal Company,US,USD,53.49,Industrials,43.487804,14.788499,0.35262,0.155,10.886,0.014933192971496135,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-FRT,Federal Realty Investment Trust,US,USD,112.59,Real Estate,22.518,3.142865,0.12941,0.053,141.6,0.04476028985240725,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-FDX,FedEx Corporation,US,USD,322.5,Industrials,17.385445,2.1830957,0.14846,0.119,98.727,0.07489313314570986,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,52.1
-FDXF,"FedEx Freight Holding Company, Inc.",US,USD,130.99,Industrials,38.41349,-77.970245,0.69093,0.081,,-0.02609672317565713,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FERG,Ferguson Enterprises Inc.,US,USD,258.72,Industrials,24.022284,7.5161233,,0.095,122.886,,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FIS,"Fidelity National Information Services, Inc.",US,USD,26.71,Technology,3.992526,0.8492845,0.23042,0.271,128.433,0.16824990812923,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,72.16
-FITB,Fifth Third Bancorp,US,USD,50.66,Financial Services,17.0,1.4773986,0.09422,0.505,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-FSLR,"First Solar, Inc.",US,USD,155.66,Technology,9.002892,1.5376257,0.18709,-0.228,2.987,0.04110768300680697,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FE,FirstEnergy Corp.,US,USD,46.88,Utilities,22.647345,2.0916433,0.10041001,0.099,207.269,-0.09284055103562719,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FISV,"Fiserv, Inc.",US,USD,57.53,,,1.4505434,,,,,,1796158801,Yahoo Finance snapshot,sector_model_required,
-FLEX,Flex Ltd.,US,USD,80.89,Technology,29.097122,5.146329,0.19128999,0.248,103.031,0.020758266130980325,1790294400.0,1796158801,Yahoo Finance snapshot,screen_only,43.83
-F,Ford Motor Company,US,USD,12.32,Consumer Cyclical,,1.332468,-0.18431999,-0.02,447.6,-0.125916130075401,1790726400.0,1796159051,Yahoo Finance snapshot,quality_or_data_gate_failed,
-FTNT,"Fortinet, Inc.",US,USD,145.5,Technology,47.54902,47.564564,1.53077,0.205,24.947,0.023272276839250754,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-FTV,Fortive Corporation,US,USD,67.63,Technology,32.05213,3.3899746,0.105500005,0.078,60.436,0.048829605002649316,1790899200.0,1796158802,Yahoo Finance snapshot,screen_only,32.31
-FOXA,Fox Corporation,US,USD,68.05,Communication Services,14.266248,2.3022532,0.16568,0.223,59.88,0.030924942310888246,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,67.05
-FOX,Fox Corporation,US,USD,61.02,Communication Services,12.792453,2.0644157,0.16568,0.223,59.88,0.04643367954269491,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,70.0
-BEN,Franklin Templeton Inc.,US,USD,35.02,Financial Services,17.77665,1.5090274,0.104169995,0.039,26.123,-0.20420316253116602,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-FCX,Freeport-McMoRan Inc.,US,USD,52.42,Basic Materials,22.025208,3.585254,0.15719,0.082,30.81,0.02482074330576977,1790726400.0,1796159054,Yahoo Finance snapshot,screen_only,44.87
-GRMN,Garmin Ltd.,US,USD,292.72,Technology,28.119116,5.908522,0.22379999,0.122,2.351,0.01476294799141874,1790380800.0,1796158802,Yahoo Finance snapshot,screen_only,47.2
-IT,"Gartner, Inc.",US,USD,179.21,Technology,12.837393,-328.82568,3.65755,-0.013,,0.09445034050725132,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-GE,GE Aerospace,US,USD,337.01,Industrials,38.51543,19.87556,0.50165004,0.159,115.989,0.01818341990704519,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,43.4
-GEHC,GE HealthCare Technologies Inc.,US,USD,83.76,Healthcare,17.708246,3.2607934,0.20014,0.072,87.712,0.04835155517071089,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,53.01
-GEV,GE Vernova Inc.,US,USD,802.72,Industrials,21.074297,18.666605,0.93035007,0.268,29.893,0.10401351442534774,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,57.85
-GEN,Gen Digital Inc.,US,USD,30.45,Technology,15.456853,6.588057,0.46402,0.122,296.096,0.10026150737898636,1790899200.0,1796158801,Yahoo Finance snapshot,screen_only,51.29
-GNRC,Generac Holdings Inc.,US,USD,230.54,Industrials,45.471397,4.514815,0.10637,0.162,47.187,0.024640817807286514,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,40.64
-GD,General Dynamics Corporation,US,USD,368.25,Industrials,21.48483,3.6406326,0.18006,0.129,33.087,0.04574922891707901,1791072000.0,1796158803,Yahoo Finance snapshot,screen_only,52.94
-GIS,"General Mills, Inc.",US,USD,33.6,Consumer Defensive,,2.4113677,-0.104949996,-0.028,182.422,0.07250638664601053,1788048000.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-GM,General Motors Company,US,USD,85.62,Consumer Cyclical,18.73523,1.1574025,0.06282,0.029,202.592,0.39485452377203994,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,21.71
-GPC,Genuine Parts Company,US,USD,123.98,Consumer Cyclical,476.8462,3.6766407,0.00656,0.042,146.475,0.053548398740463916,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,10.21
-GILD,"Gilead Sciences, Inc.",US,USD,174.36,Healthcare,,16.593071,-0.22445999,0.068,202.462,0.0493693121271438,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-GPN,Global Payments Inc.,US,USD,93.53,Industrials,167.01785,1.0695009,0.00841,0.637,98.88,0.30170173887386004,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,25.95
-GL,Globe Life Inc.,US,USD,151.5,Financial Services,10.140562,1.7411191,0.19264,0.055,52.087,0.13041701198342479,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-GDDY,GoDaddy Inc.,US,USD,101.5,Technology,13.961486,-89.427315,,0.06,,0.0985742018409466,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-GS,"The Goldman Sachs Group, Inc.",US,USD,849.02,Financial Services,12.207333,2.3138664,0.17712,0.233,756.014,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-HAL,Halliburton Company,US,USD,32.96,Energy,13.848739,2.451651,0.18778999,0.018,73.452,0.05990004254947052,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,55.54
-HIG,"The Hartford Insurance Group, Inc.",US,USD,135.21,Financial Services,9.050201,1.9570978,0.23251,0.039,23.16,0.20419302592931268,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-HAS,"Hasbro, Inc.",US,USD,110.7,Consumer Cyclical,16.952526,16.978527,1.3978101,0.15,410.35,0.05196092093399227,1790467200.0,1796158801,Yahoo Finance snapshot,screen_only,51.09
-HCA,"HCA Healthcare, Inc.",US,USD,466.23,Healthcare,15.463682,-12.17279,,0.036,,0.04048845766211281,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-DOC,"Healthpeak Properties, Inc.",US,USD,20.31,Real Estate,36.927273,1.7803296,0.04419,0.163,89.5,0.1094172096586602,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-HSIC,"Henry Schein, Inc.",US,USD,84.2,Healthcare,23.068491,2.9463224,0.09199,0.04,82.245,0.05000083409394266,1790380800.0,1796158801,Yahoo Finance snapshot,screen_only,28.84
-HSY,The Hershey Company,US,USD,175.68,Consumer Defensive,19.873302,7.241251,0.37999,0.03,111.37,0.0473330606493558,1790467200.0,1796158802,Yahoo Finance snapshot,screen_only,42.12
-HPE,Hewlett Packard Enterprise Company,US,USD,46.67,Technology,15.201954,2.2288551,0.16928,0.503,67.503,0.06984954876968714,1793404800.0,1796158974,Yahoo Finance snapshot,screen_only,64.77
-HLT,Hilton Worldwide Holdings Inc.,US,USD,372.75,Consumer Cyclical,49.766357,-12.612933,,0.058,,0.017752613432713758,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-HD,"The Home Depot, Inc.",US,USD,355.28,Consumer Cyclical,24.603878,19.55311,0.94803,0.049,341.739,0.032654647177123054,1793491200.0,1796158803,Yahoo Finance snapshot,screen_only,25.69
-HONA,Honeywell Aerospace Inc.,US,USD,170.65,Industrials,46.37228,-21.034142,,0.024,,,1790380800.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-HON,Honeywell International Inc.,US,USD,233.86,Industrials,11.424524,3.3107762,0.44387,0.013,76.101,0.09461385188485906,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,60.84
-HRL,Hormel Foods Corporation,US,USD,22.2,Consumer Defensive,35.806454,1.5576762,0.042930003,-0.024,36.326,0.05087268226708393,1785024000.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-HST,"Host Hotels & Resorts, Inc.",US,USD,25.48,Real Estate,18.874073,2.752809,0.14212,0.014,86.104,0.07710245629497481,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-HWM,Howmet Aerospace Inc.,US,USD,225.18,Industrials,44.15294,15.540373,0.37652,0.294,80.198,0.01442009432924864,1790726400.0,1796159060,Yahoo Finance snapshot,screen_only,46.98
-HPQ,HP Inc.,US,USD,30.54,Technology,11.83721,52.38422,26.795582,0.093,1759.962,0.12344004761888473,1793404800.0,1796158802,Yahoo Finance snapshot,screen_only,55.63
-HUBB,Hubbell Incorporated,US,USD,449.47,Industrials,26.361877,5.784238,0.23429,0.246,128.87,0.02327903455607426,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,42.11
-HUM,Humana Inc.,US,USD,410.64,Healthcare,40.18004,2.61988,0.06736,0.261,70.812,0.0667488541062818,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,34.65
-HBAN,Huntington Bancshares Incorporated,US,USD,14.7,Financial Services,11.95122,1.0112128,0.09192,0.322,,,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-HII,"Huntington Ingalls Industries, Inc.",US,USD,302.59,Industrials,16.294561,2.1711116,0.13994001,0.108,53.332,0.016217456820927185,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,56.87
-IBM,International Business Machines Corporation,US,USD,246.54,Technology,20.648241,6.556915,0.34769002,0.047,185.439,0.05302292106762523,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,34.86
-IEX,IDEX Corporation,US,USD,239.19,Industrials,33.220833,4.3889685,0.13348,0.083,44.301,0.03325924260193766,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,36.65
-IDXX,"IDEXX Laboratories, Inc.",US,USD,709.84,Healthcare,47.832886,29.920755,0.68925005,0.099,52.053,0.019027578386684597,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,44.69
-ITW,Illinois Tool Works Inc.,US,USD,285.71,Industrials,25.487064,25.851429,1.01653,0.044,298.281,0.028407140212430237,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,24.4
-ILMN,"Illumina, Inc.",US,USD,208.35,Healthcare,35.860588,10.069595,0.32391998,0.042,73.545,0.027267659580070068,1790467200.0,1796158801,Yahoo Finance snapshot,screen_only,36.85
-INCY,Incyte Corporation,US,USD,117.62,Healthcare,60.010204,4.2521963,0.078379996,0.14,0.663,0.053671169959086606,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,36.84
-IR,Ingersoll Rand Inc.,US,USD,87.33,Industrials,24.739378,3.193053,0.1341,0.056,46.408,0.030344970119178253,1790726400.0,1796158916,Yahoo Finance snapshot,screen_only,34.53
-PODD,Insulet Corporation,US,USD,137.17,Healthcare,22.413399,6.0257425,0.28935,0.192,65.759,0.011929063027334753,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,53.6
-INTC,Intel Corporation,US,USD,62.54,Technology,,2.889885,-0.0962,0.209,38.108,0.0024262928008459347,1790380800.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-IBKR,"Interactive Brokers Group, Inc.",US,USD,76.0,Financial Services,27.737226,5.5405703,0.23674,0.135,154.342,,1790726400.0,1796158801,Yahoo Finance snapshot,sector_model_required,
-ICE,"Intercontinental Exchange, Inc.",US,USD,178.76,Financial Services,24.354221,3.3361948,0.14399,0.147,80.025,0.0029967009280475435,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-IFF,International Flavors & Fragrances Inc.,US,USD,83.69,Basic Materials,239.1143,1.5805179,-0.073649995,0.039,51.377,-0.10519441109337274,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-IP,International Paper Company,US,USD,32.24,Consumer Cyclical,,1.2985862,-0.22296,-0.004,78.746,0.13417759647311522,1790726400.0,1796158922,Yahoo Finance snapshot,quality_or_data_gate_failed,
-INTU,Intuit Inc.,US,USD,273.72,Technology,15.578828,3.9711003,0.25641,0.121,42.287,0.09594847355385307,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,65.94
-ISRG,"Intuitive Surgical, Inc.",US,USD,416.49,Healthcare,50.361546,9.029984,0.17932,0.217,,0.023791049331543475,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-IVZ,Invesco Ltd.,US,USD,29.63,Financial Services,,1.2869738,-0.00579,0.142,9.402,0.1013380532803481,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-INVH,Invitation Homes Inc.,US,USD,27.62,Real Estate,24.228071,1.8217796,0.07395,0.013,99.406,0.07276515567705104,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-IQV,IQVIA Holdings Inc.,US,USD,252.39,Healthcare,30.704378,6.245268,0.21393,0.08,240.23,0.050869871515351335,1790726400.0,1796158916,Yahoo Finance snapshot,screen_only,28.0
-IRM,Iron Mountain Incorporated,US,USD,106.74,Real Estate,69.76471,-22.895752,,0.135,,-0.014207158905383363,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-JBHT,"J.B. Hunt Transport Services, Inc.",US,USD,239.96,Industrials,33.327778,6.1559777,0.18765,0.204,39.787,0.037630308568346,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,48.77
-JBL,Jabil Inc.,US,USD,258.54,Technology,26.516924,16.745903,0.66369003,0.286,268.336,0.04818668044101929,1788134400.0,1796158956,Yahoo Finance snapshot,screen_only,35.0
-JKHY,"Jack Henry & Associates, Inc.",US,USD,175.96,Technology,24.17033,5.842742,0.24302,0.088,5.749,0.032973441981135665,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,45.46
-J,Jacobs Solutions Inc.,US,USD,150.15,Industrials,49.88372,5.387513,0.087460004,0.494,122.021,0.042956999206760674,1790899200.0,1796158803,Yahoo Finance snapshot,screen_only,31.54
-JNJ,Johnson & Johnson,US,USD,265.81,Healthcare,40.335354,7.847948,0.20018,0.059,54.767,0.02891427933583527,1790467200.0,1796158802,Yahoo Finance snapshot,screen_only,40.42
-JCI,Johnson Controls International plc,US,USD,143.21,Industrials,30.213083,6.326648,0.21729,0.104,78.074,0.03197763241688878,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,42.59
-JPM,JPMorgan Chase & Co.,US,USD,324.11,Financial Services,13.595218,2.4498665,0.18013,0.102,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-KDP,Keurig Dr Pepper Inc.,US,USD,34.4,Consumer Defensive,30.990992,1.8412461,0.06013,0.706,94.969,0.09191872531638728,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,31.52
-KEY,KeyCorp,US,USD,19.93,Financial Services,10.950549,1.3319521,0.11174,0.115,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-KEYS,"Keysight Technologies, Inc.",US,USD,300.29,Technology,30.989683,7.3388243,0.23595,0.405,39.255,0.025674120537638578,1793404800.0,1796159064,Yahoo Finance snapshot,screen_only,50.0
-KMB,Kimberly-Clark Corporation,US,USD,107.44,Consumer Defensive,20.582376,12.188316,0.78379995,-0.004,211.874,0.024299186612008007,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-KIM,Kimco Realty Corporation,US,USD,25.18,Real Estate,23.53271,1.6472589,0.07196,0.019,83.244,0.052489769990486955,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-KMI,"Kinder Morgan, Inc.",US,USD,32.82,Energy,20.259258,2.314038,0.11428001,0.093,101.736,0.021589685288025705,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,40.04
-KKR,KKR & Co. Inc.,US,USD,96.32,Financial Services,28.246334,3.1149342,0.06319,-0.283,70.52,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-KLAC,KLA Corporation,US,USD,152.66,Technology,33.25926,30.5015,0.91382,0.289,91.864,0.014161362904778856,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,45.81
-KHC,The Kraft Heinz Company,US,USD,24.81,Consumer Defensive,,0.81654817,-0.08953,-0.02,49.884,0.10865810720700048,1790380800.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-KR,The Kroger Co.,US,USD,66.31,Consumer Defensive,36.83889,6.767017,0.14442,0.02,413.24,0.06474399459932043,1786752000.0,1796158802,Yahoo Finance snapshot,screen_only,16.44
-LHX,"L3Harris Technologies, Inc.",US,USD,267.92,Industrials,24.945997,2.4640174,0.1003,0.071,51.802,0.06881565378318508,1790899200.0,1796158802,Yahoo Finance snapshot,screen_only,32.06
-LH,Labcorp Holdings Inc.,US,USD,371.84,Healthcare,30.354286,3.4125345,0.11437,0.069,77.255,0.035012194449861374,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,30.61
-LRCX,Lam Research Corporation,US,USD,207.14,Technology,30.870342,18.604275,0.7012,0.544,26.857,0.01757952519102395,1790467200.0,1796158800,Yahoo Finance snapshot,screen_only,50.0
-LVS,Las Vegas Sands Corp.,US,USD,37.86,Consumer Cyclical,15.516394,-68.96175,2.07078,-0.035,,0.08877700257602056,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LDOS,"Leidos Holdings, Inc.",US,USD,129.74,Technology,11.594281,3.0602667,0.28274,0.036,125.627,0.06555008616689029,1790899200.0,1796158802,Yahoo Finance snapshot,screen_only,57.85
-LEN,Lennar Corporation,US,USD,80.26,Consumer Cyclical,15.316795,0.8856569,0.05962,-0.087,28.201,0.06427434075344027,1788134400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LII,Lennox International Inc.,US,USD,337.46,Industrials,15.262776,8.765878,0.62824,0.102,158.296,0.03176981531328351,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,53.84
-LLY,Eli Lilly and Company,US,USD,1376.94,Healthcare,44.691334,30.472036,0.86024004,0.386,122.925,0.007618166643262907,1790726400.0,1796159056,Yahoo Finance snapshot,screen_only,42.71
-LIN,Linde plc,US,USD,523.75,Basic Materials,34.777557,6.099265,0.17723,0.092,65.135,0.017436930074642233,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,40.41
-LYV,"Live Nation Entertainment, Inc.",US,USD,189.09,Communication Services,,95.69332,0.21014,0.189,510.002,0.028684647074095945,1790726400.0,1796158835,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LMT,Lockheed Martin Corporation,US,USD,599.25,Industrials,21.280186,13.696517,0.8019,0.113,203.697,0.04078248260636558,1790467200.0,1796158802,Yahoo Finance snapshot,screen_only,38.74
-L,Loews Corporation,US,USD,108.94,Financial Services,15.067774,1.2073188,0.082100004,0.019,46.691,0.09073250517800435,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-LOW,"Lowe's Companies, Inc.",US,USD,236.7,Consumer Cyclical,19.857382,-20.723166,,0.093,,0.049454047799686915,1793318400.0,1796159064,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LULU,lululemon athletica inc.,US,USD,103.89,Consumer Cyclical,8.550617,2.4216783,0.30898002,-0.043,44.689,0.09544589483874492,1785628800.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LITE,Lumentum Holdings Inc.,US,USD,580.35,Technology,,11.49891,-2.45788,1.365,31.278,0.002714283623705081,1790380800.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LYB,LyondellBasell Industries N.V.,US,USD,56.97,Basic Materials,13.596659,1.6365516,0.12182,0.1,120.547,0.09658501227790778,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,52.93
-MTB,M&T Bank Corporation,US,USD,209.81,Financial Services,10.961861,1.1992227,0.106029995,0.005,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-MPC,Marathon Petroleum Corporation,US,USD,379.86,Energy,7.526451,4.5009236,0.6046,0.609,115.416,0.1570471411043586,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,73.46
-MAR,"Marriott International, Inc.",US,USD,427.64,Consumer Cyclical,42.636093,-21.735199,,0.113,,0.024036455991143766,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MRSH,"Marsh & McLennan Companies, Inc.",US,USD,211.06,Financial Services,25.246412,6.8375015,0.27242002,0.081,149.779,0.04305786065346761,1790726400.0,1796158839,Yahoo Finance snapshot,sector_model_required,
-MLM,"Martin Marietta Materials, Inc.",US,USD,540.03,Basic Materials,40.30075,2.1748657,0.06022,0.283,75.024,0.04355100304548801,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,33.52
-MRVL,"Marvell Technology, Inc.",US,USD,153.67,Technology,50.549343,7.2708774,0.16523,0.365,28.525,0.017415938873102017,1785542400.0,1796158801,Yahoo Finance snapshot,screen_only,46.52
-MAS,Masco Corporation,US,USD,86.12,Industrials,18.681128,-37.0568,,0.026,,0.049130262870829916,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MA,Mastercard Incorporated,US,USD,661.42,Financial Services,34.611195,85.42167,2.31366,0.14,355.163,0.028859539385352007,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-MKC,"McCormick & Company, Incorporated",US,USD,48.68,Consumer Defensive,8.834846,1.8702935,0.22623,0.174,66.141,0.05664961610335583,1788134400.0,1796158802,Yahoo Finance snapshot,screen_only,78.39
-MCD,McDonald's Corporation,US,USD,271.82,Consumer Cyclical,21.504747,-559.3004,,0.011,,0.029553587014372072,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MCK,McKesson Corporation,US,USD,1044.68,Healthcare,26.945578,-30.383621,,0.076,,0.06137386148334939,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MDT,Medtronic plc,US,USD,93.11,Healthcare,18.044575,2.3727129,,0.045,55.365,,1793318400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MRK,"Merck & Co., Inc.",US,USD,141.1,Healthcare,142.52525,7.753174,0.05057,0.047,119.928,0.0403173906729859,1790726400.0,1796158997,Yahoo Finance snapshot,screen_only,17.76
-META,"Meta Platforms, Inc.",US,USD,647.97,Communication Services,21.378092,6.0804,0.32264,0.261,42.161,0.010171957555902347,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,57.24
-MET,"MetLife, Inc.",US,USD,100.92,Financial Services,13.192157,2.86558,0.19917,0.182,223.774,-0.055741364994101324,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-MTD,Mettler-Toledo International Inc.,US,USD,1686.39,Healthcare,36.258656,431.96466,,0.063,2605.792,0.02021295163424919,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MGM,MGM Resorts International,US,USD,34.34,Consumer Cyclical,13.207693,3.4498692,0.26933,-0.009,880.331,0.10235123512212738,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MCHP,Microchip Technology Incorporated,US,USD,64.42,Technology,48.43609,5.2794623,0.12569,0.422,83.647,0.04389579101580527,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,39.2
-MU,"Micron Technology, Inc.",US,USD,731.58,Technology,9.842325,5.9794035,0.8826,3.793,3.743,0.03509625137142541,1788393600.0,1796158801,Yahoo Finance snapshot,screen_only,80.0
-MSFT,Microsoft Corporation,US,USD,475.46,Technology,24.815239,7.5051694,0.34221,0.188,28.465,0.0008479878519531958,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,50.37
-MAA,"Mid-America Apartment Communities, Inc.",US,USD,116.24,Real Estate,35.224243,2.551529,0.069070004,0.01,107.995,0.06717123498534257,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-MRNA,"Moderna, Inc.",US,USD,238.53,Healthcare,,14.095018,-0.34502,0.292,61.855,-0.006056101044830961,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MDLZ,"Mondelez International, Inc.",US,USD,66.51,Consumer Defensive,20.981073,3.175005,0.15478,0.023,83.777,0.033063247290534364,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,37.44
-MPWR,"Monolithic Power Systems, Inc.",US,USD,1425.77,Technology,78.16721,18.63167,0.24466999,0.631,0.572,0.007282696946654057,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,50.0
-MNST,Monster Beverage Corporation,US,USD,42.46,Consumer Defensive,38.6,8.446389,0.24700001,0.167,0.915,0.01744915953749614,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,50.0
-MCO,Moody's Corporation,US,USD,479.67,Financial Services,29.266018,25.308397,0.76741,0.008,223.271,0.030645959851735752,1790726400.0,1796158997,Yahoo Finance snapshot,sector_model_required,
-MS,Morgan Stanley,US,USD,174.82,Financial Services,13.863602,2.5487309,0.18035,0.108,489.762,,1790726400.0,1796158999,Yahoo Finance snapshot,sector_model_required,
-MOS,The Mosaic Company,US,USD,21.48,Basic Materials,,0.6043724,-0.09042,-0.102,53.371,-0.07504682350693567,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-MSI,"Motorola Solutions, Inc.",US,USD,546.17,Technology,43.93966,29.452652,0.7698,0.122,345.593,0.021107318643777802,1790985600.0,1796158802,Yahoo Finance snapshot,screen_only,32.2
-MSCI,MSCI Inc.,US,USD,645.36,Financial Services,34.127975,-15.340147,,0.124,,0.02570316778156626,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-NDAQ,"Nasdaq, Inc.",US,USD,111.29,Financial Services,30.407103,5.179411,0.17334,0.126,77.439,0.03263950754667254,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-NTAP,"NetApp, Inc.",US,USD,179.74,Technology,25.351198,23.56319,1.14818,0.299,169.498,0.03317933484638472,1785456000.0,1796158801,Yahoo Finance snapshot,screen_only,38.05
-NFLX,"Netflix, Inc.",US,USD,61.02,Communication Services,17.635838,8.555805,0.53463,0.118,59.857,0.10167222318196448,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,60.54
-NEM,Newmont Corporation,US,USD,106.07,Basic Materials,12.305104,3.1010995,0.27259,0.152,15.576,0.08304776487959695,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,75.39
-NWSA,News Corporation,US,USD,25.75,Communication Services,22.991072,1.6358554,0.08722,0.064,31.832,0.054624332326608856,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,34.14
-NWS,News Corporation,US,USD,28.53,Communication Services,25.473215,1.8124642,0.08722,0.064,31.832,0.049301668368126925,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,30.12
-NEE,"NextEra Energy, Inc.",US,USD,85.73,Utilities,15.446847,2.9237432,0.14064,0.016,153.254,-0.11797000741827662,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NKE,"NIKE, Inc.",US,USD,35.36,Consumer Cyclical,17.0,3.4453866,0.21563,-0.043,73.095,0.03364161188555054,1788134400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NI,NiSource Inc.,US,USD,44.97,Utilities,23.061539,2.2533448,0.08713,0.06,153.103,-0.10314859823359318,1790726400.0,1796158994,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NDSN,Nordson Corporation,US,USD,334.99,Industrials,33.90587,5.7076893,0.17763,0.103,55.619,0.032896486337834555,1785456000.0,1796158800,Yahoo Finance snapshot,screen_only,42.5
-NSC,Norfolk Southern Corporation,US,USD,331.01,Industrials,27.74602,4.444161,0.16843,0.136,102.493,0.021775278942544232,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,40.19
-NTRS,Northern Trust Corporation,US,USD,170.47,Financial Services,13.370196,2.474381,0.1844,0.121,,,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-NOC,Northrop Grumman Corporation,US,USD,554.95,Industrials,17.51736,4.219799,0.26073998,0.067,93.127,0.039867796344586745,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,52.35
-NCLH,Norwegian Cruise Line Holdings Ltd.,US,USD,19.05,Consumer Cyclical,10.524861,2.778588,0.31184,0.003,508.958,-0.11960532911570483,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NRG,"NRG Energy, Inc.",US,USD,101.53,Utilities,17.75,4.612694,0.34742,0.24,438.733,0.06493434857757212,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,49.5
-NUE,Nucor Corporation,US,USD,268.83,Basic Materials,17.133842,2.6510003,0.17583,0.32,29.443,0.025638010115819926,1790985600.0,1796158802,Yahoo Finance snapshot,screen_only,63.32
-NVDA,NVIDIA Corporation,US,USD,156.67,Technology,16.82814,14.1629,1.17364,1.032,14.306,0.02623274676138961,1792886400.0,1796158800,Yahoo Finance snapshot,screen_only,66.34
-NVR,"NVR, Inc.",US,USD,5740.34,Consumer Cyclical,15.867812,4.418943,0.28297,-0.082,32.173,0.046516959214550395,1790726400.0,1796158814,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NXPI,NXP Semiconductors N.V.,US,USD,270.27,Technology,21.264359,5.6355557,0.28674,0.193,88.071,0.05998948301815207,1790467200.0,1796158800,Yahoo Finance snapshot,screen_only,53.66
-ORLY,"O'Reilly Automotive, Inc.",US,USD,92.65,Consumer Cyclical,28.507692,-35.620914,,0.088,,0.021312587834645312,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-OXY,Occidental Petroleum Corporation,US,USD,55.86,Energy,12.440981,1.6011695,0.13181,0.19,28.803,0.08789637884581256,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,68.3
-OKTA,"Okta, Inc.",US,USD,206.28,Technology,124.26506,5.1716094,0.043130003,0.106,0.76,0.028773314900682787,1785456000.0,1796158800,Yahoo Finance snapshot,screen_only,29.91
-ODFL,"Old Dominion Freight Line, Inc.",US,USD,183.01,Industrials,32.856373,8.094564,0.26011,0.131,0.428,0.026440970234517046,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,48.1
-OMC,Omnicom Group Inc.,US,USD,91.58,Communication Services,92.50505,2.511105,0.09942,0.591,107.252,0.18386438174670403,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,34.22
-ON,ON Semiconductor Corporation,US,USD,72.42,Technology,40.01105,3.728377,0.089090005,0.111,62.097,0.05725608737741922,1790899200.0,1796158800,Yahoo Finance snapshot,screen_only,33.8
-OKE,"ONEOK, Inc.",US,USD,89.92,Energy,13.962732,2.4313872,0.15018,0.443,87.727,0.01367302158463109,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,63.32
-ORCL,Oracle Corporation,US,USD,109.23,Technology,17.12069,5.342888,0.41192,0.296,251.716,-0.1346468759062871,1788134400.0,1796159036,Yahoo Finance snapshot,quality_or_data_gate_failed,
-OTIS,Otis Worldwide Corporation,US,USD,78.37,Industrials,19.495026,-5.494637,,0.061,,0.04642417605959269,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PCAR,PACCAR Inc,US,USD,110.66,Industrials,21.118322,2.7834792,0.13706,0.19,72.152,0.02978944486602093,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,49.25
-PKG,Packaging Corporation of America,US,USD,247.44,Consumer Cyclical,30.510483,4.560181,0.1521,0.125,91.707,0.027749323118841707,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,38.54
-PLTR,Palantir Technologies Inc.,US,USD,180.55,Technology,121.1745,38.736324,0.40907001,0.959,1.986,0.006097185280616272,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,50.0
-PANW,"Palo Alto Networks, Inc.",US,USD,397.57,Technology,697.4913,11.359143,0.02438,0.392,9.461,0.013725281442621385,1793404800.0,1796158800,Yahoo Finance snapshot,screen_only,32.44
-PH,Parker-Hannifin Corporation,US,USD,958.78,Industrials,32.936447,7.571328,0.24952999,0.179,108.762,0.023411053348076787,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,44.12
-PAYX,"Paychex, Inc.",US,USD,114.31,Technology,22.680555,10.981842,0.47055,0.059,124.704,0.046375366874284445,1788134400.0,1796158800,Yahoo Finance snapshot,screen_only,38.07
-PYPL,"PayPal Holdings, Inc.",US,USD,59.64,Financial Services,11.38168,2.5621858,0.23825,0.02,73.146,0.09057999862586016,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-PNR,Pentair plc,US,USD,70.54,Industrials,19.220709,2.9177697,0.15605,-0.045,42.466,0.046086223691790794,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PEP,"PepsiCo, Inc.",US,USD,141.28,Consumer Defensive,17.771069,8.644679,0.52187,0.056,230.716,0.04697626814955008,1788566400.0,1796158800,Yahoo Finance snapshot,screen_only,40.06
-PFE,Pfizer Inc.,US,USD,28.27,Healthcare,40.385715,1.8105546,0.04468,-0.004,71.006,0.08072119653169552,1790467200.0,1796158959,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PCG,PG&E Corporation,US,USD,14.43,Utilities,10.688889,0.9632201,0.08894,-0.01,188.02,-0.2042608030005743,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PM,Philip Morris International Inc.,US,USD,179.74,Consumer Defensive,26.239418,-35.298508,,0.055,,0.041138715784300145,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PSX,Phillips 66,US,USD,250.83,Energy,8.0445795,2.8499522,0.39835998,0.464,52.193,0.09726666030341811,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,79.78
-PNW,Pinnacle West Capital Corporation,US,USD,103.05,Utilities,19.3703,1.6699077,0.09094,0.083,225.576,-0.07987758480407076,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PNC,"The PNC Financial Services Group, Inc.",US,USD,218.17,Financial Services,11.617146,1.5347116,0.13104,0.109,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-PPG,"PPG Industries, Inc.",US,USD,124.23,Basic Materials,17.448034,3.233809,0.19487,0.066,86.615,0.03998829107974984,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,52.53
-PPL,PPL Corporation,US,USD,35.2,Utilities,20.229885,1.7417121,0.08879,0.115,137.688,-0.07100405716434889,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PFG,"Principal Financial Group, Inc.",US,USD,109.9,Financial Services,12.143646,1.978861,0.16107,0.254,39.482,0.07444032059122355,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-PG,The Procter & Gamble Company,US,USD,172.02,Consumer Defensive,25.906628,7.335921,0.29609,0.04,70.343,0.03173523940227057,1790726400.0,1796158994,Yahoo Finance snapshot,screen_only,36.97
-PGR,The Progressive Corporation,US,USD,226.57,Financial Services,11.414106,3.804063,0.33238998,0.03,24.327,0.09945891059550424,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-PLD,"Prologis, Inc.",US,USD,128.1,Real Estate,28.21586,2.1800547,0.07709,0.102,62.131,0.045615655216727245,1790726400.0,1796158992,Yahoo Finance snapshot,sector_model_required,
-PRU,"Prudential Financial, Inc.",US,USD,120.83,Financial Services,11.004555,1.4066193,0.118549995,-0.192,175.896,0.1721873059524726,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-PTC,PTC Inc.,US,USD,196.35,Technology,21.987682,6.251194,0.2855,-0.247,52.659,0.04023758154805844,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PEG,Public Service Enterprise Group Incorporated,US,USD,75.31,Utilities,21.274012,2.1601698,0.10276,-0.064,148.399,-0.008636717979048025,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PSA,Public Storage,US,USD,328.57,Real Estate,34.549946,6.27557,0.15597999,0.108,80.106,0.04829444408304602,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-PHM,"PulteGroup, Inc.",US,USD,127.15,Consumer Cyclical,13.584402,1.7950166,0.13859999,-0.098,18.435,0.036066019205147876,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-Q,"Qnity Electronics, Inc.",US,USD,119.78,Technology,45.030075,3.3013613,0.06981,0.219,57.46,0.027801393145920172,1790726400.0,1796159077,Yahoo Finance snapshot,screen_only,36.23
-QCOM,QUALCOMM Incorporated,US,USD,170.67,Technology,13.438582,6.018195,0.52814996,-0.084,52.604,0.049870112069288035,1790467200.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-PWR,"Quanta Services, Inc.",US,USD,652.43,Industrials,59.043438,9.328024,0.18023,0.574,70.722,0.031955358541634026,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,45.95
-DGX,Quest Diagnostics Incorporated,US,USD,263.85,Healthcare,26.27988,3.8028593,0.15318,0.1,79.654,0.030056633978849293,1790726400.0,1796158932,Yahoo Finance snapshot,screen_only,37.35
-RL,Ralph Lauren Corporation,US,USD,408.0,Consumer Cyclical,23.421354,8.833081,0.40361,0.091,110.001,0.04605978847082868,1790380800.0,1796158802,Yahoo Finance snapshot,screen_only,41.26
-RJF,"Raymond James Financial, Inc.",US,USD,162.87,Financial Services,13.675063,2.3821154,0.18422002,0.153,46.312,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-RDDT,"Reddit, Inc.",US,USD,98.8,Communication Services,20.163265,5.327007,0.32029998,0.53,0.877,0.04254270195670246,1790726400.0,1796159004,Yahoo Finance snapshot,screen_only,59.67
-O,Realty Income Corporation,US,USD,58.78,Real Estate,40.260273,1.4154305,0.03479,0.102,75.244,0.029094479882506383,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-REG,Regency Centers Corporation,US,USD,73.8,Real Estate,26.451614,2.043529,0.07666,0.075,72.246,0.05449597910898519,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-REGN,"Regeneron Pharmaceuticals, Inc.",US,USD,977.83,Healthcare,21.614279,2.9282837,0.14948,0.363,8.081,0.02550469249880466,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,51.72
-RF,Regions Financial Corporation,US,USD,27.06,Financial Services,10.611765,1.3954208,0.1238,0.052,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-RSG,"Republic Services, Inc.",US,USD,247.19,Industrials,34.379696,6.1604986,0.1848,0.082,116.609,0.02561620955557915,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,35.02
-RMD,ResMed Inc.,US,USD,235.12,Healthcare,21.413479,5.5597067,0.26400998,0.059,10.266,0.03930852801733654,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,48.07
-RVTY,"Revvity, Inc.",US,USD,152.0,Healthcare,67.25664,2.3334358,0.03451,0.043,38.028,0.037274446186671986,1791072000.0,1796158803,Yahoo Finance snapshot,screen_only,22.75
-HOOD,"Robinhood Markets, Inc.",US,USD,73.83,Financial Services,34.02304,6.6513515,0.21452999,0.118,223.775,,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-ROK,"Rockwell Automation, Inc.",US,USD,407.74,Industrials,31.63227,12.615718,0.38734,0.007,102.392,0.0300845773051041,1790726400.0,1796158985,Yahoo Finance snapshot,screen_only,30.46
-ROL,"Rollins, Inc.",US,USD,37.43,Consumer Cyclical,34.339447,12.866965,0.36004,0.062,80.96,0.031025321563143856,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,38.1
-ROP,"Roper Technologies, Inc.",US,USD,482.82,Technology,19.106451,2.4930937,0.13229,0.076,50.696,0.050928521513076565,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,47.55
-ROST,"Ross Stores, Inc.",US,USD,212.78,Consumer Cyclical,24.770662,9.728865,0.43008998,0.117,71.072,0.02751021040008728,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,45.05
-RCL,Royal Caribbean Cruises Ltd.,US,USD,331.2,Consumer Cyclical,19.597633,7.5630255,0.41286,0.088,194.493,-0.0005644209080351841,1790726400.0,1796158941,Yahoo Finance snapshot,quality_or_data_gate_failed,
-RTX,RTX Corporation,US,USD,200.21,Industrials,32.554474,3.9013603,0.1285,0.111,54.758,0.030727704886955753,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,38.47
-SPGI,S&P Global Inc.,US,USD,460.46,Financial Services,27.50657,6.7725663,0.17875999,0.068,53.948,0.04523930515930715,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-CRM,"Salesforce, Inc.",US,USD,194.49,Technology,17.794144,4.170741,0.19381,0.108,110.417,0.11077902401211757,1785456000.0,1796158802,Yahoo Finance snapshot,screen_only,53.55
-SNDK,Sandisk Corporation,US,USD,93.87,Technology,6.0019183,5.963408,1.41174,3.779,1.108,0.10520115910762742,1790899200.0,1796158800,Yahoo Finance snapshot,screen_only,80.0
-SBAC,SBA Communications Corporation,US,USD,176.3,Real Estate,19.038877,-3.80794,,-0.025,,0.03718866169246209,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-SLB,SLB N.V.,US,USD,49.58,Energy,24.067963,2.8092244,0.1166,0.058,47.08,0.04206490298372549,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,34.32
-STX,Seagate Technology Holdings plc,US,USD,593.65,Technology,31.130049,39.49242,2.5935102,0.61,77.382,0.01685329938207875,1790899200.0,1796158800,Yahoo Finance snapshot,screen_only,47.26
-SRE,Sempra,US,USD,79.68,Utilities,17.062098,1.5634872,0.08728,0.013,84.829,-0.21925258421219693,1790726400.0,1796158989,Yahoo Finance snapshot,quality_or_data_gate_failed,
-NOW,"ServiceNow, Inc.",US,USD,90.58,Technology,65.16547,7.1786337,0.11846,0.205,64.256,0.06120597284056944,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,40.42
-SHW,The Sherwin-Williams Company,US,USD,355.83,Basic Materials,32.525593,21.489912,0.63701,0.079,372.16,0.02882709064288754,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,27.9
-SPG,"Simon Property Group, Inc.",US,USD,232.45,Real Estate,16.687006,18.530771,1.2519699,0.133,540.113,0.03233159156503119,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-SKYD,Skydance Corporation,US,USD,6.57,Communication Services,,0.61719114,-0.01749,0.048,123.335,0.49068675783228244,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SWKS,"Skyworks Solutions, Inc.",US,USD,84.35,Technology,73.99123,2.200339,0.03,-0.05,46.385,0.015521842332840027,1790899200.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SJM,The J. M. Smucker Company,US,USD,129.06,Consumer Defensive,60.308407,2.3973696,0.0396,-0.02,117.184,0.09057087434892501,1793404800.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SW,Smurfit Westrock Plc,US,USD,41.59,Consumer Cyclical,46.211113,1.2107716,0.02566,0.02,77.989,0.04519809882618986,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,16.77
-SNA,Snap-on Incorporated,US,USD,359.86,Industrials,18.694025,3.0455055,0.17323999,-0.007,21.379,0.05889714411241501,1790985600.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SOLV,Solventum Corporation,US,USD,84.78,Healthcare,95.25843,2.9987266,0.03187,-0.07,110.177,0.012500914098804114,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SO,The Southern Company,US,USD,94.08,Utilities,21.479452,2.604507,0.11897001,0.13,168.493,-0.046466304210440505,1790726400.0,1796158961,Yahoo Finance snapshot,quality_or_data_gate_failed,
-LUV,Southwest Airlines Co.,US,USD,46.27,Industrials,22.570732,3.091055,0.13942,0.212,93.751,-0.027053840016815118,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SWK,"Stanley Black & Decker, Inc.",US,USD,111.54,Industrials,19.989248,1.8757253,0.09442,-0.007,58.249,0.11710777241727142,1790985600.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SBUX,Starbucks Corporation,US,USD,109.47,Consumer Cyclical,49.089687,-16.273228,,-0.045,,0.025590365235161366,1790467200.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-STT,State Street Corporation,US,USD,165.79,Financial Services,13.544934,1.8346096,0.13079001,0.133,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-STLD,"Steel Dynamics, Inc.",US,USD,227.78,Basic Materials,16.434343,3.2967637,0.20812,0.348,45.123,0.013271679279045418,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,67.13
-STE,STERIS plc,US,USD,255.17,Healthcare,30.269276,3.4141023,0.11609,0.088,28.186,0.03318512267478126,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,35.41
-SYK,Stryker Corporation,US,USD,315.59,Healthcare,33.609158,5.121801,0.16016,0.076,65.793,0.030814507795514805,1790726400.0,1796158981,Yahoo Finance snapshot,screen_only,37.04
-SMCI,"Super Micro Computer, Inc.",US,USD,25.625,Technology,5.4061184,1.4263846,0.32368,2.975,57.12,-0.4849139641138431,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-SYF,Synchrony Financial,US,USD,67.06,Financial Services,7.0,1.40587,0.1983,-0.047,,,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-SNPS,"Synopsys, Inc.",US,USD,435.92,Technology,77.01767,2.6811492,0.03661,0.424,34.804,0.04100567698189956,1785456000.0,1796158800,Yahoo Finance snapshot,screen_only,33.66
-SYY,Sysco Corporation,US,USD,80.69,Consumer Defensive,21.460108,9.819886,0.58736,0.028,382.583,0.06061290098880237,1790380800.0,1796158802,Yahoo Finance snapshot,screen_only,29.88
-TMUS,"T-Mobile US, Inc.",US,USD,170.31,Communication Services,16.423336,3.2147305,0.19354,0.074,211.32,0.09069053371937048,1790726400.0,1796158800,Yahoo Finance snapshot,screen_only,43.91
-TROW,"T. Rowe Price Group, Inc.",US,USD,104.77,Financial Services,10.604251,1.9655553,0.18202,0.059,6.674,0.09366488775985478,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-TTWO,"Take-Two Interactive Software, Inc.",US,USD,240.78,Communication Services,,12.26967,-0.06769,-0.156,79.252,0.017471668313162398,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-TPR,"Tapestry, Inc.",US,USD,132.86,Consumer Cyclical,17.07712,76.40023,4.33813,0.111,1236.628,0.05239823333090693,1790380800.0,1796159047,Yahoo Finance snapshot,screen_only,46.95
-TRGP,Targa Resources Corp.,US,USD,300.56,Energy,26.59823,16.894884,0.73421997,0.349,501.048,0.002515148019999029,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,35.0
-TGT,Target Corporation,US,USD,171.28,Consumer Defensive,15.918215,4.221943,0.29018998,0.071,104.361,0.03148789354560124,1793404800.0,1796158802,Yahoo Finance snapshot,screen_only,54.83
-TEL,TE Connectivity plc,US,USD,221.15,Technology,19.977417,4.6843886,0.24610001,0.119,45.814,0.03536722854057602,1790294400.0,1796158949,Yahoo Finance snapshot,screen_only,56.95
-TDY,Teledyne Technologies Incorporated,US,USD,664.62,Technology,30.431318,2.7584918,0.09466,0.094,18.21,0.031175724855463317,1790467200.0,1796158802,Yahoo Finance snapshot,screen_only,33.87
-TER,"Teradyne, Inc.",US,USD,248.67,Technology,28.58276,10.528833,0.42723998,0.698,3.669,0.015479077819957875,1790467200.0,1796158800,Yahoo Finance snapshot,screen_only,50.0
-TSLA,"Tesla, Inc.",US,USD,424.46,Consumer Cyclical,466.43954,18.791393,0.03844,-0.002,18.295,0.003105875630951719,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-TXN,Texas Instruments Incorporated,US,USD,295.0,Technology,38.261997,14.054312,0.39723998,0.277,70.654,0.017727353619964244,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,47.93
-TPL,Texas Pacific Land Corporation,US,USD,274.97,Energy,32.311398,10.524362,0.37068,0.346,0.982,0.004271578910227988,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,50.0
-TXT,Textron Inc.,US,USD,83.32,Industrials,14.985612,1.7395662,0.1248,0.041,51.861,0.05359771757741084,1790985600.0,1796158802,Yahoo Finance snapshot,screen_only,51.42
-TMO,Thermo Fisher Scientific Inc.,US,USD,676.96,Healthcare,35.704643,4.5803366,0.13379,0.091,75.362,0.025681809400652213,1790380800.0,1796158802,Yahoo Finance snapshot,screen_only,34.94
-TJX,"The TJX Companies, Inc.",US,USD,136.33,Consumer Cyclical,25.153137,14.086588,0.61398,0.055,125.007,0.029886410976576672,1793404800.0,1796159048,Yahoo Finance snapshot,screen_only,33.0
-TKO,"TKO Group Holdings, Inc.",US,USD,202.73,Communication Services,54.351204,4.3893304,0.09388,0.215,59.727,0.021763652188142434,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,38.42
-TSCO,Tractor Supply Company,US,USD,38.61,Consumer Cyclical,20.758064,7.5365996,0.37347,0.051,252.586,0.006332842491932895,1790380800.0,1796158801,Yahoo Finance snapshot,screen_only,33.58
-TT,Trane Technologies plc,US,USD,416.64,Industrials,28.285133,10.020444,0.36938998,0.177,46.181,0.03799236412838689,1790726400.0,1796158971,Yahoo Finance snapshot,screen_only,50.0
-TDG,TransDigm Group Incorporated,US,USD,1194.1,Industrials,33.627148,-6.5171943,,0.226,,0.019927677669453667,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-TRV,"The Travelers Companies, Inc.",US,USD,400.06,Financial Services,10.51959,2.8271194,0.27497,-0.005,33.844,0.19294534765788024,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-TRMB,Trimble Inc.,US,USD,55.53,Technology,,2.562292,-0.029189998,0.073,30.819,0.055524946169040794,1790899200.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-TFC,Truist Financial Corporation,US,USD,47.19,Financial Services,12.007633,1.0088507,0.08161,-0.158,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-TWLO,Twilio Inc.,US,USD,191.81,Technology,23.477356,3.2366986,0.14915,0.199,11.526,0.03631676201838813,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,47.96
-TYL,"Tyler Technologies, Inc.",US,USD,411.04,Technology,51.315853,5.86873,0.104890004,0.087,52.155,0.04219453587600085,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,33.97
-TSN,"Tyson Foods, Inc.",US,USD,61.65,Consumer Defensive,48.164066,1.2145151,0.02632,0.052,49.117,0.0674543651174359,1790985600.0,1796158802,Yahoo Finance snapshot,screen_only,22.83
-USB,U.S. Bancorp,US,USD,58.18,Financial Services,11.319066,1.5206084,0.12843001,0.084,,,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-UBER,"Uber Technologies, Inc.",US,USD,65.96,Technology,38.8,4.8632307,0.123339996,0.096,61.24,0.055043820980509,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,35.81
-UDR,"UDR, Inc.",US,USD,36.24,Real Estate,17.094341,3.7738209,0.1846,-0.036,151.138,0.06386182121061153,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-ULTA,"Ulta Beauty, Inc.",US,USD,644.64,Consumer Cyclical,23.492712,10.437486,0.46117002,0.089,95.472,0.03316335150216037,1785542400.0,1796158800,Yahoo Finance snapshot,screen_only,42.37
-UNP,Union Pacific Corporation,US,USD,302.67,Industrials,23.609205,8.16857,0.38747,0.153,141.303,0.028186225893823694,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,43.65
-UAL,"United Airlines Holdings, Inc.",US,USD,107.18,Industrials,9.815019,1.9613513,0.22312,0.174,193.162,-0.016544772483305315,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-UPS,"United Parcel Service, Inc.",US,USD,115.3,Industrials,22.003819,6.544072,0.28645,0.067,203.115,0.06376024454568531,1790726400.0,1796159014,Yahoo Finance snapshot,screen_only,32.69
-URI,"United Rentals, Inc.",US,USD,1121.49,Industrials,24.68611,7.1709275,0.30563998,0.157,163.662,0.03045846226944866,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,39.26
-UNH,UnitedHealth Group Incorporated,US,USD,350.6,Healthcare,20.011415,3.202353,0.15773,-0.004,70.426,0.08435978173896817,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-UHS,"Universal Health Services, Inc.",US,USD,176.57,Healthcare,7.3909593,1.3399763,0.1974,0.053,79.776,0.07319001872941175,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,67.06
-VLO,Valero Energy Corporation,US,USD,351.43,Energy,7.9924946,3.503579,0.46872002,0.465,35.391,0.1283500335592628,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,80.0
-VEEV,Veeva Systems Inc.,US,USD,265.71,Healthcare,43.559017,5.7863674,0.14425,0.176,2.041,0.029234924129723297,1785456000.0,1796158820,Yahoo Finance snapshot,screen_only,44.42
-VTR,"Ventas, Inc.",US,USD,87.1,Real Estate,167.5,2.9139204,0.01865,0.215,77.464,0.032065233267684415,1790726400.0,1796158987,Yahoo Finance snapshot,sector_model_required,
-VLTO,Veralto Corporation,US,USD,117.28,Industrials,28.958023,8.835317,0.32961,0.075,96.689,0.026770365933746768,1790899200.0,1796158802,Yahoo Finance snapshot,screen_only,37.83
-VRSN,"VeriSign, Inc.",US,USD,327.87,Technology,35.21697,-12.886959,,0.057,,0.027215713286234112,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-VRSK,"Verisk Analytics, Inc.",US,USD,201.6,Industrials,30.545456,-23.220457,,0.053,,0.036215021126536386,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-VZ,Verizon Communications Inc.,US,USD,46.8,Communication Services,11.938775,1.8301266,0.15787,0.015,182.021,0.08245079871993978,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,45.21
-VRTX,Vertex Pharmaceuticals Incorporated,US,USD,519.73,Healthcare,33.444656,6.3022017,0.20802,0.118,30.986,0.0177412715103433,1790726400.0,1796158801,Yahoo Finance snapshot,screen_only,46.8
-VRT,Vertiv Holdings Co,US,USD,202.65,Industrials,37.878506,14.181245,0.46567002,0.612,61.012,0.03796174913397801,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,48.9
-VTRS,Viatris Inc.,US,USD,19.43,Healthcare,,1.6277121,-0.04206,-0.003,99.224,0.1417895608860207,1790726400.0,1796158801,Yahoo Finance snapshot,quality_or_data_gate_failed,
-VICI,VICI Properties Inc.,US,USD,24.48,Real Estate,11.333333,0.9291028,0.08281,0.058,60.55,0.013940013982541237,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-V,Visa Inc.,US,USD,424.97,Financial Services,34.49432,22.171963,0.63507,0.132,63.568,0.026463786442360717,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-VST,Vistra Corp.,US,USD,131.01,Utilities,17.704054,11.450922,0.46328998,0.277,336.81,0.020333821868690982,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,49.59
-VMRK,"AvalonBay Communities, Inc.",US,USD,64.21,Real Estate,,1.3855681,-0.0039399997,0.551,47.605,0.03243247234674933,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-VMC,Vulcan Materials Company,US,USD,287.32,Basic Materials,34.00237,4.381615,0.12884,-0.047,63.135,0.019276807096261096,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-VYLR,Vylor Inc.,US,USD,67.45,Financial Services,321.19046,1.8376744,0.03498,-0.061,30.101,0.04641511007839075,1790726400.0,1796159025,Yahoo Finance snapshot,sector_model_required,
-WRB,W. R. Berkley Corporation,US,USD,76.85,Financial Services,16.247356,3.1093218,0.19263001,-0.008,32.223,0.0872966381252532,1790726400.0,1796158802,Yahoo Finance snapshot,sector_model_required,
-GWW,"W.W. Grainger, Inc.",US,USD,1439.66,Industrials,31.633928,15.549603,0.52327996,0.113,64.753,0.019759941192568735,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,44.82
-WAB,Westinghouse Air Brake Technologies Corporation,US,USD,299.18,Industrials,37.165215,4.4350557,0.12236,0.081,59.609,0.024684723949180115,1790726400.0,1796158957,Yahoo Finance snapshot,screen_only,34.38
-WMT,Walmart Inc.,US,USD,127.35,Consumer Defensive,46.141304,10.2959,0.20552999,0.052,76.013,0.006259118645893775,1793404800.0,1796158800,Yahoo Finance snapshot,screen_only,37.6
-DIS,The Walt Disney Company,US,USD,130.98,Communication Services,23.264652,2.0362856,0.09127,0.155,40.34,0.033307040237440064,1790985600.0,1796158935,Yahoo Finance snapshot,screen_only,42.6
-WM,"Waste Management, Inc.",US,USD,242.16,Industrials,31.779528,9.760974,0.31679,0.063,237.252,0.025746102109303604,1790726400.0,1796158802,Yahoo Finance snapshot,screen_only,26.3
-WAT,Waters Corporation,US,USD,469.71,Healthcare,196.53137,3.018721,0.01119,1.209,36.067,-0.001831551925931303,1790985600.0,1796158941,Yahoo Finance snapshot,quality_or_data_gate_failed,
-WEC,"WEC Energy Group, Inc.",US,USD,117.46,Utilities,21.356363,2.6512876,0.12494001,0.089,154.388,-0.050909031178662245,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-WFC,Wells Fargo & Company,US,USD,81.49,Financial Services,11.302358,1.5416776,0.1291,0.004,,,1790726400.0,1796159053,Yahoo Finance snapshot,sector_model_required,
-WELL,Welltower Inc.,US,USD,241.99,Real Estate,102.53814,3.6461298,0.0392,0.384,42.494,0.04885277974125969,1790726400.0,1796158985,Yahoo Finance snapshot,sector_model_required,
-WST,"West Pharmaceutical Services, Inc.",US,USD,369.7,Healthcare,41.492706,8.693914,0.21226999,0.087,10.575,0.013417980956407068,1790726400.0,1796158944,Yahoo Finance snapshot,screen_only,43.7
-WDC,Western Digital Corporation,US,USD,337.22,Technology,11.861414,13.491498,1.29596,0.555,9.863,0.021623348132621716,1790899200.0,1796158800,Yahoo Finance snapshot,screen_only,76.28
-WY,Weyerhaeuser Company,US,USD,20.71,Real Estate,32.873016,1.5901412,0.04814,0.084,57.312,0.039087837432024534,1790726400.0,1796158803,Yahoo Finance snapshot,sector_model_required,
-WSM,"Williams-Sonoma, Inc.",US,USD,199.72,Consumer Cyclical,19.638151,10.617191,0.57171,0.058,70.061,0.042994494009857276,1793491200.0,1796158965,Yahoo Finance snapshot,screen_only,49.52
-WMB,"The Williams Companies, Inc.",US,USD,70.44,Energy,27.732285,5.6136436,0.18309,0.123,157.877,-0.03242944114683183,1790726400.0,1796158802,Yahoo Finance snapshot,quality_or_data_gate_failed,
-WTW,Willis Towers Watson Public Limited Company,US,USD,349.3,Financial Services,21.455772,4.154228,0.20179,0.075,90.536,0.046292230970194095,1790726400.0,1796158800,Yahoo Finance snapshot,sector_model_required,
-WDAY,"Workday, Inc.",US,USD,173.2,Technology,35.27495,6.461481,0.16313,0.112,98.821,0.07751700961469384,1793404800.0,1796158801,Yahoo Finance snapshot,screen_only,37.63
-WYNN,"Wynn Resorts, Limited",US,USD,83.83,Consumer Cyclical,23.680792,-39.027004,,-0.079,,0.0439662163095748,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-XEL,Xcel Energy Inc.,US,USD,81.12,Utilities,18.909092,2.0203228,0.114350006,0.066,167.652,-0.16031896285144503,1790726400.0,1796158800,Yahoo Finance snapshot,quality_or_data_gate_failed,
-XYL,Xylem Inc.,US,USD,97.91,Industrials,21.709534,2.1957839,0.097559996,-0.03,28.789,0.05390428838498857,1790726400.0,1796158803,Yahoo Finance snapshot,quality_or_data_gate_failed,
-YUM,"Yum! Brands, Inc.",US,USD,163.28,Consumer Cyclical,13.146538,-7.1245313,,0.038,,0.03030448445201694,1790726400.0,1796158982,Yahoo Finance snapshot,quality_or_data_gate_failed,
-ZBRA,Zebra Technologies Corporation,US,USD,330.95,Technology,26.754246,4.3758516,0.16459,0.223,77.803,0.04487892547380617,1790985600.0,1796158801,Yahoo Finance snapshot,screen_only,43.68
-ZBH,"Zimmer Biomet Holdings, Inc.",US,USD,105.37,Healthcare,26.541563,1.5752964,0.060310002,0.031,60.172,0.07231335657764336,1790726400.0,1796158803,Yahoo Finance snapshot,screen_only,23.11
-ZTS,Zoetis Inc.,US,USD,79.04,Healthcare,13.442177,9.750802,0.57626,-0.013,280.26,0.06392995089554006,1790726400.0,1796159067,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BIIB,Biogen Inc.,US,USD,259.67,Healthcare,112.41126,2.028276,0.01872,0.106,41.229,0.021053430621186524,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,27.47
+BLK,"BlackRock, Inc.",US,USD,1167.61,Financial Services,26.524534,3.1053953,0.11607,0.191,22.11,0.046895191060447386,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+BX,Blackstone Inc.,US,USD,122.49,Financial Services,26.628262,11.0840645,0.32381,-0.005,73.712,,1790726400.0,1796245369,Yahoo Finance snapshot,sector_model_required,
+XYZ,"Block, Inc.",US,USD,79.81,Technology,102.32051,2.106138,0.02021,0.099,32.949,0.017350426219379052,1790726400.0,1796245338,Yahoo Finance snapshot,screen_only,26.92
+BE,Bloom Energy Corporation,US,USD,225.79,Industrials,136.84242,34.524464,0.39609,1.381,141.948,-2.556312065393454e-05,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BNY,The Bank of New York Mellon Corporation,US,USD,150.37,Financial Services,16.65227,2.5735948,0.14866,0.115,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+BA,The Boeing Company,US,USD,172.9,Industrials,17.589012,20.932201,,0.039,738.525,0.0344771680675389,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BKNG,Booking Holdings Inc.,US,USD,151.4,Consumer Cyclical,16.332253,-10.853046,,-0.013,,0.0675787812485608,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BSX,Boston Scientific Corporation,US,USD,44.09,Healthcare,18.84188,2.4934964,0.14116,0.014,46.199,0.038992038417514065,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,42.83
+BMY,Bristol-Myers Squibb Company,US,USD,63.08,Healthcare,14.080358,5.5091705,0.44005,0.069,191.463,0.04936077580354744,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,49.59
+AVGO,Broadcom Inc.,US,USD,340.36,Technology,41.255756,16.299204,0.44245,0.855,59.604,0.01883148146452543,1785628800.0,1796245201,Yahoo Finance snapshot,screen_only,49.04
+BR,"Broadridge Financial Solutions, Inc.",US,USD,182.14,Technology,20.627407,7.8667994,0.40148,0.05,139.132,0.06538585086336689,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,39.83
+BRO,"Brown & Brown, Inc.",US,USD,76.61,Financial Services,25.200659,1.9909045,0.09797,0.097,64.241,0.047607500423931255,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+BF-B,Brown-Forman Corporation,US,USD,29.11,Consumer Defensive,18.780645,3.3641512,0.18122,-0.014,61.502,0.051328696081274584,1785456000.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BG,Bunge Global SA,US,USD,92.74,Consumer Defensive,15.379766,1.0934774,0.0692,0.074,104.737,-0.16930398514163034,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+BXP,"BXP, Inc.",US,USD,63.67,Real Estate,19.00597,1.9582936,0.08957,0.053,222.013,0.09688341162107032,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+CHRW,"C.H. Robinson Worldwide, Inc.",US,USD,144.24,Industrials,25.57447,10.587976,0.38924998,0.295,136.28,0.022694533362773432,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,41.37
+CDNS,"Cadence Design Systems, Inc.",US,USD,307.1,Technology,59.980473,12.256057,0.22869,0.22,40.908,0.020726449183073002,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+CPT,Camden Property Trust,US,USD,98.5,Real Estate,9.197012,2.2107508,0.24454,-0.023,91.896,0.025066963615550348,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+COF,Capital One Financial Corporation,US,USD,182.88,Financial Services,11.205883,1.0453392,0.09392,0.062,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+CAH,"Cardinal Health, Inc.",US,USD,268.85,Healthcare,34.78008,-20.618914,,0.055,,0.08080200993134014,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+CCL,Carnival Corporation Ltd.,US,USD,29.2,Consumer Cyclical,12.807018,2.7825425,0.23998,0.035,177.11,0.04603933895635119,1788134400.0,1796245202,Yahoo Finance snapshot,screen_only,50.17
+CARR,Carrier Global Corporation,US,USD,54.63,Industrials,,4.4483347,-0.13436,0.123,113.962,0.04349653268948726,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+CVNA,Carvana Co.,US,USD,72.65,Consumer Cyclical,34.10798,12.050092,0.54672,0.424,100.778,0.008140790174332621,1790726400.0,1796245345,Yahoo Finance snapshot,screen_only,44.92
+CASY,"Casey's General Stores, Inc.",US,USD,701.86,Consumer Cyclical,33.808285,6.3397403,0.19983,0.243,70.547,0.019402086987840385,1785456000.0,1796245201,Yahoo Finance snapshot,screen_only,47.93
+CAT,Caterpillar Inc.,US,USD,586.16,Industrials,22.312902,12.485302,0.56135,0.173,210.413,0.014813211969147746,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,40.37
+CBOE,"Cboe Global Markets, Inc.",US,USD,368.84,Financial Services,25.865356,6.495835,0.27388,0.19,26.628,0.02205299878177484,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+CBRE,"CBRE Group, Inc.",US,USD,136.06,Real Estate,29.134903,4.524324,0.16184999,0.127,112.726,0.03248050385355509,1790726400.0,1796245426,Yahoo Finance snapshot,sector_model_required,
+CDW,CDW Corporation,US,USD,173.3,Technology,20.221704,8.218334,0.42472,0.177,298.448,0.040112542109093444,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,44.56
+COR,"Cencora, Inc.",US,USD,348.89,Healthcare,19.689053,19.093197,1.2900599,0.055,365.664,0.024290552565543667,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,36.12
+CNC,Centene Corporation,US,USD,64.65,Healthcare,21.841217,1.4409896,0.067389995,0.002,69.673,0.09631743688780157,1790726400.0,1796245413,Yahoo Finance snapshot,screen_only,26.29
+CNP,"CenterPoint Energy, Inc.",US,USD,41.43,Utilities,23.40678,2.338828,0.10142,0.102,212.085,-0.18156179719812154,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+CF,"CF Industries Holdings, Inc.",US,USD,121.36,Basic Materials,8.558533,3.1486912,0.30855,0.121,41.083,0.08954755446255902,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,77.1
+CRL,"Charles River Laboratories International, Inc.",US,USD,362.55,Healthcare,394.07608,5.378761,0.0126600005,-0.022,87.075,0.025513897918753033,1790380800.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SCHW,The Charles Schwab Corporation,US,USD,92.36,Financial Services,15.8421955,3.5231738,0.21113001,0.169,150.811,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+CHTR,"Charter Communications, Inc.",US,USD,152.3,Communication Services,14.31391,1.5871197,0.07019,0.091,368.638,0.11848379646405904,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,37.49
+CVX,Chevron Corporation,US,USD,215.67,Energy,15.834802,2.1655571,0.13853,0.348,16.769,0.06189807828887212,1790726400.0,1796245380,Yahoo Finance snapshot,screen_only,62.18
+CMG,"Chipotle Mexican Grill, Inc.",US,USD,38.01,Consumer Cyclical,34.871555,19.58269,0.48518002,0.096,228.053,0.02462662214581774,1790726400.0,1796245406,Yahoo Finance snapshot,screen_only,29.6
+CB,Chubb Limited,US,USD,376.83,Financial Services,13.208201,1.9685208,0.1425,0.003,32.945,0.0780305310502374,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+CHD,"Church & Dwight Co., Inc.",US,USD,112.87,Consumer Defensive,34.729233,5.971642,0.17797,0.01,52.942,0.029175024330675793,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,33.5
+CIEN,Ciena Corporation,US,USD,291.34,Technology,57.691086,13.524278,0.22396,0.37,107.496,0.015330415168342547,1785542400.0,1796245202,Yahoo Finance snapshot,screen_only,44.25
+CI,The Cigna Group,US,USD,269.59,Healthcare,12.056797,1.6393034,0.15648,0.056,71.227,0.11527864875745379,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,60.01
+CINF,Cincinnati Financial Corporation,US,USD,189.4,Financial Services,11.06955,1.796623,0.16867,-0.182,5.407,0.08273042352218887,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+CTAS,Cintas Corporation,US,USD,223.65,Industrials,44.112423,17.168188,0.41375,0.109,52.096,0.019638181702748298,1788134400.0,1796245200,Yahoo Finance snapshot,screen_only,45.69
+CSCO,"Cisco Systems, Inc.",US,USD,101.44,Technology,26.978724,7.7346554,0.3038,0.244,60.965,0.02603070559423708,1792800000.0,1796245201,Yahoo Finance snapshot,screen_only,48.9
+C,Citigroup Inc.,US,USD,119.17,Financial Services,11.425694,1.0307932,0.09353,0.08,,,1790726400.0,1796245320,Yahoo Finance snapshot,sector_model_required,
+CFG,"Citizens Financial Group, Inc.",US,USD,61.38,Financial Services,12.251496,1.1264659,0.08896,0.119,,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+CLX,The Clorox Company,US,USD,110.16,Consumer Defensive,20.324724,-342.11182,5.34363,0.333,4623.14,0.015520098888881216,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.35
+CME,CME Group Inc.,US,USD,323.63,Financial Services,26.52705,4.355134,0.16131,0.13,14.507,0.026340416561088553,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+CMS,CMS Energy Corporation,US,USD,71.06,Utilities,25.288256,2.3452146,0.05313,0.08,196.28,-0.09287122548153359,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+KO,The Coca-Cola Company,US,USD,94.58,Consumer Defensive,27.899704,10.887533,0.40592998,0.074,107.449,0.010688815017016854,1790899200.0,1796245202,Yahoo Finance snapshot,screen_only,36.66
+CTSH,Cognizant Technology Solutions Corporation,US,USD,63.88,Technology,11.656935,1.9433545,0.17372,0.046,14.478,0.07281229461768157,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,63.66
+COHR,Coherent Corp.,US,USD,260.64,Technology,49.270325,4.5302696,0.092709996,0.499,37.276,-0.032815849273539886,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+COIN,"Coinbase Global, Inc.",US,USD,108.1,Financial Services,,2.0530643,-0.046830002,-0.342,49.395,0.12864679087983946,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+CL,Colgate-Palmolive Company,US,USD,98.58,Consumer Defensive,38.964428,272.32047,2.31736,0.046,1205.625,0.04304950784187213,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,24.6
+CMCSA,Comcast Corporation,US,USD,25.29,Communication Services,8.079872,0.9700434,0.11432,-0.061,94.28,0.14562115200175726,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FIX,"Comfort Systems USA, Inc.",US,USD,1243.49,Industrials,26.857235,13.025338,0.58608,0.537,11.227,0.04892857428672439,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,50.0
+COP,ConocoPhillips,US,USD,140.68,Energy,14.824025,2.5205145,0.17656,0.293,35.25,0.06892661365724616,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,68.01
+ED,"Consolidated Edison, Inc.",US,USD,119.38,Utilities,19.192926,1.6843501,0.090959996,0.085,106.442,-0.030330422044183094,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+STZ,"Constellation Brands, Inc.",US,USD,143.89,Consumer Defensive,13.26175,2.8454192,0.24014999,0.061,116.176,0.045930800726591364,1788134400.0,1796245202,Yahoo Finance snapshot,screen_only,57.96
+CEG,Constellation Energy Corporation,US,USD,261.14,Utilities,20.991962,2.8068705,0.18344,0.454,70.786,-0.05852816151843531,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+COO,"The Cooper Companies, Inc.",US,USD,59.54,Healthcare,21.188612,1.3590504,0.06838,0.006,33.634,0.047929458360704134,1785456000.0,1796245201,Yahoo Finance snapshot,screen_only,30.06
+CPRT,"Copart, Inc.",US,USD,29.66,Industrials,20.17687,3.1336503,0.15275,0.048,1.539,0.02776942396567373,1793404800.0,1796245201,Yahoo Finance snapshot,screen_only,44.72
+GLW,Corning Incorporated,US,USD,115.73,Technology,46.85425,7.669826,0.17875,0.184,64.187,0.008728312302272058,1790726400.0,1796245380,Yahoo Finance snapshot,screen_only,46.46
+CPAY,"Corpay, Inc.",US,USD,462.97,Technology,25.451897,9.045386,0.32209998,0.179,310.597,0.06736320729797107,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,35.0
+CSGP,"CoStar Group, Inc.",US,USD,32.55,Real Estate,79.39024,1.6403769,0.02155,0.141,14.665,0.033784916633572186,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+COST,Costco Wholesale Corporation,US,USD,1090.29,Consumer Defensive,52.645588,13.498532,0.28402,0.111,28.436,0.013976811711590853,1788048000.0,1796245201,Yahoo Finance snapshot,screen_only,46.1
+CRH,CRH plc,US,USD,93.86,Basic Materials,17.543926,2.4973392,0.13915,0.03,81.669,0.03648587050672707,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,43.66
+CRWD,"CrowdStrike Holdings, Inc.",US,USD,239.25,Technology,1993.75,41.70298,0.02327,0.283,13.834,0.008444980463408235,1793404800.0,1796245201,Yahoo Finance snapshot,screen_only,32.33
+CCI,Crown Castle Inc.,US,USD,83.68,Real Estate,34.01626,-10.41055,,-0.072,,0.027552877293600144,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+CSX,CSX Corporation,US,USD,52.58,Industrials,26.964104,6.737571,0.26389,0.12,135.169,0.024983005505599204,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,38.48
+CMI,Cummins Inc.,US,USD,449.22,Industrials,17.868736,4.619181,0.25047,0.135,56.601,0.0380586679787751,1790726400.0,1796245280,Yahoo Finance snapshot,screen_only,62.1
+CVS,CVS Health Corporation,US,USD,84.2,Healthcare,9.779326,1.3388882,0.14364,0.054,93.318,0.10977383962779579,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,60.43
+DHR,Danaher Corporation,US,USD,228.68,Healthcare,38.563236,2.9998293,0.081920005,0.083,51.8,0.029501175970984398,1790294400.0,1796245444,Yahoo Finance snapshot,screen_only,31.31
+DRI,"Darden Restaurants, Inc.",US,USD,244.79,Consumer Cyclical,23.766018,13.408742,0.55431,0.051,415.302,0.028696493621741787,1788048000.0,1796245202,Yahoo Finance snapshot,screen_only,27.57
+DDOG,"Datadog, Inc.",US,USD,188.0,Technology,261.1111,14.392895,0.06426,0.352,27.72,0.015712297071458957,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,36.43
+DVA,DaVita Inc.,US,USD,160.52,Healthcare,12.02397,-17.217634,0.96790004,0.046,1189.574,0.08964152449471186,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,50.55
+DECK,Deckers Outdoor Corporation,US,USD,81.45,Consumer Cyclical,10.788079,4.689659,0.44274,0.035,23.24,0.07502850581225647,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,66.92
+DE,Deere & Company,US,USD,645.51,Industrials,35.881603,6.2181273,0.17886999,-0.018,216.659,0.02289697722207992,1793491200.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DELL,Dell Technologies Inc.,US,USD,357.15,Technology,20.764534,-160.15695,,1.034,,-0.0020367224835126816,1793318400.0,1796245445,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DAL,"Delta Air Lines, Inc.",US,USD,82.71,Industrials,16.508982,2.404011,0.15913999,0.211,88.549,0.04579770612127535,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,59.04
+DVN,Devon Energy Corporation,US,USD,44.76,Energy,10.507041,1.2155116,0.12555,0.74,26.661,0.026088625532388107,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,71.54
+DXCM,"DexCom, Inc.",US,USD,85.09,Healthcare,32.601532,12.518758,0.37669998,0.112,54.938,0.025584232497992295,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,45.71
+FANG,"Diamondback Energy, Inc.",US,USD,187.77,Energy,25.271872,1.3456163,0.04856,0.32,29.313,0.11523178359035363,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,34.86
+DLR,"Digital Realty Trust, Inc.",US,USD,171.26,Real Estate,71.95798,2.3448389,0.03339,0.207,69.085,0.059613396674112126,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+DG,Dollar General Corporation,US,USD,133.32,Consumer Defensive,17.314287,3.1665204,0.19692,0.052,169.811,0.05909093069201865,1785456000.0,1796245462,Yahoo Finance snapshot,screen_only,43.28
+DLTR,"Dollar Tree, Inc.",US,USD,147.69,Consumer Defensive,18.46125,7.9186106,0.4632,0.069,223.351,0.042094047278796086,1793404800.0,1796245201,Yahoo Finance snapshot,screen_only,39.98
+D,"Dominion Energy, Inc.",US,USD,69.94,Utilities,23.08251,2.1547847,0.08821,0.241,161.557,-0.12702616553706852,1790726400.0,1796245425,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DPZ,"Domino's Pizza, Inc.",US,USD,351.25,Consumer Cyclical,19.524736,-2.9213624,,0.034,,0.0489862182263707,1788652800.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DASH,"DoorDash, Inc.",US,USD,175.69,Consumer Cyclical,72.599174,7.1468086,0.104770005,0.34,30.745,0.08318082291669006,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,40.48
+DOV,Dover Corporation,US,USD,212.16,Industrials,24.756126,3.6955235,0.15201999,0.075,42.753,0.030600982744099343,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,38.19
+DOW,Dow Inc.,US,USD,29.18,Basic Materials,,1.3076993,-0.03243,0.13,107.566,0.04249539929303201,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DHI,"D.R. Horton, Inc.",US,USD,147.73,Consumer Cyclical,14.612266,1.7351828,0.12124,-0.032,26.057,0.05916741906642818,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DTE,DTE Energy Company,US,USD,139.31,Utilities,21.23628,2.289513,0.11017,0.057,227.149,-0.09317499266407317,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DUK,Duke Energy Corporation,US,USD,131.31,Utilities,19.253664,1.8826076,0.10099,0.066,162.977,-0.058836389425975466,1790726400.0,1796245216,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DD,"DuPont de Nemours, Inc.",US,USD,156.81,Basic Materials,53.702053,1.5320659,0.02182,0.041,23.229,0.22849266441287808,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,21.28
+ETN,Eaton Corporation plc,US,USD,352.11,Industrials,33.093044,6.5215216,0.19549999,0.28,99.52,0.022184699892056656,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.6
+EBAY,eBay Inc.,US,USD,109.05,Consumer Cyclical,23.914474,10.875636,0.46041,0.137,163.395,0.03558376958848817,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,39.53
+ECHO,EchoStar Corporation,US,USD,94.87,Communication Services,3.4398115,1.628334,0.8235,-0.688,56.961,-0.08255622929240344,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ECL,Ecolab Inc.,US,USD,310.43,Basic Materials,42.235374,8.352527,0.20767,0.127,133.334,0.01654154798785788,1790726400.0,1796245230,Yahoo Finance snapshot,screen_only,39.37
+EIX,Edison International,US,USD,63.53,Utilities,6.7513285,1.3728795,0.18756,-0.15,219.575,-0.007204792714154602,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+EW,Edwards Lifesciences Corporation,US,USD,104.91,Healthcare,60.994186,5.5599136,0.09333,0.105,6.427,0.018986667141746284,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,34.83
+ELV,"Elevance Health, Inc.",US,USD,384.12,Healthcare,16.31083,1.857923,0.114829995,0.014,68.663,0.0962404073326993,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,43.4
+EME,"EMCOR Group, Inc.",US,USD,687.0,Industrials,19.86123,7.068265,0.40552,0.288,13.246,0.04272739409608965,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,60.28
+EMR,Emerson Electric Co.,US,USD,167.8,Industrials,35.031315,4.5089345,0.13119,0.071,62.001,0.040319608175280075,1790726400.0,1796245423,Yahoo Finance snapshot,screen_only,34.02
+ETR,Entergy Corporation,US,USD,109.67,Utilities,24.812216,2.646477,0.11021,0.145,173.099,-0.09727722075775133,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+EOG,"EOG Resources, Inc.",US,USD,153.42,Energy,9.904454,2.4098392,0.25829,0.427,24.96,0.06989993472834251,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,80.0
+EQT,EQT Corporation,US,USD,52.81,Energy,12.396713,1.2972562,0.104890004,-0.081,19.134,0.07240678699316283,1790726400.0,1796245428,Yahoo Finance snapshot,quality_or_data_gate_failed,
+EFX,Equifax Inc.,US,USD,181.09,Industrials,29.30259,4.741072,0.15443,0.096,112.843,0.04457628543155344,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,33.76
+EQIX,"Equinix, Inc.",US,USD,1010.13,Real Estate,60.66847,6.878371,0.1145,0.104,181.481,0.03178158795786413,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+ERIE,Erie Indemnity Company,US,USD,277.88,Financial Services,25.705828,5.6921625,0.23702,0.003,2.127,0.03504659699903205,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+ESS,"Essex Property Trust, Inc.",US,USD,272.76,Real Estate,50.604828,3.312003,0.06515,0.022,121.003,0.05833967814114777,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+EL,The Estée Lauder Companies Inc.,US,USD,117.72,Consumer Defensive,116.55446,10.562584,0.09284,0.067,227.836,0.0501072085722108,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,15.98
+EG,"Everest Group, Ltd.",US,USD,427.32,Financial Services,8.930408,1.1213688,0.12765001,-0.144,25.189,0.10246086935258247,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+EVRG,"Evergy, Inc.",US,USD,88.18,Utilities,19.552105,1.8782482,0.10058,0.158,146.623,-0.07089810489392608,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+P,"Everpure, Inc.",US,USD,111.62,Technology,129.7907,22.0071,0.19294001,0.514,14.944,0.00010395934107769397,1793491200.0,1796245456,Yahoo Finance snapshot,screen_only,49.29
+ES,Eversource Energy,US,USD,72.49,Utilities,19.126648,1.6640267,0.087629996,-0.075,176.04,-0.0292102150189228,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+EXC,Exelon Corporation,US,USD,46.12,Utilities,18.086275,1.5840088,0.090579994,0.092,176.533,-0.06891188102081802,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+EXE,Expand Energy Corporation,US,USD,87.66,Energy,7.563417,1.0381829,0.14624,0.116,23.949,0.0675080895394779,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,71.22
+EXPE,"Expedia Group, Inc.",US,USD,254.43,Consumer Cyclical,14.913834,18.272766,0.76747,0.119,195.096,0.07777888203345243,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,52.56
+EXPD,"Expeditors International of Washington, Inc.",US,USD,207.4,Industrials,26.35324,11.475681,0.45082,0.419,24.569,0.029455333841122627,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,50.0
+EXR,Extra Space Storage Inc.,US,USD,159.32,Real Estate,32.316433,2.5906112,0.07705,0.011,102.976,0.04597103319969953,1790726400.0,1796245327,Yahoo Finance snapshot,sector_model_required,
+XOM,ExxonMobil Holdings Corporation,US,USD,163.06,Energy,16.706966,2.5025709,0.15528,0.326,12.568,0.04257447049639657,1790726400.0,1796245337,Yahoo Finance snapshot,screen_only,62.11
+FFIV,"F5, Inc.",US,USD,331.72,Technology,26.495207,4.7051816,0.19011,0.133,6.132,0.03203388895943208,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,47.31
+FDS,FactSet Research Systems Inc.,US,USD,329.48,Financial Services,22.707098,5.80285,0.25475,0.063,77.049,0.056278002119927534,1788134400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+FICO,Fair Isaac Corporation,US,USD,684.55,Technology,19.1697,-3.7788708,,0.274,,0.057650897012756,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FAST,Fastenal Company,US,USD,53.26,Industrials,42.95161,14.724909,0.35262,0.155,10.886,0.014997682373571216,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+FRT,Federal Realty Investment Trust,US,USD,112.36,Real Estate,22.517035,3.1364448,0.12941,0.053,141.6,0.044851911513486234,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+FDX,FedEx Corporation,US,USD,323.99,Industrials,17.11516,2.193182,0.14846,0.119,98.727,0.07454870892582667,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,52.64
+FDXF,"FedEx Freight Holding Company, Inc.",US,USD,131.22,Industrials,36.85955,-78.10715,0.69093,0.081,,-0.0260509838764798,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FERG,Ferguson Enterprises Inc.,US,USD,259.83,Industrials,24.125345,7.5483694,,0.095,122.886,,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FIS,"Fidelity National Information Services, Inc.",US,USD,26.91,Technology,4.0224214,0.85564387,0.23042,0.271,128.433,0.16699944154059498,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,72.16
+FITB,Fifth Third Bancorp,US,USD,50.8,Financial Services,17.278912,1.4814814,0.09422,0.505,,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+FSLR,"First Solar, Inc.",US,USD,151.82,Technology,8.346344,1.4996939,0.18709,-0.228,2.987,0.04214742329643275,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FE,FirstEnergy Corp.,US,USD,47.12,Utilities,22.763285,2.1023512,0.10041001,0.099,207.269,-0.09236768158127136,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FISV,"Fiserv, Inc.",US,USD,57.2,,,1.4422228,,,,,,1796245200,Yahoo Finance snapshot,sector_model_required,
+FLEX,Flex Ltd.,US,USD,79.05,Technology,28.435253,5.029266,0.19128999,0.248,103.031,0.021241443344013983,1790294400.0,1796245201,Yahoo Finance snapshot,screen_only,43.83
+F,Ford Motor Company,US,USD,11.47,Consumer Cyclical,,1.2405365,-0.18431999,-0.02,447.6,-0.13524730958071768,1790726400.0,1796245454,Yahoo Finance snapshot,quality_or_data_gate_failed,
+FTNT,"Fortinet, Inc.",US,USD,147.84,Technology,48.313725,48.329517,1.53077,0.205,24.947,0.022903924742151024,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+FTV,Fortive Corporation,US,USD,67.93,Technology,31.742989,3.4050124,0.105500005,0.078,60.436,0.048613959566888076,1790899200.0,1796245202,Yahoo Finance snapshot,screen_only,32.31
+FOXA,Fox Corporation,US,USD,67.99,Communication Services,14.253669,2.300223,0.16568,0.223,59.88,0.030952233259504323,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,67.07
+FOX,Fox Corporation,US,USD,60.91,Communication Services,12.769392,2.0606942,0.16568,0.223,59.88,0.04651753483591121,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,70.04
+BEN,Franklin Templeton Inc.,US,USD,34.7,Financial Services,17.614214,1.4952385,0.104169995,0.039,26.123,-0.2060863010786469,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+FCX,Freeport-McMoRan Inc.,US,USD,53.09,Basic Materials,21.5813,3.6310785,0.15719,0.082,30.81,0.024507501632630633,1790726400.0,1796245457,Yahoo Finance snapshot,screen_only,45.76
+GRMN,Garmin Ltd.,US,USD,286.36,Technology,26.964218,5.7801456,0.22379999,0.122,2.351,0.015090830642143024,1790380800.0,1796245202,Yahoo Finance snapshot,screen_only,47.2
+IT,"Gartner, Inc.",US,USD,183.4,Technology,13.485293,-336.51373,3.65755,-0.013,,0.09229251445923727,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+GE,GE Aerospace,US,USD,338.16,Industrials,38.038242,19.943384,0.50165004,0.159,115.989,0.018121583719445125,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,43.4
+GEHC,GE HealthCare Technologies Inc.,US,USD,83.32,Healthcare,17.5042,3.243664,0.20014,0.072,87.712,0.0486068948960651,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,53.42
+GEV,GE Vernova Inc.,US,USD,819.28,Industrials,20.799189,19.051695,0.93035007,0.268,29.893,0.1019110971650785,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,58.4
+GEN,Gen Digital Inc.,US,USD,31.45,Technology,15.725,6.8044133,0.46402,0.122,296.096,0.09707354868147167,1790899200.0,1796245200,Yahoo Finance snapshot,screen_only,50.75
+GNRC,Generac Holdings Inc.,US,USD,229.94,Industrials,45.353058,4.503065,0.10637,0.162,47.187,0.024705113376294153,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,40.64
+GD,General Dynamics Corporation,US,USD,371.48,Industrials,21.67328,3.6725655,0.18006,0.129,33.087,0.045351440636774966,1791072000.0,1796245202,Yahoo Finance snapshot,screen_only,52.56
+GIS,"General Mills, Inc.",US,USD,33.73,Consumer Defensive,,2.4206975,-0.104949996,-0.028,182.422,0.07222692979032497,1788048000.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+GM,General Motors Company,US,USD,81.86,Consumer Cyclical,17.912472,1.1065751,0.06282,0.029,202.592,0.4129910125566535,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,23.36
+GPC,Genuine Parts Company,US,USD,122.0,Consumer Cyclical,469.23077,3.6179235,0.00656,0.042,146.475,0.05441746520684421,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,10.21
+GILD,"Gilead Sciences, Inc.",US,USD,174.21,Healthcare,,16.578796,-0.22445999,0.068,202.462,0.049411818184092904,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+GPN,Global Payments Inc.,US,USD,95.34,Industrials,170.25,1.0901979,0.00841,0.637,98.88,0.295974031455771,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,25.95
+GL,Globe Life Inc.,US,USD,152.82,Financial Services,10.228916,1.7562894,0.19264,0.055,52.087,0.12929051497726562,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+GDDY,GoDaddy Inc.,US,USD,103.3,Technology,14.209079,-91.01322,,0.06,,0.09685654230893097,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+GS,"The Goldman Sachs Group, Inc.",US,USD,846.95,Financial Services,12.177569,2.308225,0.17712,0.233,756.014,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+HAL,Halliburton Company,US,USD,32.26,Energy,13.330578,2.3995833,0.18778999,0.018,73.452,0.06119979460973355,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,56.57
+HIG,"The Hartford Insurance Group, Inc.",US,USD,136.62,Financial Services,9.144578,1.9775066,0.23251,0.039,23.16,0.2020856302829842,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+HAS,"Hasbro, Inc.",US,USD,113.0,Consumer Cyclical,17.304747,17.33129,1.3978101,0.15,410.35,0.05090330759458175,1790467200.0,1796245200,Yahoo Finance snapshot,screen_only,50.39
+HCA,"HCA Healthcare, Inc.",US,USD,456.92,Healthcare,15.948342,-11.929715,,0.036,,0.041313432489948516,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+DOC,"Healthpeak Properties, Inc.",US,USD,20.51,Real Estate,37.29091,1.7978612,0.04419,0.163,89.5,0.10835024166798185,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+HSIC,"Henry Schein, Inc.",US,USD,83.94,Healthcare,22.997261,2.9372246,0.09199,0.04,82.245,0.05015570684940457,1790380800.0,1796245201,Yahoo Finance snapshot,screen_only,28.98
+HSY,The Hershey Company,US,USD,177.96,Consumer Defensive,20.408257,7.33523,0.37999,0.03,111.37,0.04672663489137943,1790467200.0,1796245202,Yahoo Finance snapshot,screen_only,41.05
+HPE,Hewlett Packard Enterprise Company,US,USD,46.13,Technology,15.026059,2.203066,0.16928,0.503,67.503,0.07066720576422815,1793404800.0,1796245396,Yahoo Finance snapshot,screen_only,65.13
+HLT,Hilton Worldwide Holdings Inc.,US,USD,373.59,Consumer Cyclical,49.878506,-12.641356,,0.058,,0.017712696424727982,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+HD,"The Home Depot, Inc.",US,USD,356.33,Consumer Cyclical,24.676592,19.610897,0.94803,0.049,341.739,0.03255842241059857,1793491200.0,1796245203,Yahoo Finance snapshot,screen_only,25.55
+HONA,Honeywell Aerospace Inc.,US,USD,166.8,Industrials,45.57377,-20.559597,,0.024,,,1790380800.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+HON,Honeywell International Inc.,US,USD,236.28,Industrials,11.542746,3.3450365,0.44387,0.013,76.101,0.09364480799694105,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,60.6
+HRL,Hormel Foods Corporation,US,USD,22.07,Consumer Defensive,35.596775,1.5485545,0.042930003,-0.024,36.326,0.05117234118536139,1785024000.0,1796245460,Yahoo Finance snapshot,quality_or_data_gate_failed,
+HST,"Host Hotels & Resorts, Inc.",US,USD,25.59,Real Estate,18.955555,2.7646933,0.14212,0.014,86.104,0.07677102841483195,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+HWM,Howmet Aerospace Inc.,US,USD,227.93,Industrials,44.692158,15.730159,0.37652,0.294,80.198,0.01424611431621392,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,46.98
+HPQ,HP Inc.,US,USD,31.78,Technology,12.176246,54.51115,26.795582,0.093,1759.962,0.11862363519868924,1793404800.0,1796245202,Yahoo Finance snapshot,screen_only,54.95
+HUBB,Hubbell Incorporated,US,USD,448.74,Industrials,25.656946,5.774843,0.23429,0.246,128.87,0.02331690475871693,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,42.11
+HUM,Humana Inc.,US,USD,432.21,Healthcare,42.290604,2.7574964,0.06736,0.261,70.812,0.06341766767558592,1790726400.0,1796245464,Yahoo Finance snapshot,screen_only,34.65
+HBAN,Huntington Bancshares Incorporated,US,USD,14.67,Financial Services,11.926829,1.0091491,0.09192,0.322,,,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+HII,"Huntington Ingalls Industries, Inc.",US,USD,306.52,Industrials,16.604551,2.1993096,0.13994001,0.108,53.332,0.016009528704185757,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,56.25
+IBM,International Business Machines Corporation,US,USD,252.66,Technology,21.448217,6.7196813,0.34769002,0.047,185.439,0.0517385847655443,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,33.26
+IEX,IDEX Corporation,US,USD,237.75,Industrials,33.020836,4.3625455,0.13348,0.083,44.301,0.033460688553324174,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,36.65
+IDXX,"IDEXX Laboratories, Inc.",US,USD,720.92,Healthcare,48.579514,30.38779,0.68925005,0.099,52.053,0.01873514013895303,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,44.69
+ITW,Illinois Tool Works Inc.,US,USD,284.52,Industrials,25.313168,25.743755,1.01653,0.044,298.281,0.028525952781754765,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,24.4
+ILMN,"Illumina, Inc.",US,USD,215.53,Healthcare,37.096386,10.416606,0.32391998,0.042,73.545,0.026359285728740054,1790467200.0,1796245201,Yahoo Finance snapshot,screen_only,36.85
+INCY,Incyte Corporation,US,USD,116.41,Healthcare,59.392857,4.2084527,0.078379996,0.14,0.663,0.054229042197195286,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,36.84
+IR,Ingersoll Rand Inc.,US,USD,88.08,Industrials,24.466667,3.2204754,0.1341,0.056,46.408,0.030086583564479966,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,35.08
+PODD,Insulet Corporation,US,USD,134.78,Healthcare,22.022877,5.920752,0.28935,0.192,65.759,0.012140596449316218,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,54.38
+INTC,Intel Corporation,US,USD,60.5,Technology,,2.7956192,-0.0962,0.209,38.108,0.002508105015476163,1790380800.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+IBKR,"Interactive Brokers Group, Inc.",US,USD,76.61,Financial Services,27.959854,5.5850406,0.23674,0.135,154.342,,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+ICE,"Intercontinental Exchange, Inc.",US,USD,179.86,Financial Services,24.4375,3.3567243,0.14399,0.147,80.025,0.002978373506719979,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+IFF,International Flavors & Fragrances Inc.,US,USD,84.1,Basic Materials,240.28572,1.5882608,-0.073649995,0.039,51.377,-0.10468158457821351,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+IP,International Paper Company,US,USD,31.3,Consumer Cyclical,,1.2607242,-0.22296,-0.004,78.746,0.13820721475587602,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+INTU,Intuit Inc.,US,USD,276.53,Technology,15.738759,4.0118675,0.25641,0.121,42.287,0.09497347504114992,1793404800.0,1796245201,Yahoo Finance snapshot,screen_only,65.62
+ISRG,"Intuitive Surgical, Inc.",US,USD,420.49,Healthcare,50.84522,9.11671,0.17932,0.217,,0.023564731433057304,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+IVZ,Invesco Ltd.,US,USD,29.34,Financial Services,,1.2743777,-0.00579,0.142,9.402,0.10233969074923686,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+INVH,Invitation Homes Inc.,US,USD,27.96,Real Estate,24.526316,1.8442054,0.07395,0.013,99.406,0.07188031766822259,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+IQV,IQVIA Holdings Inc.,US,USD,261.15,Healthcare,32.042946,6.4620295,0.21393,0.08,240.23,0.04916349618409536,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,28.0
+IRM,Iron Mountain Incorporated,US,USD,107.25,Real Estate,70.09804,-23.005148,,0.135,,-0.014139600018824122,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+JBHT,"J.B. Hunt Transport Services, Inc.",US,USD,237.5,Industrials,32.98611,6.0928683,0.18765,0.204,39.787,0.03802008038462663,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,48.77
+JBL,Jabil Inc.,US,USD,256.06,Technology,24.981462,16.58527,0.66369003,0.286,268.336,0.04865338083015646,1788134400.0,1796245393,Yahoo Finance snapshot,screen_only,35.04
+JKHY,"Jack Henry & Associates, Inc.",US,USD,180.72,Technology,24.824175,6.0007973,0.24302,0.088,5.749,0.032104952218328646,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,44.15
+J,Jacobs Solutions Inc.,US,USD,151.91,Industrials,50.46844,5.4506636,0.087460004,0.494,122.021,0.042459307218717636,1790899200.0,1796245202,Yahoo Finance snapshot,screen_only,31.54
+JNJ,Johnson & Johnson,US,USD,267.53,Healthcare,41.41331,7.8987308,0.20018,0.059,54.767,0.02872838448092888,1790467200.0,1796245202,Yahoo Finance snapshot,screen_only,40.42
+JCI,Johnson Controls International plc,US,USD,143.73,Industrials,30.322784,6.34962,0.21729,0.104,78.074,0.03186194258183101,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,42.59
+JPM,JPMorgan Chase & Co.,US,USD,325.1,Financial Services,13.562787,2.4573498,0.18013,0.102,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+KDP,Keurig Dr Pepper Inc.,US,USD,35.12,Consumer Defensive,31.357141,1.8797836,0.06013,0.706,94.969,0.09003429383801541,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,31.52
+KEY,KeyCorp,US,USD,19.96,Financial Services,11.213483,1.333957,0.11174,0.115,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+KEYS,"Keysight Technologies, Inc.",US,USD,298.87,Technology,30.843138,7.3041205,0.23595,0.405,39.255,0.02579610442901559,1793404800.0,1796245344,Yahoo Finance snapshot,screen_only,50.0
+KMB,Kimberly-Clark Corporation,US,USD,109.27,Consumer Defensive,20.932951,12.395916,0.78379995,-0.004,211.874,0.023892237645611946,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+KIM,Kimco Realty Corporation,US,USD,25.38,Real Estate,24.171429,1.6603427,0.07196,0.019,83.244,0.05207614198989232,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+KMI,"Kinder Morgan, Inc.",US,USD,33.5,Energy,20.180723,2.3619828,0.11428001,0.093,101.736,0.02115144637658728,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,40.19
+KKR,KKR & Co. Inc.,US,USD,96.16,Financial Services,28.199413,3.10976,0.06319,-0.283,70.52,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+KLAC,KLA Corporation,US,USD,146.96,Technology,32.01743,29.362638,0.91382,0.289,91.864,0.014710626255164082,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,45.81
+KHC,The Kraft Heinz Company,US,USD,25.55,Consumer Defensive,,0.84090304,-0.08953,-0.02,49.884,0.10551106002047538,1790380800.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+KR,The Kroger Co.,US,USD,66.94,Consumer Defensive,37.606743,6.83131,0.14442,0.02,413.24,0.064134659527177,1786752000.0,1796245202,Yahoo Finance snapshot,screen_only,16.44
+LHX,"L3Harris Technologies, Inc.",US,USD,266.46,Industrials,24.763939,2.45059,0.1003,0.071,51.802,0.0691927209402621,1790899200.0,1796245203,Yahoo Finance snapshot,screen_only,32.42
+LH,Labcorp Holdings Inc.,US,USD,381.01,Healthcare,31.102858,3.4966917,0.11437,0.069,77.255,0.03416953274336025,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,30.61
+LRCX,Lam Research Corporation,US,USD,199.11,Technology,29.673622,17.88306,0.7012,0.544,26.857,0.018288498006562494,1790467200.0,1796245200,Yahoo Finance snapshot,screen_only,50.0
+LVS,Las Vegas Sands Corp.,US,USD,36.38,Consumer Cyclical,14.909836,-66.26594,2.07078,-0.035,,0.09238859833781782,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LDOS,"Leidos Holdings, Inc.",US,USD,131.98,Technology,11.794459,3.113103,0.28274,0.036,125.627,0.06443755415462311,1790899200.0,1796245202,Yahoo Finance snapshot,screen_only,57.45
+LEN,Lennar Corporation,US,USD,79.51,Consumer Cyclical,15.173665,0.8773808,0.05962,-0.087,28.201,0.0648806284693504,1788134400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LII,Lennox International Inc.,US,USD,354.27,Industrials,16.023066,9.202535,0.62824,0.102,158.296,0.03026234790744489,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,52.32
+LLY,Eli Lilly and Company,US,USD,1410.55,Healthcare,46.353928,31.215837,0.86024004,0.386,122.925,0.007436643629745,1790726400.0,1796245433,Yahoo Finance snapshot,screen_only,42.71
+LIN,Linde plc,US,USD,523.16,Basic Materials,35.182243,6.092394,0.17723,0.092,65.135,0.017456596036120427,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,40.41
+LYV,"Live Nation Entertainment, Inc.",US,USD,190.51,Communication Services,,96.41194,0.21014,0.189,510.002,0.028470841509665282,1790726400.0,1796245239,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LMT,Lockheed Martin Corporation,US,USD,606.65,Industrials,21.95621,13.865653,0.8019,0.113,203.697,0.04028501035961823,1790467200.0,1796245202,Yahoo Finance snapshot,screen_only,37.39
+L,Loews Corporation,US,USD,109.21,Financial Services,15.274125,1.210311,0.082100004,0.019,46.691,0.09050819176164025,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+LOW,"Lowe's Companies, Inc.",US,USD,236.47,Consumer Cyclical,19.838087,-20.70303,,0.093,,0.049502148508159,1793318400.0,1796245439,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LULU,lululemon athletica inc.,US,USD,103.91,Consumer Cyclical,8.319456,2.4221444,0.30898002,-0.043,44.689,0.09542751767850605,1785628800.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LITE,Lumentum Holdings Inc.,US,USD,587.32,Technology,,11.637012,-2.45788,1.365,31.278,0.0026820719349115053,1790380800.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LYB,LyondellBasell Industries N.V.,US,USD,55.7,Basic Materials,13.293556,1.6000689,0.12182,0.1,120.547,0.09878721742556743,1790726400.0,1796245313,Yahoo Finance snapshot,screen_only,53.54
+MTB,M&T Bank Corporation,US,USD,211.74,Financial Services,11.2928,1.2102541,0.106029995,0.005,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+MPC,Marathon Petroleum Corporation,US,USD,378.74,Energy,7.341345,4.4876533,0.6046,0.609,115.416,0.1575115556773255,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,73.46
+MAR,"Marriott International, Inc.",US,USD,427.16,Consumer Cyclical,42.588238,-21.710802,,0.113,,0.02406346550787413,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MRSH,"Marsh & McLennan Companies, Inc.",US,USD,214.41,Financial Services,25.647131,6.946028,0.27242002,0.081,149.779,0.04238511196091946,1790726400.0,1796245255,Yahoo Finance snapshot,sector_model_required,
+MLM,"Martin Marietta Materials, Inc.",US,USD,541.6,Basic Materials,40.41791,2.1811883,0.06022,0.283,75.024,0.04342476017287991,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,33.52
+MRVL,"Marvell Technology, Inc.",US,USD,153.92,Technology,50.63158,7.2827063,0.16523,0.365,28.525,0.017387650186995462,1785542400.0,1796245201,Yahoo Finance snapshot,screen_only,46.52
+MAS,Masco Corporation,US,USD,86.37,Industrials,18.735357,-37.164375,,0.026,,0.0489880534743124,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MA,Mastercard Incorporated,US,USD,672.19,Financial Services,35.174778,86.81261,2.31366,0.14,355.163,0.028397143204553887,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+MKC,"McCormick & Company, Incorporated",US,USD,48.06,Consumer Defensive,8.722322,1.8464731,0.22623,0.174,66.141,0.05738042619500556,1788134400.0,1796245202,Yahoo Finance snapshot,screen_only,78.39
+MCD,McDonald's Corporation,US,USD,278.6,Consumer Cyclical,22.576986,-573.25104,,0.011,,0.02883437120852884,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MCK,McKesson Corporation,US,USD,1055.26,Healthcare,27.218468,-30.69133,,0.076,,0.060758532302501986,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MDT,Medtronic plc,US,USD,94.56,Healthcare,18.32558,2.409663,,0.045,55.365,,1793318400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MRK,"Merck & Co., Inc.",US,USD,142.72,Healthcare,144.16162,7.8421893,0.05057,0.047,119.928,0.03985975211554561,1790726400.0,1796245359,Yahoo Finance snapshot,screen_only,17.76
+META,"Meta Platforms, Inc.",US,USD,646.3,Communication Services,21.322996,6.064729,0.32264,0.261,42.161,0.010198241039597567,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,57.35
+MET,"MetLife, Inc.",US,USD,100.92,Financial Services,13.192157,2.86558,0.19917,0.182,223.774,-0.055741364994101324,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+MTD,Mettler-Toledo International Inc.,US,USD,1692.98,Healthcare,36.400345,433.65265,,0.063,2605.792,0.02013427281949544,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MGM,MGM Resorts International,US,USD,33.42,Consumer Cyclical,13.003891,3.3574438,0.26933,-0.009,880.331,0.10516880789896764,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MCHP,Microchip Technology Incorporated,US,USD,61.83,Technology,44.804348,5.0672026,0.12569,0.422,83.647,0.04573454254916741,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,39.2
+MU,"Micron Technology, Inc.",US,USD,719.51,Technology,9.135475,5.880752,0.8826,3.793,3.743,0.03568500193615309,1788393600.0,1796245200,Yahoo Finance snapshot,screen_only,80.0
+MSFT,Microsoft Corporation,US,USD,476.54,Technology,24.871609,7.5222173,0.34221,0.188,28.465,0.0008460660247779755,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.26
+MAA,"Mid-America Apartment Communities, Inc.",US,USD,117.01,Real Estate,35.350456,2.568431,0.069070004,0.01,107.995,0.06672920407265635,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+MRNA,"Moderna, Inc.",US,USD,252.67,Healthcare,,14.930568,-0.34502,0.292,61.855,-0.005717187473582582,1790726400.0,1796245201,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MDLZ,"Mondelez International, Inc.",US,USD,66.96,Consumer Defensive,21.123028,3.1964865,0.15478,0.023,83.777,0.03284104989056945,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,37.15
+MPWR,"Monolithic Power Systems, Inc.",US,USD,1371.6,Technology,75.197365,17.923788,0.24466999,0.631,0.572,0.007570320140941442,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+MNST,Monster Beverage Corporation,US,USD,43.67,Consumer Defensive,39.699997,8.687089,0.24700001,0.167,0.915,0.016965682310945005,1790726400.0,1796245201,Yahoo Finance snapshot,screen_only,50.0
+MCO,Moody's Corporation,US,USD,487.92,Financial Services,29.769373,25.743683,0.76741,0.008,223.271,0.03012778194106083,1790726400.0,1796245447,Yahoo Finance snapshot,sector_model_required,
+MS,Morgan Stanley,US,USD,174.79,Financial Services,13.861221,2.5482934,0.18035,0.108,489.762,,1790726400.0,1796245362,Yahoo Finance snapshot,sector_model_required,
+MOS,The Mosaic Company,US,USD,21.88,Basic Materials,,0.615627,-0.09042,-0.102,53.371,-0.07367485349911702,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+MSI,"Motorola Solutions, Inc.",US,USD,560.12,Technology,45.09823,30.204916,0.7698,0.122,345.593,0.020581632878047467,1790985600.0,1796245202,Yahoo Finance snapshot,screen_only,32.2
+MSCI,MSCI Inc.,US,USD,667.9,Financial Services,35.31994,-15.875922,,0.124,,0.02483574724766035,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+NDAQ,"Nasdaq, Inc.",US,USD,112.85,Financial Services,30.336021,5.2520127,0.17334,0.126,77.439,0.03218831172717099,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+NTAP,"NetApp, Inc.",US,USD,167.55,Technology,22.250996,24.307268,1.14818,0.299,169.498,0.03559327720325024,1785456000.0,1796245200,Yahoo Finance snapshot,screen_only,43.55
+NFLX,"Netflix, Inc.",US,USD,60.2,Communication Services,17.55102,8.44083,0.53463,0.118,59.857,0.10305712853728682,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,60.71
+NEM,Newmont Corporation,US,USD,108.26,Basic Materials,12.559165,3.165127,0.27259,0.152,15.576,0.08136778319009495,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,74.88
+NWSA,News Corporation,US,USD,25.96,Communication Services,23.17857,1.6491963,0.08722,0.064,31.832,0.05418719637639818,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,33.76
+NWS,News Corporation,US,USD,28.79,Communication Services,25.705359,1.8289816,0.08722,0.064,31.832,0.04886069884310674,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,30.12
+NEE,"NextEra Energy, Inc.",US,USD,87.47,Utilities,15.76036,2.9830844,0.14064,0.016,153.254,-0.11562328888058507,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NKE,"NIKE, Inc.",US,USD,35.46,Consumer Cyclical,17.048077,3.45513,0.21563,-0.043,73.095,0.033546743597735816,1788134400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NI,NiSource Inc.,US,USD,45.08,Utilities,23.117949,2.2588565,0.08713,0.06,153.103,-0.10289689933978208,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NDSN,Nordson Corporation,US,USD,333.67,Industrials,32.777016,5.685199,0.17763,0.103,55.619,0.03302662141429092,1785456000.0,1796245200,Yahoo Finance snapshot,screen_only,42.5
+NSC,Norfolk Southern Corporation,US,USD,338.26,Industrials,28.35373,4.5415,0.16843,0.136,102.493,0.021308564581879793,1790726400.0,1796245264,Yahoo Finance snapshot,screen_only,40.19
+NTRS,Northern Trust Corporation,US,USD,172.58,Financial Services,13.5356865,2.5050077,0.1844,0.121,,,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+NOC,Northrop Grumman Corporation,US,USD,565.61,Industrials,17.853851,4.3008566,0.26073998,0.067,93.127,0.03911641244410081,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,51.68
+NCLH,Norwegian Cruise Line Holdings Ltd.,US,USD,19.15,Consumer Cyclical,10.580111,2.7931738,0.31184,0.003,508.958,-0.11898075984263107,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NRG,"NRG Energy, Inc.",US,USD,101.78,Utilities,17.793707,4.6240516,0.34742,0.24,438.733,0.06477485400455263,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,49.41
+NUE,Nucor Corporation,US,USD,258.73,Basic Materials,16.490122,2.5514019,0.17583,0.32,29.443,0.02663883333504587,1790985600.0,1796245202,Yahoo Finance snapshot,screen_only,64.6
+NVDA,NVIDIA Corporation,US,USD,151.72,Technology,15.870293,13.715422,1.17364,1.032,14.306,0.027088613869497954,1792886400.0,1796245200,Yahoo Finance snapshot,screen_only,68.26
+NVR,"NVR, Inc.",US,USD,5714.29,Consumer Cyclical,16.121115,4.39889,0.28297,-0.082,32.173,0.046729016984239105,1790726400.0,1796245229,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NXPI,NXP Semiconductors N.V.,US,USD,263.51,Technology,20.732494,5.4946,0.28674,0.193,88.071,0.061528426653073044,1790467200.0,1796245200,Yahoo Finance snapshot,screen_only,54.73
+ORLY,"O'Reilly Automotive, Inc.",US,USD,93.08,Consumer Cyclical,29.178684,-35.786236,,0.088,,0.02121412981467822,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+OXY,Occidental Petroleum Corporation,US,USD,56.08,Energy,12.489979,1.6074755,0.13181,0.19,28.803,0.08755156605586648,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,68.2
+OKTA,"Okta, Inc.",US,USD,210.34,Technology,126.710846,5.273397,0.043130003,0.106,0.76,0.028217931307252867,1785456000.0,1796245200,Yahoo Finance snapshot,screen_only,29.91
+ODFL,"Old Dominion Freight Line, Inc.",US,USD,184.07,Industrials,31.736208,8.141449,0.26011,0.131,0.428,0.026288701964096328,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,48.1
+OMC,Omnicom Group Inc.,US,USD,93.04,Communication Services,93.04,2.551138,0.09942,0.591,107.252,0.1809791555318012,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,34.22
+ON,ON Semiconductor Corporation,US,USD,69.76,Technology,38.54144,3.5914335,0.089090005,0.111,62.097,0.05943930122036926,1790899200.0,1796245200,Yahoo Finance snapshot,screen_only,33.8
+OKE,"ONEOK, Inc.",US,USD,91.35,Energy,14.184782,2.4700537,0.15018,0.443,87.727,0.013458983560993025,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,62.88
+ORCL,Oracle Corporation,US,USD,107.19,Technology,16.987322,5.243103,0.41192,0.296,251.716,-0.13720943019333473,1788134400.0,1796245438,Yahoo Finance snapshot,quality_or_data_gate_failed,
+OTIS,Otis Worldwide Corporation,US,USD,78.88,Industrials,19.62189,-5.530393,,0.061,,0.04612402556913678,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PCAR,PACCAR Inc,US,USD,109.18,Industrials,20.256031,2.746252,0.13706,0.19,72.152,0.030193260272945752,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,50.98
+PKG,Packaging Corporation of America,US,USD,243.09,Consumer Cyclical,30.538944,4.480013,0.1521,0.125,91.707,0.0282458859430256,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,38.54
+PLTR,Palantir Technologies Inc.,US,USD,183.84,Technology,123.382545,39.44218,0.40907001,0.959,1.986,0.005988070241678433,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,50.0
+PANW,"Palo Alto Networks, Inc.",US,USD,404.58,Technology,722.46423,11.559428,0.02438,0.392,9.461,0.013487468929804146,1793404800.0,1796245200,Yahoo Finance snapshot,screen_only,32.44
+PH,Parker-Hannifin Corporation,US,USD,955.17,Industrials,31.86024,7.5428205,0.24952999,0.179,108.762,0.023499534538773733,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.12
+PAYX,"Paychex, Inc.",US,USD,116.02,Technology,23.203999,11.146123,0.47055,0.059,124.704,0.045691851934938216,1788134400.0,1796245200,Yahoo Finance snapshot,screen_only,37.02
+PYPL,"PayPal Holdings, Inc.",US,USD,58.99,Financial Services,11.257634,2.5342612,0.23825,0.02,73.146,0.09157808048652594,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+PNR,Pentair plc,US,USD,70.17,Industrials,19.437674,2.902465,0.15605,-0.045,42.466,0.04632923327757669,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PEP,"PepsiCo, Inc.",US,USD,141.37,Consumer Defensive,17.894936,8.650187,0.52187,0.056,230.716,0.04694636081781416,1788566400.0,1796245200,Yahoo Finance snapshot,screen_only,39.81
+PFE,Pfizer Inc.,US,USD,28.61,Healthcare,40.87143,1.83233,0.04468,-0.004,71.006,0.07976191014425045,1790467200.0,1796245299,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PCG,PG&E Corporation,US,USD,14.64,Utilities,10.844444,0.9772379,0.08894,-0.01,188.02,-0.2013308334494098,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PM,Philip Morris International Inc.,US,USD,185.55,Consumer Defensive,27.57058,-36.439514,,0.055,,0.03985056628497005,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PSX,Phillips 66,US,USD,252.79,Energy,7.949371,2.872222,0.39835998,0.464,52.193,0.09651250490885828,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,79.78
+PNW,Pinnacle West Capital Corporation,US,USD,104.18,Utilities,19.582706,1.6882191,0.09094,0.083,225.576,-0.07901118645719991,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PNC,"The PNC Financial Services Group, Inc.",US,USD,219.56,Financial Services,11.69116,1.5444895,0.13104,0.109,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+PPG,"PPG Industries, Inc.",US,USD,123.7,Basic Materials,17.373596,3.2200124,0.19487,0.066,86.615,0.040159624779444486,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,52.68
+PPL,PPL Corporation,US,USD,35.63,Utilities,20.477013,1.7629888,0.08879,0.115,137.688,-0.07014714412187874,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PFG,"Principal Financial Group, Inc.",US,USD,109.03,Financial Services,12.154961,1.9631957,0.16107,0.254,39.482,0.07503431699885463,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+PG,The Procter & Gamble Company,US,USD,174.32,Consumer Defensive,26.412123,7.434006,0.29609,0.04,70.343,0.03131651859390104,1790726400.0,1796245351,Yahoo Finance snapshot,screen_only,36.97
+PGR,The Progressive Corporation,US,USD,229.37,Financial Services,11.817104,3.8510745,0.33238998,0.03,24.327,0.09824478107687978,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+PLD,"Prologis, Inc.",US,USD,127.99,Real Estate,27.884531,2.1781824,0.07709,0.102,62.131,0.04565486104614929,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+PRU,"Prudential Financial, Inc.",US,USD,120.98,Financial Services,11.018216,1.4083655,0.118549995,-0.192,175.896,0.1719738159337172,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+PTC,PTC Inc.,US,USD,196.88,Technology,22.071749,6.268068,0.2855,-0.247,52.659,0.04012926469137423,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PEG,Public Service Enterprise Group Incorporated,US,USD,76.56,Utilities,21.445377,2.1960244,0.10276,-0.064,148.399,-0.008495705575494363,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PSA,Public Storage,US,USD,333.96,Real Estate,35.60341,6.3785167,0.15597999,0.108,80.106,0.0475149903718308,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+PHM,"PulteGroup, Inc.",US,USD,126.98,Consumer Cyclical,13.56624,1.7926167,0.13859999,-0.098,18.435,0.03611430530033193,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+Q,"Qnity Electronics, Inc.",US,USD,117.15,Technology,44.04135,3.2288737,0.06981,0.219,57.46,0.028425529734784925,1790726400.0,1796245332,Yahoo Finance snapshot,screen_only,36.23
+QCOM,QUALCOMM Incorporated,US,USD,166.6,Technology,13.118111,5.8746786,0.52814996,-0.084,52.604,0.051088427525877396,1790467200.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+PWR,"Quanta Services, Inc.",US,USD,679.75,Industrials,61.515835,9.718628,0.18023,0.574,70.722,0.030671033854705296,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,45.95
+DGX,Quest Diagnostics Incorporated,US,USD,269.43,Healthcare,26.835657,3.8832836,0.15318,0.1,79.654,0.02943414940063965,1790726400.0,1796245262,Yahoo Finance snapshot,screen_only,37.35
+RL,Ralph Lauren Corporation,US,USD,408.98,Consumer Cyclical,23.477612,8.854298,0.40361,0.091,110.001,0.04594941622290287,1790380800.0,1796245202,Yahoo Finance snapshot,screen_only,41.14
+RJF,"Raymond James Financial, Inc.",US,USD,161.15,Financial Services,13.576242,2.3569589,0.18422002,0.153,46.312,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+RDDT,"Reddit, Inc.",US,USD,97.18,Communication Services,19.832653,5.239661,0.32029998,0.53,0.877,0.04325189216421152,1790726400.0,1796245449,Yahoo Finance snapshot,screen_only,60.33
+O,Realty Income Corporation,US,USD,59.34,Real Estate,40.643833,1.4289154,0.03479,0.102,75.244,0.028819910683343858,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+REG,Regency Centers Corporation,US,USD,74.75,Real Estate,26.792114,2.0698345,0.07666,0.075,72.246,0.053803389050357954,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+REGN,"Regeneron Pharmaceuticals, Inc.",US,USD,998.61,Healthcare,22.073606,2.9905128,0.14948,0.363,8.081,0.024973969317606263,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,50.8
+RF,Regions Financial Corporation,US,USD,27.09,Financial Services,10.8795185,1.3969678,0.1238,0.052,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+RSG,"Republic Services, Inc.",US,USD,248.78,Industrials,34.600834,6.2001247,0.1848,0.082,116.609,0.025452491683507186,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,35.02
+RMD,ResMed Inc.,US,USD,236.41,Healthcare,21.910103,5.5902104,0.26400998,0.059,10.266,0.03909403496611902,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,47.08
+RVTY,"Revvity, Inc.",US,USD,156.67,Healthcare,69.323006,2.4051275,0.03451,0.043,38.028,0.036163373644771304,1791072000.0,1796245202,Yahoo Finance snapshot,screen_only,22.75
+HOOD,"Robinhood Markets, Inc.",US,USD,75.42,Financial Services,32.64935,6.7945943,0.21452999,0.118,223.775,,1790726400.0,1796245201,Yahoo Finance snapshot,sector_model_required,
+ROK,"Rockwell Automation, Inc.",US,USD,400.58,Industrials,31.004642,12.394183,0.38734,0.007,102.392,0.030622310688994632,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,30.46
+ROL,"Rollins, Inc.",US,USD,37.91,Consumer Cyclical,34.779816,13.03197,0.36004,0.062,80.96,0.030632491900472517,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,38.1
+ROP,"Roper Technologies, Inc.",US,USD,488.5,Technology,19.300673,2.522423,0.13229,0.076,50.696,0.050336352265176756,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,47.16
+ROST,"Ross Stores, Inc.",US,USD,207.62,Consumer Cyclical,24.169964,9.492935,0.43008998,0.117,71.072,0.028193926068075185,1793404800.0,1796245200,Yahoo Finance snapshot,screen_only,46.25
+RCL,Royal Caribbean Cruises Ltd.,US,USD,330.65,Consumer Cyclical,19.565088,7.5504656,0.41286,0.088,194.493,-0.0005653597789994042,1790726400.0,1796245308,Yahoo Finance snapshot,quality_or_data_gate_failed,
+RTX,RTX Corporation,US,USD,203.76,Industrials,33.131706,3.9705365,0.1285,0.111,54.758,0.030192354118148426,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,38.47
+SPGI,S&P Global Inc.,US,USD,468.0,Financial Services,27.95699,6.8834667,0.17875999,0.068,53.948,0.0445104494293148,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+CRM,"Salesforce, Inc.",US,USD,192.37,Technology,17.600182,4.1252785,0.19381,0.108,110.417,0.1119998598795813,1785456000.0,1796245202,Yahoo Finance snapshot,screen_only,53.94
+SNDK,Sandisk Corporation,US,USD,90.07,Technology,5.758951,5.7219996,1.41174,3.779,1.108,0.10963953426867593,1790899200.0,1796245200,Yahoo Finance snapshot,screen_only,80.0
+SBAC,SBA Communications Corporation,US,USD,177.29,Real Estate,19.354803,-3.8293228,,-0.025,,0.03698099890509552,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+SLB,SLB N.V.,US,USD,49.91,Energy,24.228155,2.8279223,0.1166,0.058,47.08,0.04178677958796378,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,34.0
+STX,Seagate Technology Holdings plc,US,USD,577.38,Technology,30.276875,38.41006,2.5935102,0.61,77.382,0.0173282102013599,1790899200.0,1796245200,Yahoo Finance snapshot,screen_only,47.26
+SRE,Sempra,US,USD,80.56,Utilities,17.250534,1.5807546,0.08728,0.013,84.829,-0.21685757956111695,1790726400.0,1796245414,Yahoo Finance snapshot,quality_or_data_gate_failed,
+NOW,"ServiceNow, Inc.",US,USD,90.04,Technology,64.77698,7.1358376,0.11846,0.205,64.256,0.061573043483215455,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,40.42
+SHW,The Sherwin-Williams Company,US,USD,358.43,Basic Materials,32.763256,21.646936,0.63701,0.079,372.16,0.028617982761612138,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,27.9
+SPG,"Simon Property Group, Inc.",US,USD,230.68,Real Estate,16.71594,18.389668,1.2519699,0.133,540.113,0.032579671461642756,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+SKYD,Skydance Corporation,US,USD,6.43,Communication Services,,0.60403943,-0.01749,0.048,123.335,0.501370454221847,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SWKS,"Skyworks Solutions, Inc.",US,USD,77.3,Technology,67.80702,2.0164342,0.03,-0.05,46.385,0.01693748162591295,1790899200.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SJM,The J. M. Smucker Company,US,USD,131.9,Consumer Defensive,61.63551,2.4501243,0.0396,-0.02,117.184,0.08862075014156608,1793404800.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SW,Smurfit Westrock Plc,US,USD,41.2,Consumer Cyclical,45.77778,1.1994178,0.02566,0.02,77.989,0.045625942711567315,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,16.77
+SNA,Snap-on Incorporated,US,USD,355.49,Industrials,18.467012,3.008522,0.17323999,-0.007,21.379,0.059621157224319994,1790985600.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SOLV,Solventum Corporation,US,USD,84.76,Healthcare,95.23596,2.9980195,0.03187,-0.07,110.177,0.012503863400672608,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SO,The Southern Company,US,USD,95.89,Utilities,21.892693,2.6546147,0.11897001,0.13,168.493,-0.04558921672579716,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+LUV,Southwest Airlines Co.,US,USD,46.26,Industrials,22.565853,3.0903866,0.13942,0.212,93.751,-0.027059689120726454,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SWK,"Stanley Black & Decker, Inc.",US,USD,111.86,Industrials,19.79823,1.8811065,0.09442,-0.007,58.249,0.11677276412703806,1790985600.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SBUX,Starbucks Corporation,US,USD,110.01,Consumer Cyclical,49.33184,-16.3535,,-0.045,,0.02546474968374339,1790467200.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+STT,State Street Corporation,US,USD,166.4,Financial Services,13.594771,1.8413597,0.13079001,0.133,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+STLD,"Steel Dynamics, Inc.",US,USD,221.51,Basic Materials,15.981962,3.2060149,0.20812,0.348,45.123,0.013647344448680241,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,68.04
+STE,STERIS plc,US,USD,258.55,Healthcare,30.670223,3.4593256,0.11609,0.088,28.186,0.03275129805673038,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,35.41
+SYK,Stryker Corporation,US,USD,315.97,Healthcare,33.649628,5.127968,0.16016,0.076,65.793,0.030777448870375545,1790726400.0,1796245320,Yahoo Finance snapshot,screen_only,37.04
+SMCI,"Super Micro Computer, Inc.",US,USD,25.58,Technology,5.3966246,1.4238797,0.32368,2.975,57.12,-0.4857670197656531,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+SYF,Synchrony Financial,US,USD,67.27,Financial Services,7.1411886,1.4102725,0.1983,-0.047,,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+SNPS,"Synopsys, Inc.",US,USD,427.35,Technology,74.064125,2.628439,0.03661,0.424,34.804,0.041828000557163805,1785456000.0,1796245200,Yahoo Finance snapshot,screen_only,33.66
+SYY,Sysco Corporation,US,USD,81.74,Consumer Defensive,21.73936,9.947669,0.58736,0.028,382.583,0.0598342942158122,1790380800.0,1796245202,Yahoo Finance snapshot,screen_only,29.32
+TMUS,"T-Mobile US, Inc.",US,USD,173.62,Communication Services,16.742527,3.2772093,0.19354,0.074,211.32,0.08896156068179774,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,43.27
+TROW,"T. Rowe Price Group, Inc.",US,USD,104.01,Financial Services,10.580875,1.9512973,0.18202,0.059,6.674,0.09434928812073103,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+TTWO,"Take-Two Interactive Software, Inc.",US,USD,240.29,Communication Services,,12.2446995,-0.06769,-0.156,79.252,0.017507296355344884,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+TPR,"Tapestry, Inc.",US,USD,131.63,Consumer Cyclical,16.578087,75.69293,4.33813,0.111,1236.628,0.0528878618504158,1790380800.0,1796245203,Yahoo Finance snapshot,screen_only,47.94
+TRGP,Targa Resources Corp.,US,USD,307.45,Energy,27.207966,17.28218,0.73421997,0.349,501.048,0.0024587829954077303,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,35.0
+TGT,Target Corporation,US,USD,176.26,Consumer Defensive,16.38104,4.3446965,0.29018998,0.071,104.361,0.030598245286975974,1793404800.0,1796245332,Yahoo Finance snapshot,screen_only,53.9
+TEL,TE Connectivity plc,US,USD,212.98,Technology,19.239386,4.5113325,0.24610001,0.119,45.814,0.036723929140780306,1790294400.0,1796245332,Yahoo Finance snapshot,screen_only,58.42
+TDY,Teledyne Technologies Incorporated,US,USD,668.75,Technology,30.62042,2.7756333,0.09466,0.094,18.21,0.03098319312512111,1790467200.0,1796245202,Yahoo Finance snapshot,screen_only,33.87
+TER,"Teradyne, Inc.",US,USD,241.0,Technology,27.70115,10.204082,0.42723998,0.698,3.669,0.01597171114388544,1790467200.0,1796245200,Yahoo Finance snapshot,screen_only,50.0
+TSLA,"Tesla, Inc.",US,USD,424.59,Consumer Cyclical,466.5824,18.79715,0.03844,-0.002,18.295,0.0031049247851758113,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+TXN,Texas Instruments Incorporated,US,USD,284.85,Technology,35.60625,13.570748,0.39723998,0.277,70.654,0.01835902759335537,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,47.93
+TPL,Texas Pacific Land Corporation,US,USD,274.2,Energy,32.220917,10.49489,0.37068,0.346,0.982,0.004283573826876918,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,50.0
+TXT,Textron Inc.,US,USD,83.26,Industrials,14.947935,1.7383136,0.1248,0.041,51.861,0.053636338885591536,1790985600.0,1796245202,Yahoo Finance snapshot,screen_only,51.5
+TMO,Thermo Fisher Scientific Inc.,US,USD,702.5,Healthcare,37.05169,4.7531414,0.13379,0.091,75.362,0.024748125111964853,1790380800.0,1796245202,Yahoo Finance snapshot,screen_only,34.94
+TJX,"The TJX Companies, Inc.",US,USD,136.62,Consumer Cyclical,25.20664,14.116551,0.61398,0.055,125.007,0.02982297426329017,1793404800.0,1796245416,Yahoo Finance snapshot,screen_only,33.0
+TKO,"TKO Group Holdings, Inc.",US,USD,203.78,Communication Services,54.632706,4.412064,0.09388,0.215,59.727,0.021651512161332164,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,38.42
+TSCO,Tractor Supply Company,US,USD,37.73,Consumer Cyclical,20.505434,7.364825,0.37347,0.051,252.586,0.006480547518523372,1790380800.0,1796245200,Yahoo Finance snapshot,screen_only,34.09
+TT,Trane Technologies plc,US,USD,428.31,Industrials,29.497932,10.301114,0.36938998,0.177,46.181,0.03695720282558492,1790726400.0,1796245339,Yahoo Finance snapshot,screen_only,50.0
+TDG,TransDigm Group Incorporated,US,USD,1203.28,Industrials,33.88567,-6.5672975,,0.226,,0.0197756456683992,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+TRV,"The Travelers Companies, Inc.",US,USD,408.04,Financial Services,10.729424,2.883512,0.27497,-0.005,33.844,0.18917192546449993,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+TRMB,Trimble Inc.,US,USD,55.31,Technology,,2.552141,-0.029189998,0.073,30.819,0.0557457992109193,1790899200.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+TFC,Truist Financial Corporation,US,USD,47.28,Financial Services,12.030534,1.0107747,0.08161,-0.158,,,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+TWLO,Twilio Inc.,US,USD,194.1,Technology,23.75765,3.2753413,0.14915,0.199,11.526,0.03588829295289137,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,47.4
+TYL,"Tyler Technologies, Inc.",US,USD,420.85,Technology,53.07062,6.0087953,0.104890004,0.087,52.155,0.04121098350546164,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,33.97
+TSN,"Tyson Foods, Inc.",US,USD,62.87,Consumer Defensive,49.896824,1.2385492,0.02632,0.052,49.117,0.06614540308388309,1790985600.0,1796245202,Yahoo Finance snapshot,screen_only,22.83
+USB,U.S. Bancorp,US,USD,58.49,Financial Services,11.468628,1.5287107,0.12843001,0.084,,,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+UBER,"Uber Technologies, Inc.",US,USD,66.13,Technology,38.899998,4.875765,0.123339996,0.096,61.24,0.05490232140012262,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,35.81
+UDR,"UDR, Inc.",US,USD,36.68,Real Estate,17.301888,3.81964,0.1846,-0.036,151.138,0.06309576153456935,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+ULTA,"Ulta Beauty, Inc.",US,USD,649.18,Consumer Cyclical,23.658163,10.510994,0.46117002,0.089,95.472,0.032931427205505466,1785542400.0,1796245200,Yahoo Finance snapshot,screen_only,42.04
+UNP,Union Pacific Corporation,US,USD,303.54,Industrials,23.403238,8.192049,0.38747,0.153,141.303,0.028105439242316167,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.06
+UAL,"United Airlines Holdings, Inc.",US,USD,106.99,Industrials,9.761861,1.9578743,0.22312,0.174,193.162,-0.0165741542210235,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+UPS,"United Parcel Service, Inc.",US,USD,117.76,Industrials,22.345352,6.683694,0.28645,0.067,203.115,0.06242829276088077,1790726400.0,1796245409,Yahoo Finance snapshot,screen_only,32.01
+URI,"United Rentals, Inc.",US,USD,1125.6,Industrials,24.776579,7.197207,0.30563998,0.157,163.662,0.030347247053300365,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,39.08
+UNH,UnitedHealth Group Incorporated,US,USD,359.25,Healthcare,20.765898,3.2813613,0.15773,-0.004,70.426,0.08232857543500324,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+UHS,"Universal Health Services, Inc.",US,USD,174.65,Healthcare,7.3105903,1.3254055,0.1974,0.053,79.776,0.07399462913015635,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,67.06
+VLO,Valero Energy Corporation,US,USD,356.72,Energy,8.112804,3.5563178,0.46872002,0.465,35.391,0.12644666090250328,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,80.0
+VEEV,Veeva Systems Inc.,US,USD,272.2,Healthcare,44.477127,5.927701,0.14425,0.176,2.041,0.028537880497405774,1785456000.0,1796245246,Yahoo Finance snapshot,screen_only,44.42
+VTR,"Ventas, Inc.",US,USD,88.29,Real Estate,169.78847,2.9537318,0.01865,0.215,77.464,0.03163304717914364,1790726400.0,1796245411,Yahoo Finance snapshot,sector_model_required,
+VLTO,Veralto Corporation,US,USD,120.05,Industrials,29.641975,9.043996,0.32961,0.075,96.689,0.026152671827762767,1790899200.0,1796245310,Yahoo Finance snapshot,screen_only,37.83
+VRSN,"VeriSign, Inc.",US,USD,334.07,Technology,35.88292,-13.1306505,,0.057,,0.026710616804066466,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+VRSK,"Verisk Analytics, Inc.",US,USD,205.14,Industrials,31.319082,-23.628195,,0.053,,0.035590076536550094,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+VZ,Verizon Communications Inc.,US,USD,47.82,Communication Services,12.198979,1.8700141,0.15787,0.015,182.021,0.08069212101933364,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.69
+VRTX,Vertex Pharmaceuticals Incorporated,US,USD,539.87,Healthcare,34.74067,6.5464177,0.20802,0.118,30.986,0.017079427799887064,1790726400.0,1796245200,Yahoo Finance snapshot,screen_only,46.8
+VRT,Vertiv Holdings Co,US,USD,202.97,Industrials,37.93832,14.203639,0.46567002,0.612,61.012,0.037901900787716186,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,48.9
+VTRS,Viatris Inc.,US,USD,19.76,Healthcare,,1.6553572,-0.04206,-0.003,99.224,0.13942162394475177,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+VICI,VICI Properties Inc.,US,USD,24.51,Real Estate,11.347222,0.9302414,0.08281,0.058,60.55,0.013922950678286536,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+V,Visa Inc.,US,USD,433.11,Financial Services,35.155033,22.59665,0.63507,0.132,63.568,0.025966419269464785,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+VST,Vistra Corp.,US,USD,134.14,Utilities,17.557592,11.7245,0.46328998,0.277,336.81,0.01985935392036506,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,49.88
+VMRK,"AvalonBay Communities, Inc.",US,USD,65.14,Real Estate,,1.4056364,-0.0039399997,0.551,47.605,0.031969434791101904,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+VMC,Vulcan Materials Company,US,USD,286.55,Basic Materials,33.911243,4.369872,0.12884,-0.047,63.135,0.019328606045496365,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+VYLR,Vylor Inc.,US,USD,70.24,Financial Services,351.19998,1.913688,0.03498,-0.061,30.101,0.04457145754370891,1790726400.0,1796245411,Yahoo Finance snapshot,sector_model_required,
+WRB,W. R. Berkley Corporation,US,USD,77.34,Financial Services,16.35095,3.129147,0.19263001,-0.008,32.223,0.08674356275524689,1790726400.0,1796245202,Yahoo Finance snapshot,sector_model_required,
+GWW,"W.W. Grainger, Inc.",US,USD,1445.07,Industrials,31.752802,15.608035,0.52327996,0.113,64.753,0.019685964845094574,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,44.82
+WAB,Westinghouse Air Brake Technologies Corporation,US,USD,299.33,Industrials,36.41484,4.437279,0.12236,0.081,59.609,0.024672354175424547,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,34.38
+WMT,Walmart Inc.,US,USD,126.64,Consumer Defensive,45.884056,10.238499,0.20552999,0.052,77.307,0.004586306079533179,1793404800.0,1796245200,Yahoo Finance snapshot,screen_only,37.47
+DIS,The Walt Disney Company,US,USD,131.35,Communication Services,22.923212,2.042038,0.09127,0.155,40.34,0.03321321382041623,1790985600.0,1796245348,Yahoo Finance snapshot,screen_only,43.28
+WM,"Waste Management, Inc.",US,USD,244.45,Industrials,32.463478,9.853279,0.31679,0.063,237.252,0.025504914010504944,1790726400.0,1796245202,Yahoo Finance snapshot,screen_only,26.3
+WAT,Waters Corporation,US,USD,480.6,Healthcare,201.93277,3.0887089,0.01119,1.209,36.067,-0.0017900503567028886,1790985600.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+WEC,"WEC Energy Group, Inc.",US,USD,118.75,Utilities,21.669708,2.6804054,0.12494001,0.089,154.388,-0.05035599993436811,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,
+WFC,Wells Fargo & Company,US,USD,81.86,Financial Services,11.353676,1.5486776,0.1291,0.004,,,1790726400.0,1796245455,Yahoo Finance snapshot,sector_model_required,
+WELL,Welltower Inc.,US,USD,245.24,Real Estate,103.91526,3.6950984,0.0392,0.384,42.494,0.04820536679032116,1790726400.0,1796245409,Yahoo Finance snapshot,sector_model_required,
+WST,"West Pharmaceutical Services, Inc.",US,USD,364.53,Healthcare,40.91246,8.572336,0.21226999,0.087,10.575,0.013608284178908798,1790726400.0,1796245370,Yahoo Finance snapshot,screen_only,43.7
+WDC,Western Digital Corporation,US,USD,323.2,Technology,10.842,12.930586,1.29596,0.555,9.863,0.022561340402971974,1790899200.0,1796245200,Yahoo Finance snapshot,screen_only,78.32
+WY,Weyerhaeuser Company,US,USD,20.61,Real Estate,32.714287,1.5824631,0.04814,0.084,57.312,0.03927748920048033,1790726400.0,1796245203,Yahoo Finance snapshot,sector_model_required,
+WSM,"Williams-Sonoma, Inc.",US,USD,192.01,Consumer Cyclical,19.533062,10.207325,0.57171,0.058,70.061,0.04472090226412681,1793491200.0,1796245308,Yahoo Finance snapshot,screen_only,49.73
+WMB,"The Williams Companies, Inc.",US,USD,72.29,Energy,28.46063,5.7610774,0.18309,0.123,157.877,-0.03159952837859078,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+WTW,Willis Towers Watson Public Limited Company,US,USD,353.96,Financial Services,22.164057,4.20965,0.20179,0.075,90.536,0.045682778327758994,1790726400.0,1796245200,Yahoo Finance snapshot,sector_model_required,
+WDAY,"Workday, Inc.",US,USD,176.15,Technology,35.875763,6.5715346,0.16313,0.112,98.821,0.07621882620091022,1793404800.0,1796245200,Yahoo Finance snapshot,screen_only,37.63
+WYNN,"Wynn Resorts, Limited",US,USD,82.27,Consumer Cyclical,23.240112,-38.300743,,-0.079,,0.04479990727232564,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+XEL,Xcel Energy Inc.,US,USD,82.02,Utilities,19.118881,2.0427375,0.114350006,0.066,167.652,-0.15855980424734495,1790726400.0,1796245200,Yahoo Finance snapshot,quality_or_data_gate_failed,
+XYL,Xylem Inc.,US,USD,98.14,Industrials,21.76053,2.2009418,0.097559996,-0.03,28.789,0.05377796050955368,1790726400.0,1796245203,Yahoo Finance snapshot,quality_or_data_gate_failed,
+YUM,"Yum! Brands, Inc.",US,USD,165.17,Consumer Cyclical,13.298712,-7.206999,,0.038,,0.02995771612853008,1790726400.0,1796245406,Yahoo Finance snapshot,quality_or_data_gate_failed,
+ZBRA,Zebra Technologies Corporation,US,USD,329.44,Technology,26.52496,4.355886,0.16459,0.223,77.803,0.04508463079673413,1790985600.0,1796245200,Yahoo Finance snapshot,screen_only,43.68
+ZBH,"Zimmer Biomet Holdings, Inc.",US,USD,105.72,Healthcare,26.629723,1.580529,0.060310002,0.031,60.172,0.07207395511722052,1790726400.0,1796245203,Yahoo Finance snapshot,screen_only,23.11
+ZTS,Zoetis Inc.,US,USD,78.0,Healthcare,13.2653055,9.622502,0.57626,-0.013,280.26,0.06478234847817102,1790726400.0,1796245202,Yahoo Finance snapshot,quality_or_data_gate_failed,

@@ -1,0 +1,182 @@
+[
+  {
+    "fair_base": 253.4443399838,
+    "hypothesis": "control",
+    "mos": -38.5669147174,
+    "observed_price": 351.1900024414,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "AAPL"
+  },
+  {
+    "fair_base": 93.8273361091,
+    "hypothesis": "control",
+    "mos": -96.6804141935,
+    "observed_price": 184.5399932861,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "ABNB"
+  },
+  {
+    "fair_base": 204.345,
+    "hypothesis": "control",
+    "mos": -28.4494413792,
+    "observed_price": 262.4800109863,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "AMZN"
+  },
+  {
+    "fair_base": 241.712025482,
+    "hypothesis": "control",
+    "mos": -30.1176510099,
+    "observed_price": 314.5100097656,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "AXP"
+  },
+  {
+    "fair_base": 43.5623895847,
+    "hypothesis": "control",
+    "mos": -11.7936853951,
+    "observed_price": 48.7000007629,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "BAC"
+  },
+  {
+    "fair_base": 280.7362067289,
+    "hypothesis": "control",
+    "mos": -33.1036056167,
+    "observed_price": 373.6700134277,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "CB"
+  },
+  {
+    "fair_base": 250.27724923,
+    "hypothesis": "control",
+    "mos": -6.8734820321,
+    "observed_price": 267.4800109863,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "CI"
+  },
+  {
+    "fair_base": 110.5558759937,
+    "hypothesis": "control",
+    "mos": -93.2145159092,
+    "observed_price": 213.6100006104,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "CVX"
+  },
+  {
+    "fair_base": 303.0694532887,
+    "hypothesis": "control",
+    "mos": 2.1346417843,
+    "observed_price": 296.6000061035,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "GOOG"
+  },
+  {
+    "fair_base": 303.0201301826,
+    "hypothesis": "control",
+    "mos": 1.0049246818,
+    "observed_price": 299.9750061035,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "GOOGL"
+  },
+  {
+    "fair_base": 85.5979143807,
+    "hypothesis": "control",
+    "mos": -9.7923986079,
+    "observed_price": 93.9800033569,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "KO"
+  },
+  {
+    "fair_base": 511.575,
+    "hypothesis": "control",
+    "mos": 7.0595726032,
+    "observed_price": 475.4599914551,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "MSFT"
+  },
+  {
+    "fair_base": 37.8488676931,
+    "hypothesis": "control",
+    "mos": 6.5758032788,
+    "observed_price": 35.3600006104,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "NKE"
+  },
+  {
+    "fair_base": 139.65,
+    "hypothesis": "control",
+    "mos": -12.1876105757,
+    "observed_price": 156.6699981689,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "NVDA"
+  },
+  {
+    "fair_base": 92.7607627376,
+    "hypothesis": "control",
+    "mos": -52.3057752112,
+    "observed_price": 141.2799987793,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "PEP"
+  },
+  {
+    "fair_base": 232.0369000261,
+    "hypothesis": "control",
+    "mos": 2.3560445348,
+    "observed_price": 226.5700073242,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "PGR"
+  },
+  {
+    "fair_base": 38.3184053882,
+    "hypothesis": "discount_ge_20",
+    "mos": 40.5768579692,
+    "observed_price": 22.7700004578,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "T"
+  },
+  {
+    "fair_base": 77.805,
+    "hypothesis": "control",
+    "mos": -63.6784248752,
+    "observed_price": 127.3499984741,
+    "observed_utc": "2026-12-05T00:25:57.548991+00:00",
+    "price_date": "2026-12-01",
+    "source_commit": "4b7fa450de6a945209f8bef8e6860664254e2154",
+    "ticker": "WMT"
+  }
+]

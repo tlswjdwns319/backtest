@@ -1,0 +1,54 @@
+name: etf-lookthrough
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 0 * * 2-6"   # 한국시간 화-토 09:37
+  pull_request:
+    paths: ['src/etf_lookthrough.py', 'tests/test_etf_lookthrough.py', '.github/workflows/etf-lookthrough.yml']
+  push:
+    branches: [main]
+    paths: ['src/etf_lookthrough.py', '.github/workflows/etf-lookthrough.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: etf-lookthrough-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q tests/test_etf_lookthrough.py
+      - run: python -m src.etf_lookthrough
+
+  collect:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m src.etf_lookthrough
+      - name: 결과 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/etf_lookthrough
+          git diff --cached --quiet && exit 0
+          git commit -m "data: etf lookthrough daily"
+          git pull --rebase
+          git push

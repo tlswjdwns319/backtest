@@ -1,0 +1,19 @@
+name: hot-indicator-pause
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/hot-indicator-test]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy yfinance pytest
+      - run: python -m pytest -q tests/test_hot_indicator_pause.py
+      - run: python -m src.hot_indicator_pause

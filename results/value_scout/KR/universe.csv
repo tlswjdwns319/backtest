@@ -77,7 +77,7 @@ ticker,name,market,currency,price,sector,pe,pb,roe,growth,de,fcf_yield,financial
 012750.KS,S-1 Corporation,KR,KRW,100600.0,Industrials,,,0.088570006,0.026,2.969,0.023235510716827147,1790726400.0,1798612229,Yahoo Finance snapshot,quality_or_data_gate_failed,
 014680.KS,"Hansol Chemical Co., Ltd.",KR,KRW,186300.0,Basic Materials,,,0.13201,0.052,23.313,0.022169872096950084,1790726400.0,1798612227,Yahoo Finance snapshot,quality_or_data_gate_failed,
 014820.KS,Dongwon Systems Corporation,KR,KRW,22550.0,Consumer Cyclical,,,0.06146,0.131,46.381,0.07123447999386472,1790726400.0,1798612230,Yahoo Finance snapshot,quality_or_data_gate_failed,
-015760.KS,Korea Electric Power Corporation,KR,KRW,27200.0,Utilities,,,0.099980004,-0.026,262.396,,1790726400.0,1798612215,Yahoo Finance snapshot,quality_or_data_gate_failed,
+015760.KS,Korea Electric Power Corporation,KR,KRW,27200.0,Utilities,,,0.099980004,-0.026,262.396,-0.10502644315923286,1790726400.0,1798612215,Yahoo Finance snapshot,quality_or_data_gate_failed,
 016360.KS,"Samsung Securities Co.,Ltd.",KR,KRW,79200.0,Financial Services,,,0.17938,1.212,397.933,,1790726400.0,1798612225,Yahoo Finance snapshot,sector_model_required,
 017670.KS,"SK Telecom Co., Ltd.",KR,KRW,74500.0,Communication Services,,,0.094569996,0.131,64.382,0.11503628950774203,1790726400.0,1798612224,Yahoo Finance snapshot,quality_or_data_gate_failed,
 017800.KS,"Hyundai Elevator Co., Ltd",KR,KRW,69800.0,Industrials,,,0.1735,0.021,94.171,0.02135182657535944,1790726400.0,1798612227,Yahoo Finance snapshot,quality_or_data_gate_failed,

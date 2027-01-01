@@ -1,57 +1,57 @@
 [
  {
   "ticker":"VOO",
-  "price":679.3300170898,
-  "price_date":"2026-12-01",
+  "price":665.0100097656,
+  "price_date":"2026-12-31",
   "inception_in_data":"2010-09-09",
-  "div_yield_ttm":0.0109343026,
-  "tr_ann_1y":0.0986054461,
-  "tr_ann_3y":0.1870255487,
-  "tr_ann_5y":0.1196075792,
-  "tr_ann_since_inception":0.1444065072
+  "div_yield_ttm":0.0115802768,
+  "tr_ann_1y":0.0729116668,
+  "tr_ann_3y":0.1674422025,
+  "tr_ann_5y":0.1030656778,
+  "tr_ann_since_inception":0.1423501644
  },
  {
   "ticker":"QQQM",
-  "price":275.8500061035,
-  "price_date":"2026-12-01",
+  "price":272.8399963379,
+  "price_date":"2026-12-31",
   "inception_in_data":"2020-10-13",
-  "div_yield_ttm":0.0047707086,
-  "tr_ann_1y":0.0908133973,
-  "tr_ann_3y":0.205154286,
-  "tr_ann_5y":0.1232711438,
-  "tr_ann_since_inception":0.1506211018
+  "div_yield_ttm":0.0054427504,
+  "tr_ann_1y":0.0846024334,
+  "tr_ann_3y":0.1880574366,
+  "tr_ann_5y":0.1149927531,
+  "tr_ann_since_inception":0.1467893895
  },
  {
   "ticker":"SCHD",
-  "price":35.3300018311,
-  "price_date":"2026-12-01",
+  "price":34.5200004578,
+  "price_date":"2026-12-31",
   "inception_in_data":"2011-10-20",
-  "div_yield_ttm":0.0298613061,
-  "tr_ann_1y":0.3286013369,
-  "tr_ann_3y":0.1735895382,
-  "tr_ann_5y":0.108891437,
-  "tr_ann_since_inception":0.1354463519
+  "div_yield_ttm":0.0306199301,
+  "tr_ann_1y":0.2998967141,
+  "tr_ann_3y":0.1457573403,
+  "tr_ann_5y":0.0889948469,
+  "tr_ann_since_inception":0.1335260765
  },
  {
   "ticker":"JEPQ",
-  "price":54.7099990845,
-  "price_date":"2026-12-01",
+  "price":54.0400009155,
+  "price_date":"2026-12-31",
   "inception_in_data":"2022-05-04",
-  "div_yield_ttm":0.1169256097,
-  "tr_ann_1y":0.0484527219,
-  "tr_ann_3y":0.1541695242,
+  "div_yield_ttm":0.133012581,
+  "tr_ann_1y":0.0524617192,
+  "tr_ann_3y":0.1511314563,
   "tr_ann_5y":null,
-  "tr_ann_since_inception":0.1333621323
+  "tr_ann_since_inception":0.1339623633
  },
  {
   "ticker":"SPY",
-  "price":739.049987793,
-  "price_date":"2026-12-01",
+  "price":723.4099731445,
+  "price_date":"2026-12-31",
   "inception_in_data":"1993-01-29",
-  "div_yield_ttm":0.0102604697,
-  "tr_ann_1y":0.0981980959,
-  "tr_ann_3y":0.1861853197,
-  "tr_ann_5y":0.1189535801,
-  "tr_ann_since_inception":0.1065231088
+  "div_yield_ttm":0.0109578252,
+  "tr_ann_1y":0.0726659586,
+  "tr_ann_3y":0.1664186832,
+  "tr_ann_5y":0.1023994312,
+  "tr_ann_since_inception":0.1056606105
  }
 ]

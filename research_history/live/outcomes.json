@@ -1,10 +1,14 @@
 [
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.02149481307011447,
     "hypothesis": "control",
+    "ret": -0.03946586113724315,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AAPL"
   },
   {
@@ -32,11 +36,15 @@
     "ticker": "AAPL"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.01692646692644706,
     "hypothesis": "control",
+    "ret": -0.03489751499357574,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "ABNB"
   },
   {
@@ -64,11 +72,15 @@
     "ticker": "ABNB"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.04669696132433465,
     "hypothesis": "control",
+    "ret": 0.02872591325720597,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AMZN"
   },
   {
@@ -96,11 +108,15 @@
     "ticker": "AMZN"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.032011466741915906,
     "hypothesis": "control",
+    "ret": -0.04998251480904459,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AXP"
   },
   {
@@ -128,11 +144,15 @@
     "ticker": "AXP"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.020932723820013543,
     "hypothesis": "control",
+    "ret": -0.038903771887142224,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "BAC"
   },
   {
@@ -160,11 +180,15 @@
     "ticker": "BAC"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.005885397382694224,
     "hypothesis": "control",
+    "ret": -0.023856445449822905,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CB"
   },
   {
@@ -192,11 +216,15 @@
     "ticker": "CB"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.01119407469751832,
     "hypothesis": "control",
+    "ret": -0.006776973369610362,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CI"
   },
   {
@@ -224,11 +252,15 @@
     "ticker": "CI"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.028551051345900413,
     "hypothesis": "control",
+    "ret": 0.010580003278771732,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CVX"
   },
   {
@@ -256,11 +288,15 @@
     "ticker": "CVX"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.045087007414058355,
     "hypothesis": "control",
+    "ret": -0.06305805548118704,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "GOOG"
   },
   {
@@ -288,11 +324,15 @@
     "ticker": "GOOG"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.04374322926960594,
     "hypothesis": "control",
+    "ret": -0.061714277336734624,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "GOOGL"
   },
   {
@@ -320,11 +360,15 @@
     "ticker": "GOOGL"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.010096974150004656,
     "hypothesis": "control",
+    "ret": -0.007874073917124025,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "KO"
   },
   {
@@ -352,11 +396,15 @@
     "ticker": "KO"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.020202498020185367,
     "hypothesis": "control",
+    "ret": -0.03817354608731405,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "MSFT"
   },
   {
@@ -384,11 +432,15 @@
     "ticker": "MSFT"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.06460819212631619,
     "hypothesis": "control",
+    "ret": -0.08257924019344487,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "NKE"
   },
   {
@@ -416,11 +468,15 @@
     "ticker": "NKE"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.11992686983293732,
     "hypothesis": "control",
+    "ret": -0.137897917900066,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "NVDA"
   },
   {
@@ -448,11 +504,15 @@
     "ticker": "NVDA"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.014242185366431737,
     "hypothesis": "control",
+    "ret": -0.0037288627006969444,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "PEP"
   },
   {
@@ -480,11 +540,15 @@
     "ticker": "PEP"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.03390424855644447,
     "hypothesis": "control",
+    "ret": 0.01593320048931579,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "PGR"
   },
   {
@@ -512,11 +576,15 @@
     "ticker": "PGR"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.08384719957544196,
     "hypothesis": "discount_ge_20",
+    "ret": 0.06587615150831327,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "T"
   },
   {
@@ -544,11 +612,15 @@
     "ticker": "T"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.01260864187696209,
     "hypothesis": "control",
+    "ret": -0.03057968994409077,
     "signal": "2026-11-30T16:26:36.475374+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "WMT"
   },
   {
@@ -576,11 +648,15 @@
     "ticker": "WMT"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.02149481307011447,
     "hypothesis": "control",
+    "ret": -0.03946586113724315,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AAPL"
   },
   {
@@ -608,11 +684,15 @@
     "ticker": "AAPL"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.01692646692644706,
     "hypothesis": "control",
+    "ret": -0.03489751499357574,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "ABNB"
   },
   {
@@ -640,11 +720,15 @@
     "ticker": "ABNB"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.04669696132433465,
     "hypothesis": "control",
+    "ret": 0.02872591325720597,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AMZN"
   },
   {
@@ -672,11 +756,15 @@
     "ticker": "AMZN"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.032011466741915906,
     "hypothesis": "control",
+    "ret": -0.04998251480904459,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "AXP"
   },
   {
@@ -704,11 +792,15 @@
     "ticker": "AXP"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.020932723820013543,
     "hypothesis": "control",
+    "ret": -0.038903771887142224,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "BAC"
   },
   {
@@ -736,11 +828,15 @@
     "ticker": "BAC"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.005885397382694224,
     "hypothesis": "control",
+    "ret": -0.023856445449822905,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CB"
   },
   {
@@ -768,11 +864,15 @@
     "ticker": "CB"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.01119407469751832,
     "hypothesis": "control",
+    "ret": -0.006776973369610362,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CI"
   },
   {
@@ -800,11 +900,15 @@
     "ticker": "CI"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.028551051345900413,
     "hypothesis": "control",
+    "ret": 0.010580003278771732,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "CVX"
   },
   {
@@ -832,11 +936,15 @@
     "ticker": "CVX"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.045087007414058355,
     "hypothesis": "control",
+    "ret": -0.06305805548118704,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "GOOG"
   },
   {
@@ -864,11 +972,15 @@
     "ticker": "GOOG"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.04374322926960594,
     "hypothesis": "control",
+    "ret": -0.061714277336734624,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "GOOGL"
   },
   {
@@ -896,11 +1008,15 @@
     "ticker": "GOOGL"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.010096974150004656,
     "hypothesis": "control",
+    "ret": -0.007874073917124025,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "KO"
   },
   {
@@ -928,11 +1044,15 @@
     "ticker": "KO"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.020202498020185367,
     "hypothesis": "control",
+    "ret": -0.03817354608731405,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "MSFT"
   },
   {
@@ -960,11 +1080,15 @@
     "ticker": "MSFT"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.06460819212631619,
     "hypothesis": "control",
+    "ret": -0.08257924019344487,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "NKE"
   },
   {
@@ -992,11 +1116,15 @@
     "ticker": "NKE"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.11992686983293732,
     "hypothesis": "control",
+    "ret": -0.137897917900066,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "NVDA"
   },
   {
@@ -1024,11 +1152,15 @@
     "ticker": "NVDA"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.014242185366431737,
     "hypothesis": "control",
+    "ret": -0.0037288627006969444,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "PEP"
   },
   {
@@ -1056,11 +1188,15 @@
     "ticker": "PEP"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.03390424855644447,
     "hypothesis": "control",
+    "ret": 0.01593320048931579,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "PGR"
   },
   {
@@ -1088,11 +1224,15 @@
     "ticker": "PGR"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": 0.08384719957544196,
     "hypothesis": "discount_ge_20",
+    "ret": 0.06587615150831327,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "T"
   },
   {
@@ -1120,11 +1260,15 @@
     "ticker": "T"
   },
   {
+    "benchmark": -0.01797104806712868,
     "days": 30,
+    "end": "2026-12-31",
     "entry": "2026-12-01",
+    "excess": -0.01260864187696209,
     "hypothesis": "control",
+    "ret": -0.03057968994409077,
     "signal": "2026-12-01T00:19:32.055287+00:00",
-    "status": "pending",
+    "status": "matured",
     "ticker": "WMT"
   },
   {
@@ -12673,6 +12817,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12680,6 +12825,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12687,6 +12833,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12694,6 +12841,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12701,6 +12849,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12708,6 +12857,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12715,6 +12865,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12722,6 +12873,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12729,6 +12881,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12736,6 +12889,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12743,6 +12897,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12750,6 +12905,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12757,6 +12913,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12764,6 +12921,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12771,6 +12929,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12778,6 +12937,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12785,6 +12945,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12792,6 +12953,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12799,6 +12961,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12806,6 +12969,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12813,6 +12977,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12820,6 +12985,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12827,6 +12993,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12834,6 +13001,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12841,6 +13009,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12848,6 +13017,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12855,6 +13025,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12862,6 +13033,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12869,6 +13041,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12876,6 +13049,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12883,6 +13057,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12890,6 +13065,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12897,6 +13073,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12904,6 +13081,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12911,6 +13089,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12918,6 +13097,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12925,6 +13105,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12932,6 +13113,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12939,6 +13121,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12946,6 +13129,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12953,6 +13137,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12960,6 +13145,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12967,6 +13153,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12974,6 +13161,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12981,6 +13169,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12988,6 +13177,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -12995,6 +13185,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13002,6 +13193,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13009,6 +13201,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13016,6 +13209,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13023,6 +13217,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13030,6 +13225,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13037,6 +13233,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13044,6 +13241,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13051,6 +13249,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13058,6 +13257,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13065,6 +13265,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13072,6 +13273,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13079,6 +13281,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13086,6 +13289,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13093,6 +13297,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13100,6 +13305,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13107,6 +13313,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13114,6 +13321,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13121,6 +13329,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "discount_ge_20",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13128,6 +13337,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "discount_ge_20",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13135,6 +13345,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "discount_ge_20",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13142,6 +13353,7 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "discount_ge_20",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13149,6 +13361,7 @@
   },
   {
     "days": 30,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13156,6 +13369,7 @@
   },
   {
     "days": 90,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13163,6 +13377,7 @@
   },
   {
     "days": 365,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
     "status": "pending",
@@ -13170,8 +13385,513 @@
   },
   {
     "days": 1095,
+    "entry": "2026-12-31",
     "hypothesis": "control",
     "signal": "2026-12-31T03:48:35.447548+00:00",
+    "status": "pending",
+    "ticker": "WMT"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AAPL"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AAPL"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AAPL"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AAPL"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "ABNB"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "ABNB"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "ABNB"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "ABNB"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AMZN"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AMZN"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AMZN"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AMZN"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AXP"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AXP"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AXP"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "AXP"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "BAC"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "BAC"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "BAC"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "BAC"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CB"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CB"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CB"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CB"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CI"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CI"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CI"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CI"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CVX"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CVX"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CVX"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "CVX"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOG"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOG"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOG"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOG"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOGL"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOGL"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOGL"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "GOOGL"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "KO"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "KO"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "KO"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "KO"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "MSFT"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "MSFT"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "MSFT"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "MSFT"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NKE"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NKE"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NKE"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NKE"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NVDA"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NVDA"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NVDA"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "NVDA"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PEP"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PEP"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PEP"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PEP"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PGR"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PGR"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PGR"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "PGR"
+  },
+  {
+    "days": 30,
+    "hypothesis": "discount_ge_20",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "T"
+  },
+  {
+    "days": 90,
+    "hypothesis": "discount_ge_20",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "T"
+  },
+  {
+    "days": 365,
+    "hypothesis": "discount_ge_20",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "T"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "discount_ge_20",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "T"
+  },
+  {
+    "days": 30,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "WMT"
+  },
+  {
+    "days": 90,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "WMT"
+  },
+  {
+    "days": 365,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
+    "status": "pending",
+    "ticker": "WMT"
+  },
+  {
+    "days": 1095,
+    "hypothesis": "control",
+    "signal": "2027-01-01T03:55:53.058029+00:00",
     "status": "pending",
     "ticker": "WMT"
   }

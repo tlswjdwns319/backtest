@@ -1,10 +1,10 @@
 {
   "inputs": {
-    "results/backtest_signals_forward.csv": "research_history/inputs/565146ac3e942d6e9973c398629cdbed623fd8ea70c9b9817b31652ca4cc9437/backtest_signals_forward.csv",
-    "results/backtest_summary.csv": "research_history/inputs/c80dc559e1304a609ee1db27c3beebd2e24a8006d645c9a4cbb2c0cca3b8de41/backtest_summary.csv",
-    "results/current_valuation.csv": "research_history/inputs/73026f267a7b8bb18bcfbd938c1d8323b92e4d7d7788c92f2bd37280b356e2ca/current_valuation.csv",
+    "results/backtest_signals_forward.csv": "research_history/inputs/bcfba669e9ee81c75e891f781ff749c38efafca451d1e34e28b1570c2743a784/backtest_signals_forward.csv",
+    "results/backtest_summary.csv": "research_history/inputs/fea515f0573e739cfa65ca251dd79c874f94586b0bb9c7f1224ba431f8a8759a/backtest_summary.csv",
+    "results/current_valuation.csv": "research_history/inputs/d11a105c8bcfbb841c8ff22d1836d8fb9c04ee1c919724b35d82810caef93fff/current_valuation.csv",
     "results/index_mix/monthly_inputs.csv": "research_history/inputs/129363050d28a0d84f189a50068c1d0cd3961f4e43f8dab633cd3555c83ab4a6/monthly_inputs.csv",
-    "results/run_meta.json": "research_history/inputs/fe25ddaaf2bef130abe6a27b749a3c730d440acae38cfa0b5b83a3c7f241b5a2/run_meta.json"
+    "results/run_meta.json": "research_history/inputs/97f7aefdcc5ed279535f4983fc90b1850367f97089c982a19fa4282f1e9aad96/run_meta.json"
   },
   "limitations": [
     "Historical signal outcomes, not live recommendation audit",
@@ -12,7 +12,7 @@
     "No automatic strategy optimization",
     "Raw vendor data not permanently archived"
   ],
-  "outcomes": "research_history/outcomes/ae4b85f44cdc34cc3923f0c9dfc635dafd62f9c1dd5062cd165ff3684ed30b94.json",
+  "outcomes": "research_history/outcomes/7e4a66d9c522e1d45e6f1bc840578050e59d827440d53f3cb2fbf359456c8de4.json",
   "runs": [
     {
       "outputs": {
@@ -38,6 +38,41 @@
       "run_id": "46460132826",
       "source_commit": "2adbeb2c268eb28510583187c8a5d61388ed6f7c",
       "study": "index_mix"
+    },
+    {
+      "outputs": {
+        ".gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "REPORT.md": "1214379ece8e5532debdd883eaac6b374355d240be326a23da4f3dfcf7bb682a",
+        "STATUS.md": "d286ceb20775fad87353bd316d8188cd08cc24bc14b572a92b46b8f5523b3927",
+        "backtest_signals_forward.csv": "bcfba669e9ee81c75e891f781ff749c38efafca451d1e34e28b1570c2743a784",
+        "backtest_signals_forward.json": "cb9466cdea51e031d6e4689bff4e1145c51922c96e185c2414a94d39746aa511",
+        "backtest_summary.csv": "fea515f0573e739cfa65ca251dd79c874f94586b0bb9c7f1224ba431f8a8759a",
+        "backtest_summary.json": "8d148889aca72aedfa106e441ab3906ff7069c479d64a202ff7c4d07ab77f180",
+        "calculation_cache.json": "60d4ed989f41e364270c4e07394d46164661c260ba24e3d6f46ea4a30e21c82e",
+        "current_metrics.csv": "b932dc942150f591a95a9b068fb2f6fc04c72263de0674425773d5e2b98dde5b",
+        "current_metrics.json": "65c959726b75d051b19d385401bc2ca04d77ac097df6b94b6ad7fc732717ab37",
+        "current_valuation.csv": "d11a105c8bcfbb841c8ff22d1836d8fb9c04ee1c919724b35d82810caef93fff",
+        "current_valuation.json": "634738a6a79b9999145dae4709cb8c71b360f4aff3b9cb2d1c134f06d16c37bd",
+        "etf_compare.csv": "65cc358699fa85a689f57e6768553f8ceb46cdac5cfe96c44db3a91465860a78",
+        "etf_compare.json": "42d4ade7f1de660f4dcb1a35e45fab5021b1cb693066866b8fc4997c47ead9e0",
+        "kr_etf_returns.json": "5b9ef8ee0d4f98fd8fa9c016aa524dd9081abc47c38c7beb9c50350a98533fcd",
+        "monthly_fair_value.csv": "0fa52d8fbe1d0f36853a5a23077849e468da7c6fdc451c356f500c7de50f1121",
+        "monthly_fair_value.json": "cbf3de42e69c2356a719bb3ef67813bbd23294db35626e414c9d04078e4b723a",
+        "ranking.csv": "c7b9cc50f21a0c8f2290c28c3df78f1aade630f1c59f352c876aacf8afdb30d2",
+        "ranking.json": "ce4a612d1a12e853fd7fc713d1fb30045ceff4a70290b638c79ef77a4ddc984b",
+        "run_meta.json": "97f7aefdcc5ed279535f4983fc90b1850367f97089c982a19fa4282f1e9aad96",
+        "strategy_compare.csv": "f1f04d4a060a4df087654a839eb71cf91563a2d27dd78ebe1fc8ec8ee940c236",
+        "strategy_compare.json": "e35813c158ddd3d59c473d7d756cf28634dde6cd96c1cafd34a6cb481f2a371a",
+        "strategy_compare_pooled.csv": "b68108d3552e643482b3afdab466c5dbc6c08f79a26d106ce42166e39b61d1c6",
+        "strategy_compare_pooled.json": "3c99467d8cba893f418886cf20fd26069fdff7da492e4741799613636ce07aee",
+        "valuation_bands.csv": "380fb6fe2f4f3e7e84005c4e3b6c974c7c4fb10d3c6e26c05af332953288a9a9",
+        "valuation_bands.json": "e5191e9ddd84f7ee3b8dfe4ceb69d6da739bf630e6c1a8a8153764c0e05ef830"
+      },
+      "record": "research_history/valuation/5995ad8f581adfa78e509c5ef5512e04099a513b598845fa3c029804dfb1c646.json",
+      "recorded_utc": "2027-01-01T23:51:21.617597+00:00",
+      "run_id": "53218775923",
+      "source_commit": "1becdaa870cde4c35071256e54c2a36907d195f3",
+      "study": "valuation"
     },
     {
       "outputs": {

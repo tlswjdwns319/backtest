@@ -1,6 +1,6 @@
 {
   "market": "US",
-  "run_utc": "2027-01-01T03:56:35.520702+00:00",
+  "run_utc": "2027-01-02T03:37:35.066046+00:00",
   "status": "screen_only",
   "shortlist": [
     {
@@ -10,7 +10,7 @@
       "currency": "USD",
       "price": 42.64,
       "sector": "Energy",
-      "pe": 6.736177,
+      "pe": 6.933333,
       "pb": 2.018557,
       "roe": 0.33321998,
       "growth": 0.315,
@@ -29,7 +29,7 @@
       "currency": "USD",
       "price": 149.2,
       "sector": "Energy",
-      "pe": 9.632021,
+      "pe": 9.4490185,
       "pb": 2.3435535,
       "roe": 0.25829,
       "growth": 0.427,
@@ -67,7 +67,7 @@
       "currency": "USD",
       "price": 83.77,
       "sector": "Technology",
-      "pe": 5.3561378,
+      "pe": 5.6033444,
       "pb": 5.3217707,
       "roe": 1.41174,
       "growth": 3.779,
@@ -86,7 +86,7 @@
       "currency": "USD",
       "price": 378.55,
       "sector": "Energy",
-      "pe": 8.609279,
+      "pe": 8.623006,
       "pb": 3.7739515,
       "roe": 0.46872002,
       "growth": 0.465,
